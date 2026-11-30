@@ -45,4 +45,22 @@ body {
   background: var(--dark-purple);
   color: var(--off-white);
   font-family: var(--font-sans);
+
+  .header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    padding-inline: 60px;
+    padding-block: 40px;
+
+    .header-text {
+      font-size: 1rem;
+      color: var(--off-white);
+    }
+
+    .header-text:hover {
+      color: var(--light-purple);
+    }
+  }
 }

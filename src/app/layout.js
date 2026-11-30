@@ -4,6 +4,7 @@ import {
   Roboto_Condensed,
 } from "next/font/google";
 import "./globals.css";
+import Header from "@/components/Header";
 
 const ManufacturingConsent =
   Manufacturing_Consent({
@@ -31,6 +32,7 @@ export default function RootLayout({ children }) {
         className={`${ManufacturingConsent.variable} ${RobotoCondensed.variable} h-full antialiased`}
       >
         <body className="min-h-full flex flex-col">
+          <Header />
           {children}
         </body>
       </html>
