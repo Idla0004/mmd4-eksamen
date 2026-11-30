@@ -30,8 +30,8 @@
   --low-opacity-dark-card-background: var(
     --low-opacity-off-black
   );
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-manufacturing-consent);
+  --font-sans: var(--font-roboto-condensed);
 }
 
 /* @media (prefers-color-scheme: dark) {
@@ -44,5 +44,5 @@
 body {
   background: var(--dark-purple);
   color: var(--off-white);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
 }
