@@ -1,6 +1,11 @@
 @import "tailwindcss";
 
 :root {
+  main {
+    max-width: 1440px;
+    margin: auto;
+    padding-inline: 3rem;
+  }
   --dark-purple: oklch(21.687% 0.07798 323.211);
   --off-white: oklch(97.549% 0.01599 64.506);
   --light-purple: oklch(79.176% 0.09194 303.215);
@@ -16,6 +21,14 @@
   );
   --low-opacity-dark-purple: oklch(
     21.687% 0.07798 323.211 / 0.55
+  );
+  --font-weight-reg: 300;
+  --font-weight-medium: 600;
+  --font-weight-bold: 900;
+  --header-font-size: clamp(
+    1rem,
+    -0.4205rem + 2.2727vw,
+    1.625rem
   );
 }
 
@@ -49,14 +62,27 @@ body {
   .header {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
     width: 100%;
     padding-inline: 60px;
     padding-block: 40px;
+    background-image: url("/assets/header-bg.webp");
+
+    .header-img {
+      min-width: 50px;
+      min-width: 50px;
+    }
 
     .header-text {
-      font-size: 1rem;
+      font-size: 1.5rem;
       color: var(--off-white);
+      align-items: center;
+      text-transform: uppercase;
+      font-weight: var(--font-weight-medium);
+      font-size: var(--header-font-size);
     }
 
     .header-text:hover {
