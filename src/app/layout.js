@@ -17,7 +17,7 @@ const ManufacturingConsent =
 
 const RobotoCondensed = Roboto_Condensed({
   variable: "--font-roboto-condensed",
-  weight: "400",
+  weight: ["300", "400", "600", "700"],
   subsets: ["latin"],
 });
 
