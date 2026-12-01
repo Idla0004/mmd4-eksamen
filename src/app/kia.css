@@ -89,3 +89,11 @@ footer {
   font-weight: var(--font-weight-light);
   font-style: italic;
 }
+/* 
+
+SECTION 1 */
+
+.section-headline {
+  display: block;
+  width: 200px;
+}
