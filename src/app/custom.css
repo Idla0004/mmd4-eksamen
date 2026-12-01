@@ -1,0 +1,63 @@
+@import "tailwindcss";
+/* BURGERMENU */
+
+.burger {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px;
+
+  .burgerbtn {
+    display: flex;
+    height: 5px;
+    background-color: black;
+    width: 40px;
+    justify-content: space-between;
+    transform: translate(1);
+  }
+
+  .burgerbtn-open-one {
+    display: flex;
+    height: 5px;
+    background-color: black;
+    width: 50px;
+    justify-content: space-between;
+    transform: rotate(-135deg) translateY(-10px)
+      translateX(-2px);
+  }
+
+  .burgerbtn-open-two {
+    display: flex;
+    height: 5px;
+    background-color: black;
+    width: 50px;
+    justify-content: space-between;
+    transform: rotate(135deg) translateY(4px)
+      translateX(2px);
+  }
+
+  .dropdown-content {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    top: 0;
+    left: 0;
+    background-color: black;
+    box-shadow: 0px 8px 16px 0px
+      rgba(0, 0, 0, 0.2);
+    z-index: 2;
+    text-align: center;
+    padding: 0 2rem;
+  }
+
+  /* Luk-knap i dropdown */
+  .close-button {
+    display: block;
+    padding: 0.5rem;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    color: red;
+  }
+}
