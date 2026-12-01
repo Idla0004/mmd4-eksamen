@@ -11,13 +11,13 @@ import Footer from "@/components/Footer";
 
 const ManufacturingConsent =
   Manufacturing_Consent({
-    variable: "--font-manufacturing-consent",
+    variable: "--font-serif",
     weight: "400",
     subsets: ["latin"],
   });
 
 const RobotoCondensed = Roboto_Condensed({
-  variable: "--font-roboto-condensed",
+  variable: "--font-sans",
   weight: ["300", "400", "600", "700"],
   subsets: ["latin"],
 });
