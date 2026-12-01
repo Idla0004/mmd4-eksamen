@@ -139,7 +139,10 @@ SECTION 1 HOMEPAGE - PERSONAL TAROT */
 }
 
 .section-headline {
-  font-family: var(--font-serif);
+  h1 {
+    font-family: var(--font-serif);
+    font-size: var(--h1-font-size);
+  }
 }
 
 .personal-tarot-button {
