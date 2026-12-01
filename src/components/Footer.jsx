@@ -2,27 +2,45 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useForm } from "react-hook-form";
+import { FaInstagram } from "react-icons/fa";
+import { FaFacebook } from "react-icons/fa";
 
 const Footer = () => {
   const { register, handleSubmit } = useForm();
-  const onSubmit = (data) => {};
+  const onSubmit = (data) => {
+    console.log(data);
+  };
   return (
     <footer>
       <div className="footer-content-section">
         <div className="footer-first-column footer-column">
           <Image
+            className="footer-logo"
             src="/assets/logo.png"
-            width={100}
-            height={100}
+            width={120}
+            height={120}
             alt="logo"
           ></Image>
-          <Link href={"/"}>CONTACT</Link>
-          <Link href={"/"}>
+          <Link
+            className="footer-link"
+            href={"/"}
+          >
+            CONTACT
+          </Link>
+          <Link
+            className="footer-link"
+            href={"/"}
+          >
             TERMS AND CONDITIONS
           </Link>
         </div>
         <div className="footer-second-column footer-column">
           <h3>SIGN UP TO MOON MAIL ♡</h3>
+          <p>
+            No spam! Only good stuff.
+            <br />
+            Unsubscribe any time.
+          </p>
           <div className="moon-mail-form-div">
             <form
               onSubmit={handleSubmit(onSubmit)}
@@ -33,6 +51,7 @@ const Footer = () => {
                 className="email-input-field"
                 name="e-mail"
                 type="text"
+                placeholder="Enter e-mail..."
               />
               <button type="submit">
                 Sign up
@@ -40,10 +59,42 @@ const Footer = () => {
             </form>
           </div>
         </div>
-        <div className="footer-third-column footer-column"></div>
+        <div className="footer-third-column footer-column">
+          <Link
+            className="links-social"
+            href={
+              "https://www.instagram.com/youluckydevil_tarot/"
+            }
+            target="_blank"
+          >
+            <FaInstagram></FaInstagram>
+            Mariia Snebjørk Damkjær
+          </Link>
+          <Link
+            className="links-social"
+            href={
+              "https://www.instagram.com/copenhagenoccultclub"
+            }
+            target="_blank"
+          >
+            <FaInstagram></FaInstagram>
+            Copenhagen Occult Club
+          </Link>
+
+          <Link
+            className="links-social"
+            href={
+              "https://www.facebook.com/people/Copenhagen-Occult-Club/61558868744378/"
+            }
+            target="_blank"
+          >
+            <FaFacebook></FaFacebook>
+            Copenhagen Occult Club
+          </Link>
+        </div>
       </div>
       <div className="footer-bottom-section">
-        <p>
+        <p className="footer-bottom-info">
           Secure payment with all major credit
           cards with Stripe, Paypal or Klarna.
           <br />
