@@ -1,10 +1,11 @@
 @import "tailwindcss";
+@import "./custom.css";
 
 :root {
   main {
     max-width: 1440px;
     margin: auto;
-    padding-inline: 3rem;
+    margin-inline: 3rem;
   }
   --dark-purple: oklch(21.687% 0.07798 323.211);
   --off-white: oklch(97.549% 0.01599 64.506);
@@ -23,15 +24,80 @@
     21.687% 0.07798 323.211 / 0.55
   );
 
+  /* FONT WEIGHTS AND RESPONSIVE SIZE*/
+
+  /*WEIGHTS*/
+
   --font-weight-light: 300;
   --font-weight-reg: 400;
   --font-weight-medium: 600;
   --font-weight-bold: 700;
+
+  /*SIZE*/
+  --hero-font-size: clamp(
+    1.75rem,
+    0.6667rem + 4.8148cqi,
+    5rem
+  );
+  --h1-font-size: clamp(
+    1.875rem,
+    1.1667rem + 3.1481cqi,
+    4rem
+  );
+  --h2-font-size: clamp(
+    1.5rem,
+    1.3333rem + 0.7407cqi,
+    2rem
+  );
+  --h3-font-size: clamp(
+    1rem,
+    0.9167rem + 0.3704cqi,
+    1.25rem
+  );
+  --p-font-size: clamp(
+    0.875rem,
+    0.7917rem + 0.3704cqi,
+    1.125rem
+  );
+  --CTA-font-size: clamp(
+    0.875rem,
+    0.7917rem + 0.3704cqi,
+    1.125rem
+  );
+  --p-light-font-size: clamp(
+    0.875rem,
+    0.8333rem + 0.1852cqi,
+    1rem
+  );
+  --p-italic-font-size: clamp(
+    0.3125rem,
+    0.0417rem + 1.2037cqi,
+    1.125rem
+  );
+  --p-disclaimer-font-size: clamp(
+    0.4375rem,
+    0.2917rem + 0.6481cqi,
+    0.875rem
+  );
   --header-font-size: clamp(
+    0.875rem,
+    0.7917rem + 0.3704cqi,
+    1.125rem
+  );
+  /* clamp(
     1rem,
     -0.4205rem + 2.2727vw,
     1.625rem
-  );
+  ); */
+
+  /* Button styling */
+  --btn-padding-block: 12px;
+  --btn-padding-inline: 20px;
+  --btn-text-transform: uppercase;
+  --btn-font-size: var(--CTA-font-size);
+  --btn-padding: var(--btn-padding-block)
+    var(--btn-padding-inline);
+  --btn-text-style: var(--btn-text-transform);
 }
 
 @theme inline {
@@ -48,13 +114,6 @@
   --font-serif: var(--font-manufacturing-consent);
   --font-sans: var(--font-roboto-condensed);
 }
-
-/* @media (prefers-color-scheme: dark) {
-  :root {
-    --dark-purple: #0a0a0a;
-    --off-white: #ededed;
-  }
-} */
 
 body {
   background: var(--dark-purple);
@@ -74,6 +133,10 @@ body {
     background-image: url("/assets/header-bg.webp");
 
     .header-img {
+      width: 100%;
+      height: 100%;
+      max-width: 100px;
+      max-height: 100px;
       min-width: 50px;
       min-width: 50px;
     }
@@ -81,7 +144,7 @@ body {
     .header-text {
       font-size: 1.5rem;
       color: var(--off-white);
-      align-items: center;
+      align-items: left;
       text-transform: uppercase;
       font-weight: var(--font-weight-medium);
       font-size: var(--header-font-size);
