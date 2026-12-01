@@ -24,11 +24,18 @@ footer {
 
 .footer-second-column,
 .footer-third-column {
-  margin-top: 8%;
+  margin-top: 4rem;
 }
 
 .footer-logo {
   margin-block: 1rem;
+}
+
+.footer-first-column a {
+  font-weight: var(--font-weight-medium);
+}
+.footer-link:hover {
+  color: var(--light-purple);
 }
 
 .form-moon-mail {
@@ -38,6 +45,20 @@ footer {
   input::placeholder {
     color: var(--dark-purple);
     font-weight: var(--font-weight-light);
+  }
+
+  button {
+    border: 1px solid var(--light-purple);
+    padding-block: 0.4rem;
+    padding-inline: 1rem;
+    color: var(--light-purple);
+  }
+
+  button:hover {
+    background-color: var(--light-purple);
+    cursor: pointer;
+    border: 1px solid var(--dark-purple);
+    color: var(--dark-purple);
   }
 }
 
@@ -52,6 +73,10 @@ footer {
   justify-content: center;
   align-items: center;
   gap: 0.5rem;
+}
+
+.links-social:hover {
+  color: var(--light-purple);
 }
 
 .footer-bottom-info {

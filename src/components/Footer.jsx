@@ -19,8 +19,16 @@ const Footer = () => {
             height={100}
             alt="logo"
           ></Image>
-          <Link href={"/"}>CONTACT</Link>
-          <Link href={"/"}>
+          <Link
+            className="footer-link"
+            href={"/"}
+          >
+            CONTACT
+          </Link>
+          <Link
+            className="footer-link"
+            href={"/"}
+          >
             TERMS AND CONDITIONS
           </Link>
         </div>
