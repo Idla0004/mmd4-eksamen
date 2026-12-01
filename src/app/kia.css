@@ -1,0 +1,21 @@
+/* FOOTER */
+
+footer {
+  padding-inline: 60px;
+  padding-block: 40px;
+  background-image: url("/assets/header-bg.webp");
+}
+
+.footer-content-section {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-first-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.links-social {
+  display: flex;
+}

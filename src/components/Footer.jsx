@@ -2,6 +2,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useForm } from "react-hook-form";
+import { FaInstagram } from "react-icons/fa";
+import { FaFacebook } from "react-icons/fa";
 
 const Footer = () => {
   const { register, handleSubmit } = useForm();
@@ -40,7 +42,39 @@ const Footer = () => {
             </form>
           </div>
         </div>
-        <div className="footer-third-column footer-column"></div>
+        <div className="footer-third-column footer-column">
+          <Link
+            className="links-social"
+            href={
+              "https://www.instagram.com/youluckydevil_tarot/"
+            }
+            target="_blank"
+          >
+            <FaInstagram></FaInstagram>
+            Mariia Snebjørk Damkjær
+          </Link>
+          <Link
+            className="links-social"
+            href={
+              "https://www.instagram.com/copenhagenoccultclub"
+            }
+            target="_blank"
+          >
+            <FaInstagram></FaInstagram>
+            Copenhagen Occult Club
+          </Link>
+
+          <Link
+            className="links-social"
+            href={
+              "https://www.facebook.com/people/Copenhagen-Occult-Club/61558868744378/"
+            }
+            target="_blank"
+          >
+            <FaFacebook></FaFacebook>
+            Copenhagen Occult Club
+          </Link>
+        </div>
       </div>
       <div className="footer-bottom-section">
         <p>
