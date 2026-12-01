@@ -1,7 +1,4 @@
-import Page from "@/components/Page";
-import Feature from "@/components/Feature";
-import Grid from "@/components/Grid";
-import Teaser from "@/components/Teaser";
+import PersonalTarot from "@/components/home/PersonalTarot";
 
 import {
   apiPlugin,
@@ -14,10 +11,7 @@ export const getStoryblokApi = storyblokInit({
       .NEXT_PUBLIC_STORYBLOK_DELIVERY_API_TOKEN,
   use: [apiPlugin],
   components: {
-    page: Page,
-    feature: Feature,
-    grid: Grid,
-    teaser: Teaser,
+    personal_tarot_section: PersonalTarot,
   },
   apiOptions: {
     region: "eu",

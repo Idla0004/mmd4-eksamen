@@ -43,7 +43,9 @@ export default function Burgermenu() {
         <Link href={"/"}>The Blog</Link>
         <Link href={"/"}>Booking</Link>
         <Link href={"/"}>Contact</Link>
-        <button class="close-button">X</button>
+        <button className="close-button">
+          X
+        </button>
       </div>
     </div>
   );
