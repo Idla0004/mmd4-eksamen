@@ -7,7 +7,9 @@ import { FaFacebook } from "react-icons/fa";
 
 const Footer = () => {
   const { register, handleSubmit } = useForm();
-  const onSubmit = (data) => {};
+  const onSubmit = (data) => {
+    console.log(data);
+  };
   return (
     <footer>
       <div className="footer-content-section">
@@ -16,7 +18,7 @@ const Footer = () => {
             className="footer-logo"
             src="/assets/logo.png"
             width={120}
-            height={100}
+            height={120}
             alt="logo"
           ></Image>
           <Link
