@@ -1,10 +1,12 @@
 import Link from "next/link";
 import Image from "next/image";
+import Burgermenu from "./Burgermenu";
 
 const Header = () => {
   return (
     <header>
       <nav className="header">
+        <Burgermenu />
         <Link className="header-img" href={"/"}>
           <Image
             src="/assets/logo.png"
