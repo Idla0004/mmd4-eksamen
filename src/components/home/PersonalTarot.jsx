@@ -18,8 +18,8 @@ export default function PersonalTarot({ blok }) {
           }
         />
       )}
-      <div>
-        <div>
+      <div className="personal-tarot-text-content-and-button-div">
+        <div className="personal-tarot-text-content-div">
           <PersonalTarotHeadline
             headline={blok.headline}
           ></PersonalTarotHeadline>
@@ -27,10 +27,12 @@ export default function PersonalTarot({ blok }) {
             description={blok.description}
           ></PersonalTarotDescription>
         </div>
-        <StoryblokButton
-          button_text={blok.button_text}
-          button={blok.button}
-        ></StoryblokButton>
+        <div className="personal-tarot-button">
+          <StoryblokButton
+            button_text={blok.button_text}
+            button={blok.button}
+          ></StoryblokButton>
+        </div>
       </div>
     </section>
   );

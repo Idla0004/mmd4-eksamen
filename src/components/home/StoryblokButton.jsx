@@ -26,8 +26,12 @@ export default function StoryblokButton({
     }
   };
   return (
-    <div className="storyblok-button">
-      <button type="button" onClick={handleClick}>
+    <div>
+      <button
+        className="storyblok-button"
+        type="button"
+        onClick={handleClick}
+      >
         {button_text}
       </button>
     </div>
