@@ -2,7 +2,7 @@ export default function PersonalTarotDescription({
   description,
 }) {
   return (
-    <div className="teaser">
+    <div className="personal-tarot-description">
       <p>{description}</p>
     </div>
   );

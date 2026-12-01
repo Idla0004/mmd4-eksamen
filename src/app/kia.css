@@ -145,6 +145,12 @@ SECTION 1 HOMEPAGE - PERSONAL TAROT */
   }
 }
 
+.personal-tarot-description {
+  p {
+    font-size: var(--p-font-size);
+  }
+}
+
 .personal-tarot-button {
   width: 100%;
   display: flex;
