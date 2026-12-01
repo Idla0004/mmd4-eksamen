@@ -13,8 +13,9 @@ const Footer = () => {
       <div className="footer-content-section">
         <div className="footer-first-column footer-column">
           <Image
+            className="footer-logo"
             src="/assets/logo.png"
-            width={100}
+            width={120}
             height={100}
             alt="logo"
           ></Image>
@@ -35,6 +36,7 @@ const Footer = () => {
                 className="email-input-field"
                 name="e-mail"
                 type="text"
+                placeholder="Enter e-mail..."
               />
               <button type="submit">
                 Sign up
@@ -77,7 +79,7 @@ const Footer = () => {
         </div>
       </div>
       <div className="footer-bottom-section">
-        <p>
+        <p className="footer-bottom-info">
           Secure payment with all major credit
           cards with Stripe, Paypal or Klarna.
           <br />
