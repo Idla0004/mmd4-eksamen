@@ -36,6 +36,11 @@ const Footer = () => {
         </div>
         <div className="footer-second-column footer-column">
           <h3>SIGN UP TO MOON MAIL ♡</h3>
+          <p>
+            No spam! Only good stuff.
+            <br />
+            Unsubscribe any time.
+          </p>
           <div className="moon-mail-form-div">
             <form
               onSubmit={handleSubmit(onSubmit)}
