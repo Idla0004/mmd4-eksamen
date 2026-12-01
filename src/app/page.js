@@ -23,6 +23,15 @@ export default function Home() {
         fallback={<p>loading content...</p>}
       >
         <StoryblokContent />
+        <button className="yellow-btn">
+          read more
+        </button>{" "}
+        <button className="purple-btn">
+          read more
+        </button>
+        <button className="white-btn">
+          read more
+        </button>
       </Suspense>
     </div>
   );
