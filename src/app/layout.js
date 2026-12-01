@@ -5,6 +5,7 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import "./custom.css";
+import "./kia.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -17,7 +18,7 @@ const ManufacturingConsent =
 
 const RobotoCondensed = Roboto_Condensed({
   variable: "--font-roboto-condensed",
-  weight: "400",
+  weight: ["300", "400", "600", "700"],
   subsets: ["latin"],
 });
 

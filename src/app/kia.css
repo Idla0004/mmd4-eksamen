@@ -1,0 +1,91 @@
+/* FOOTER */
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding-inline: 60px;
+  padding-block: 40px;
+  background-image: url("/assets/header-bg.webp");
+}
+
+.footer-content-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-second-column,
+.footer-third-column {
+  margin-top: 4rem;
+}
+
+.footer-logo {
+  margin-block: 1rem;
+}
+
+.footer-first-column a {
+  font-weight: var(--font-weight-medium);
+}
+.footer-link:hover {
+  color: var(--light-purple);
+}
+
+.footer-second-column {
+  p {
+    font-weight: var(--font-weight-light);
+  }
+}
+
+.form-moon-mail {
+  display: flex;
+  gap: 1rem;
+
+  input::placeholder {
+    color: var(--dark-purple);
+    font-weight: var(--font-weight-light);
+  }
+
+  button {
+    border: 1px solid var(--light-purple);
+    padding-block: 0.4rem;
+    padding-inline: 1rem;
+    color: var(--light-purple);
+  }
+
+  button:hover {
+    background-color: var(--light-purple);
+    cursor: pointer;
+    border: 1px solid var(--dark-purple);
+    color: var(--dark-purple);
+  }
+}
+
+.email-input-field {
+  background-color: var(--light-purple);
+  padding-block: 0.4rem;
+  padding-left: 0.6rem;
+}
+
+.links-social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.links-social:hover {
+  color: var(--light-purple);
+}
+
+.footer-bottom-info {
+  font-weight: var(--font-weight-light);
+  font-style: italic;
+}
