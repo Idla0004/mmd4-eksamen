@@ -1,0 +1,58 @@
+"use client";
+import { useEffect, useState } from "react";
+import useEmblaCarousel from "embla-carousel-react";
+import {
+  MdArrowBackIos,
+  MdArrowForwardIos,
+} from "react-icons/md";
+import TestimonialCard from "./TestimonialCard";
+
+export default function TestimonialsCarousel({
+  testimonials = [],
+}) {
+  const [emblaRef, emblaApi] = useEmblaCarousel({
+    loop: true,
+    align: "start",
+    slidesToScroll: 2,
+  });
+
+  return (
+    <div className="embla">
+      <div
+        className="embla-viewport"
+        ref={emblaRef}
+      >
+        <div className="embla-container">
+          {testimonials.map((testimonial) => (
+            <div
+              className="embla-slide"
+              key={testimonial._uid}
+            >
+              <TestimonialCard
+                blok={testimonial}
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+      <button
+        className="embla-prev"
+        onClick={() => emblaApi?.scrollPrev()}
+      >
+        <MdArrowBackIos
+          size={25}
+          aria-label="scroll to previous testimonial"
+        />
+      </button>
+      <button
+        className="embla-next"
+        onClick={() => emblaApi?.scrollNext()}
+      >
+        <MdArrowForwardIos
+          size={25}
+          aria-label="scroll to next testimonial"
+        />
+      </button>
+    </div>
+  );
+}

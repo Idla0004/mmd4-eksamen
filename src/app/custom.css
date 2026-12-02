@@ -1,5 +1,3 @@
-@import "tailwindcss";
-
 /* BUTTON STYLING */
 
 /* YELLOW BUTTON */
@@ -50,65 +48,212 @@
   cursor: pointer;
 }
 
-/* BURGERMENU */
+.burger-header {
+  display: none;
+}
 
-.burger {
+/*HEADER*/
+header {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 10px;
+  position: relative;
+}
 
-  .burgerbtn {
-    display: flex;
-    height: 5px;
-    background-color: black;
-    width: 40px;
-    justify-content: space-between;
-    transform: translate(1);
+/* BURGERMENU */
+@media (width <= 1000px) {
+  .header {
+    display: none;
   }
 
-  .burgerbtn-open-one {
-    display: flex;
-    height: 5px;
-    background-color: black;
-    width: 50px;
-    justify-content: space-between;
-    transform: rotate(-135deg) translateY(-10px)
-      translateX(-2px);
-  }
-
-  .burgerbtn-open-two {
-    display: flex;
-    height: 5px;
-    background-color: black;
-    width: 50px;
-    justify-content: space-between;
-    transform: rotate(135deg) translateY(4px)
-      translateX(2px);
-  }
-
-  .dropdown-content {
-    position: static;
+  .burger-header {
     display: flex;
     flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    overflow: visible;
+    position: absolute;
     top: 0;
     left: 0;
-    background-color: black;
-    box-shadow: 0px 8px 16px 0px
-      rgba(0, 0, 0, 0.2);
-    z-index: 2;
-    text-align: center;
-    padding: 0 2rem;
+    right: 0;
+    gap: 1rem;
+    width: 100%;
+    height: 120px;
+    padding-block: 40px;
+    background-image: url("/assets/header-bg.webp");
   }
 
-  /* Luk-knap i dropdown */
-  .close-button {
+  .header-img {
     display: block;
-    padding: 0.5rem;
-    border: none;
-    cursor: pointer;
-    text-align: center;
-    font-weight: bold;
-    color: red;
+    position: relative;
+    top: 0;
+    bottom: 0;
+    justify-content: start;
+  }
+  .burger {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: fit-content;
+    justify-content: end;
+    padding: 10px;
+    background-color: var(--off-black);
+    z-index: 2;
+    gap: 10px;
+
+    .burgerbtn {
+      display: flex;
+      height: 2px;
+      background-color: var(--off-white);
+      width: 40px;
+      justify-content: space-between;
+      transform: translate(1);
+      transition: 0.5s;
+    }
+
+    .burgerbtn-open-one {
+      display: flex;
+      height: 5px;
+      background-color: var(--off-white);
+      width: 50px;
+      justify-content: space-between;
+      transform: rotate(-133deg)
+        translateY(-9.5px) translateX(-2px);
+      transition: 0.5s;
+    }
+
+    .burgerbtn-open-two {
+      display: flex;
+      height: 5px;
+      background-color: var(--off-white);
+      width: 50px;
+      justify-content: space-between;
+      transform: rotate(135deg) translateY(8.8px)
+        translateX(2px);
+      transition: 0.5s;
+    }
+
+    .burgerbtn-open-one,
+    .burgerbtn-open-two {
+      place-self: end;
+      z-index: 4;
+      width: 25px;
+      height: 3px;
+      color: var(--off-white);
+    }
+
+    .burgerbtn-hidden {
+      display: flex;
+      height: 5px;
+      background-color: var(--off-white);
+      width: 50px;
+      justify-content: space-between;
+      transform: rotate(-135deg) translateY(-10px)
+        translateX(-2px);
+      display: none;
+      transition: 0.8s;
+    }
+
+    .dropdown-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      position: static;
+      top: 0;
+      align-items: end;
+      background-color: var(--off-black);
+      z-index: 1;
+      text-align: right;
+      padding-inline: 1rem;
+      padding-block: 1rem;
+      font-size: var(--p-light-font-size);
+      height: max-content;
+    }
+  }
+}
+
+/* TESTIMONIALS*/
+.testimonials {
+  display: flex;
+  flex-direction: column;
+  gap: 10;
+  padding-inline: 3rem;
+}
+.testimonials-headline {
+  font-family: var(--font-serif);
+  font-size: var(--h2-font-size);
+}
+
+/* TESTIMONIALS KARUSSEL */
+.embla {
+  position: relative;
+}
+
+.embla-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.embla-slide {
+  flex: 0 0 50%;
+  min-width: 0px;
+  padding: 0 1rem;
+}
+
+@media (max-width: 1000px) {
+  .embla-slide {
+    flex: 0 0 100%;
+    min-width: 0px;
+    padding: 0 1rem;
+  }
+}
+
+.embla-viewport {
+  overflow: hidden;
+  padding-inline: 1rem;
+  height: 100%;
+}
+
+.embla-prev,
+.embla-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  color: var(--parchment-yellow);
+  background: transparent;
+  border: var(--parchment-yellow) 1px solid;
+  margin: auto;
+  padding: 6px;
+  cursor: pointer;
+}
+
+.embla-prev {
+  left: -20px;
+}
+
+.embla-next {
+  right: -20px;
+}
+
+/* TESTIMONIAL CARD */
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--off-black);
+  padding-inline: 3rem;
+  padding-block: 5rem;
+  min-height: 400px;
+
+  .testimonial-card-image {
+    width: 50px;
+    height: fit-content;
+    margin-block-end: 35px;
+  }
+
+  .testimonial-card-quote {
+    font-style: italic;
+    line-height: 2;
   }
 }
