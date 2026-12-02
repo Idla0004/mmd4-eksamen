@@ -6,7 +6,10 @@ import { storyblokEditable } from "@storyblok/react/rsc";
 
 export default function Hero({ blok }) {
   return (
-    <section {...storyblokEditable(blok)}>
+    <section
+      {...storyblokEditable(blok)}
+      className="hero-section-wrapper"
+    >
       <div className="hero-section">
         {blok.image?.filename && (
           <img

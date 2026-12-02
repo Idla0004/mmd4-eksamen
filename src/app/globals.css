@@ -48,7 +48,7 @@ section * {
     -4.2857rem + 25.7143cqi,
     15rem
   );
-  --margin-main: var(--fluid-24-240);
+  --margin-main: var(--fluid-16-60);
 
   --fluid-16-60: clamp(
     1rem,

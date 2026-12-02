@@ -17,6 +17,10 @@
 
 /* FOOTER */
 
+.footer-wrapper {
+  grid-column: full-start / full-end;
+}
+
 footer {
   display: flex;
   flex-direction: column;
@@ -110,13 +114,16 @@ footer {
 
 /* HERO */
 
-.hero-section {
-  display: flex;
-  flex: 1 1 0;
+.hero-section-wrapper {
   background-image: url("/assets/bg_nebula.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-clip: padding-box;
+}
+
+.hero-section {
+  display: flex;
+  flex: 1 1 0;
   position: relative;
   img {
     max-width: 600px;
