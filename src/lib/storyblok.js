@@ -1,4 +1,5 @@
-import PersonalTarot from "@/components/home/PersonalTarot";
+import Hero from "@/components/home/hero/Hero";
+import PersonalTarot from "@/components/home/personaltarot/PersonalTarot";
 import Page from "@/components/Page";
 
 import {
@@ -14,6 +15,7 @@ export const getStoryblokApi = storyblokInit({
   components: {
     page: Page,
     personal_tarot_section: PersonalTarot,
+    hero_section: Hero,
   },
   apiOptions: {
     region: "eu",

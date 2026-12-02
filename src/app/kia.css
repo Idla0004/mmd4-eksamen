@@ -108,9 +108,38 @@ footer {
   font-weight: var(--font-weight-light);
   font-style: italic;
 }
-/* 
 
-SECTION 1 HOMEPAGE - PERSONAL TAROT */
+/* HERO */
+
+.hero-section {
+  display: flex;
+  flex: 1 1 0;
+  img {
+    width: 100%;
+    max-width: 600px;
+  }
+}
+
+.hero-text-content-and-button-div {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+.hero-text-content-div {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.hero-button {
+  width: 100%;
+  display: flex;
+  justify-content: end;
+}
+
+/* SECTION 1 HOMEPAGE - PERSONAL TAROT */
 
 .personal-tarot-section {
   display: flex;

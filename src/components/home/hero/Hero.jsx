@@ -1,14 +1,14 @@
 "use client";
-import PersonalTarotDescription from "./PersonalTarotDescription";
-import PersonalTarotHeadline from "./PersonalTarotHeadline";
-import StoryblokButton from "./StoryblokButton";
+import HeroDescription from "./HeroDescription";
+import HeroHeadline from "./HeroHeadline";
+import StoryblokButton from "../../StoryblokButton";
 import { storyblokEditable } from "@storyblok/react/rsc";
 
-export default function PersonalTarot({ blok }) {
+export default function Hero({ blok }) {
   return (
     <section
       {...storyblokEditable(blok)}
-      className="personal-tarot-section"
+      className="hero-section"
     >
       {blok.image?.filename && (
         <img
@@ -18,16 +18,16 @@ export default function PersonalTarot({ blok }) {
           }
         />
       )}
-      <div className="personal-tarot-text-content-and-button-div">
-        <div className="personal-tarot-text-content-div">
-          <PersonalTarotHeadline
+      <div className="hero-text-content-and-button-div">
+        <div className="hero-text-content-div">
+          <HeroHeadline
             headline={blok.headline}
-          ></PersonalTarotHeadline>
-          <PersonalTarotDescription
+          ></HeroHeadline>
+          <HeroDescription
             description={blok.description}
-          ></PersonalTarotDescription>
+          ></HeroDescription>
         </div>
-        <div className="personal-tarot-button">
+        <div className="hero-button">
           <StoryblokButton
             button_text={blok.button_text}
             button={blok.button}
