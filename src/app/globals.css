@@ -32,6 +32,12 @@ main {
 }
 
 main section {
+  grid-column: full;
+  display: grid;
+  grid-template-columns: subgrid;
+}
+
+section * {
   grid-column: content;
 }
 
