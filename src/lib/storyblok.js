@@ -1,4 +1,5 @@
 import PersonalTarot from "@/components/home/PersonalTarot";
+import Page from "@/components/storyblok examples/Page";
 
 import {
   apiPlugin,
@@ -11,6 +12,7 @@ export const getStoryblokApi = storyblokInit({
       .NEXT_PUBLIC_STORYBLOK_DELIVERY_API_TOKEN,
   use: [apiPlugin],
   components: {
+    page: Page,
     personal_tarot_section: PersonalTarot,
   },
   apiOptions: {
