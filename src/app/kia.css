@@ -142,6 +142,7 @@ footer {
 
 .hero-button {
   width: 100%;
+  min-width: max-content;
   display: flex;
   justify-content: end;
 }
