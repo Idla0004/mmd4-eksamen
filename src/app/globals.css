@@ -1,4 +1,6 @@
+@import "tailwindcss";
 @import "./custom.css";
+@import "./kia.css";
 
 main {
   max-width: 1440px;
