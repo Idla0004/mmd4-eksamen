@@ -1,12 +1,17 @@
-@import "tailwindcss";
 @import "./custom.css";
 
 main {
   max-width: 1440px;
   margin: auto;
-  margin-inline: 3rem;
 }
 :root {
+  /* SPACING */
+  --fluid-16-60: clamp(
+    1rem,
+    0.0833rem + 4.0741vw,
+    3.75rem
+  );
+
   --dark-purple: oklch(21.687% 0.07798 323.211);
   --off-white: oklch(97.549% 0.01599 64.506);
   --light-purple: oklch(79.176% 0.09194 303.215);

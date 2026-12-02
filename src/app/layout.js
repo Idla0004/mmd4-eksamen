@@ -3,6 +3,7 @@ import {
   Manufacturing_Consent,
   Roboto_Condensed,
 } from "next/font/google";
+import "tailwindcss";
 import "./globals.css";
 import "./custom.css";
 import "./kia.css";
