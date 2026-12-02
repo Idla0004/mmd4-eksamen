@@ -24,6 +24,7 @@ footer {
   padding-inline: 60px;
   padding-block: 40px;
   background-image: url("/assets/header-bg.webp");
+  width: 100%;
 }
 
 .footer-content-section {

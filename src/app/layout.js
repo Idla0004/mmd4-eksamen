@@ -33,7 +33,9 @@ export default function RootLayout({ children }) {
         className={`${ManufacturingConsent.variable} ${RobotoCondensed.variable} h-full antialiased`}
       >
         <body className="min-h-full flex flex-col">
-          <Header />
+          <div className="sticky-container">
+            <Header />
+          </div>
           {children}
           <Footer />
         </body>

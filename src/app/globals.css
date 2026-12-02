@@ -2,25 +2,61 @@
 @import "./custom.css";
 @import "./kia.css";
 
-main {
-  max-width: 1440px;
+html {
+  max-width: 2000px;
   margin: auto;
 }
+
+body {
+  display: grid;
+  grid-template-columns:
+    [full-start] var(--margin-main)
+    [content-start] 1fr [content-middle] 1fr [content-end] var(
+      --margin-main
+    )
+    [full-end];
+  grid-template-rows: auto;
+}
+
+.page {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-column: full;
+}
+
+main {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-column: full;
+  grid-row: 2 / auto;
+}
+
+main section {
+  grid-column: content;
+}
+
 :root {
   /* SPACING */
+  --fluid-24-240: clamp(
+    1.5rem,
+    -4.2857rem + 25.7143cqi,
+    15rem
+  );
+  --margin-main: var(--fluid-24-240);
+
   --fluid-16-60: clamp(
     1rem,
     0.0833rem + 4.0741vw,
     3.75rem
   );
 
-  --dark-purple: oklch(21.687% 0.07798 323.211);
+  --dark-purple: oklch(24.183% 0.02693 297.438);
   --off-white: oklch(97.549% 0.01599 64.506);
   --light-purple: oklch(79.176% 0.09194 303.215);
   --parchment-yellow: oklch(
     80.746% 0.07872 73.93
   );
-  --off-black: oklch(16.643% 0.04468 325.263);
+  --off-black: oklch(15.583% 0.01155 311.755);
   --low-opacity-off-black: oklab(
     16.643% 0.03671 -0.02546 / 0.6
   );
