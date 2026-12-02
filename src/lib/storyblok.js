@@ -1,5 +1,5 @@
 import PersonalTarot from "@/components/home/PersonalTarot";
-import Page from "@/components/storyblok examples/Page";
+import Page from "@/components/Page";
 
 import {
   apiPlugin,
