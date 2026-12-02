@@ -154,4 +154,10 @@ body {
       color: var(--light-purple);
     }
   }
+
+  @media (width <= 1000px) {
+    .header {
+      display: none;
+    }
+  }
 }
