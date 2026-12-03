@@ -33,14 +33,14 @@ export default function Burgermenu() {
           className={`${
             isOpen
               ? "burgerbtn"
-              : "burgerbtn-open-two"
+              : "burgerbtn-hidden"
           }`}
         ></span>
         <span
           className={`${
             isOpen
               ? "burgerbtn"
-              : "burgerbtn-hidden"
+              : "burgerbtn-open-three"
           }`}
         ></span>
         <div
