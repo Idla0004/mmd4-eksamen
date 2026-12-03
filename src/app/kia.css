@@ -130,6 +130,19 @@ footer {
   gap: 1rem;
 }
 
+.section-headline {
+  h1 {
+    font-family: var(--font-serif);
+    font-size: var(--h1-font-size);
+  }
+}
+
+.hero-description {
+  p {
+    font-weight: var(--font-weight-medium);
+  }
+}
+
 .hero-button {
   width: 100%;
   min-width: max-content;
