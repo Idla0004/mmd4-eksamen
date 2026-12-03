@@ -4,6 +4,7 @@ import useEmblaCarousel from "embla-carousel-react";
 import {
   MdArrowBackIos,
   MdArrowForwardIos,
+  MdArrowBackIosNew,
 } from "react-icons/md";
 import TestimonialCard from "./TestimonialCard";
 
@@ -13,7 +14,7 @@ export default function TestimonialsCarousel({
   const [emblaRef, emblaApi] = useEmblaCarousel({
     loop: true,
     align: "start",
-    slidesToScroll: 2,
+    slidesToScroll: 1,
   });
 
   return (
@@ -39,7 +40,7 @@ export default function TestimonialsCarousel({
         className="embla-prev"
         onClick={() => emblaApi?.scrollPrev()}
       >
-        <MdArrowBackIos
+        <MdArrowBackIosNew
           size={25}
           aria-label="scroll to previous testimonial"
         />
