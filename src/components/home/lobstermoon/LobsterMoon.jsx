@@ -8,7 +8,7 @@ export default function LobsterMoon({ blok }) {
   return (
     <section
       {...storyblokEditable(blok)}
-      className="lobstermoon-section"
+      className="lobstermoon-and-coc-section"
     >
       <div className="lobstermoon-wrapper">
         <div className="lobstermoon-deco-stars-div">
