@@ -151,7 +151,7 @@ section * {
 
   /* Button styling */
   --btn-padding-block: 12px;
-  --btn-padding-inline: 20px;
+  --btn-padding-inline: 30px;
   --btn-text-transform: uppercase;
   --btn-font-size: var(--CTA-font-size);
   --btn-padding: var(--btn-padding-block)

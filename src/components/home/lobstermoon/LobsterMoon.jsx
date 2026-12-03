@@ -11,11 +11,11 @@ export default function LobsterMoon({ blok }) {
       className="lobstermoon-section"
     >
       <div className="lobstermoon-deco-stars-div">
-        {blok.image?.filename && (
+        {blok.starsimage?.filename && (
           <img
-            src={blok.image.filename}
+            src={blok.starsimage.filename}
             alt={
-              blok.image.alt ||
+              blok.starsimage.alt ||
               blok.headline ||
               ""
             }
