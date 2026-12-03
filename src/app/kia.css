@@ -105,7 +105,7 @@ footer {
 }
 
 .hero-section {
-  margin-top: var(--hero-margin);
+  margin-block: var(--hero-margin);
   display: flex;
   flex-wrap: wrap;
 
@@ -167,9 +167,9 @@ footer {
 }
 
 .section-headline {
-  h1 {
+  h2 {
     font-family: var(--font-serif);
-    font-size: var(--h1-font-size);
+    font-size: var(--h2-font-size);
   }
 }
 
@@ -183,4 +183,53 @@ footer {
   width: 100%;
   display: flex;
   justify-content: end;
+}
+
+/* SECTION 3 HOMEPAGE - LOBSTER MOON SHOP */
+
+.lobstermoon-section {
+  background-image: url("/assets/bg_purple_wood.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-clip: padding-box;
+  margin-block: var(--section-spacing);
+}
+
+.lobstermoon-wrapper {
+  margin-block: var(--section-spacing);
+  margin-inline: var(--margin-main);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: end;
+}
+
+.lobstermoon-deco-stars-div {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  margin: 2rem;
+  max-width: 200px;
+}
+
+.lobstermoon-text-content-and-image-div {
+  display: flex;
+  gap: 2rem;
+}
+
+.lobstermoon-text-content-div {
+}
+
+.lobstermoon-headline h2 {
+  font-size: var(--h2-font-size);
+  font-family: var(--font-serif);
+}
+
+.lobstermoon-image-div {
+  max-width: 400px;
+  background-color: var(--off-black);
+  padding: 2rem;
+}
+
+.lobstermoon-button-div {
 }

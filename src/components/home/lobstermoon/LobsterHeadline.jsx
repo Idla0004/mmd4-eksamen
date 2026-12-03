@@ -3,7 +3,7 @@ export default function LobsterHeadline({
 }) {
   return (
     <div className="lobstermoon-headline">
-      <h1>{headline}</h1>
+      <h2>{headline}</h2>
     </div>
   );
 }
