@@ -57,10 +57,17 @@ section * {
     3.75rem
   );
 
+  --fluid-20-80: clamp(
+    1.25rem,
+    0rem + 5.5556vw,
+    5rem
+  );
+
   /* SPACING TOKENS  */
 
   --margin-main: var(--fluid-16-60);
   --section-spacing: var(--fluid-30-35);
+  --hero-margin: var(--fluid-20-80);
 
   /* COLORS */
 

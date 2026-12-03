@@ -126,34 +126,35 @@ header {
 
   .burger-header {
     display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
+    /*     flex-direction: row;
+    flex-wrap: wrap; */
     justify-content: space-between;
-    align-items: center;
+    /*  align-items: center; */
     overflow: visible;
-    position: absolute;
     top: 0;
     left: 0;
     right: 0;
-    gap: 1rem;
+
     width: 100%;
-    padding-inline: 4rem;
+    padding-inline: 2rem;
     padding-block: 30px;
     background-color: var(--off-black);
   }
 
   .header-img {
     display: block;
-    position: relative;
+    position: absolute;
     top: 0;
-    bottom: 0;
+    left: 0;
+    z-index: 50;
+    padding: 2rem;
     justify-content: start;
   }
   .burger {
     display: flex;
     flex-direction: column;
     position: relative;
-    width: fit-content;
+    width: 100%;
     justify-content: end;
     padding: 10px;
     background-color: var(--off-black);
@@ -162,6 +163,7 @@ header {
 
     .burgerbtn {
       display: flex;
+      place-self: end;
       height: 2px;
       background-color: var(--off-white);
       width: 40px;
@@ -176,24 +178,24 @@ header {
       background-color: var(--off-white);
       width: 50px;
       justify-content: space-between;
-      transform: rotate(-133deg)
-        translateY(-9.5px) translateX(-2px);
+      transform: rotate(-135deg)
+        translateY(-9.5px) translateX(-0.5px);
       transition: 0.5s;
     }
 
-    .burgerbtn-open-two {
+    .burgerbtn-open-three {
       display: flex;
       height: 5px;
       background-color: var(--off-white);
       width: 50px;
       justify-content: space-between;
-      transform: rotate(135deg) translateY(8.8px)
-        translateX(2px);
+      transform: rotate(135deg) translateY(9.5px)
+        translateX(0.5px);
       transition: 0.5s;
     }
 
     .burgerbtn-open-one,
-    .burgerbtn-open-two {
+    .burgerbtn-open-three {
       place-self: end;
       z-index: 4;
       width: 25px;
@@ -218,15 +220,21 @@ header {
       flex-direction: column;
       gap: 0.5rem;
       position: static;
-      top: 0;
-      align-items: end;
       background-color: var(--off-black);
       z-index: 1;
       text-align: right;
       padding-inline: 1rem;
       padding-block: 1rem;
-      font-size: var(--p-light-font-size);
       height: max-content;
+    }
+
+    .burger-menu-point {
+      text-transform: uppercase;
+      font-weight: var(--font-weight-medium);
+    }
+
+    .burger-menu-point:hover {
+      color: var(--light-purple);
     }
   }
 }

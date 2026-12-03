@@ -122,11 +122,13 @@ footer {
 }
 
 .hero-section {
+  margin-top: var(--hero-margin);
   display: flex;
-  flex: 1 1 0;
-  position: relative;
+  flex-wrap: wrap;
+
   img {
-    max-width: 600px;
+    width: 100%;
+    max-width: 400px;
     margin-left: var(--fluid-16-60);
   }
 }
@@ -135,9 +137,8 @@ footer {
   display: flex;
   flex-direction: column;
   gap: 2rem;
+  min-width: 300px;
   justify-content: space-between;
-  position: absolute;
-  left: 400;
 }
 
 .hero-text-content-div {
@@ -161,6 +162,7 @@ footer {
   flex: 1 1 0;
   gap: 2rem;
   padding-block: 20px;
+  margin-inline: var(--margin-main);
 
   img {
     width: 100%;
