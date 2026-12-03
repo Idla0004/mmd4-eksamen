@@ -226,7 +226,10 @@ footer {
   max-width: 200px;
 }
 
-@media (width < 978px) {
+@media (width < 876px) {
+  .lobstermoon-wrapper {
+    align-items: center;
+  }
   .lobstermoon-deco-stars-div {
     display: none;
   }
@@ -235,10 +238,12 @@ footer {
 .lobstermoon-text-content-and-image-div {
   display: flex;
   flex-wrap: wrap-reverse;
+  justify-content: center;
   gap: 2rem;
 }
 
 .lobstermoon-text-content-div {
+  width: var(--homepage-button-length);
 }
 
 .lobstermoon-description {
@@ -255,13 +260,19 @@ footer {
 }
 
 .lobstermoon-image-div {
-  width: 100%;
-  max-width: 400px;
+  width: var(--homepage-button-length);
   background-color: var(--off-black);
   padding-block: 3rem;
   padding-inline: 6rem;
 }
 
 .lobstermoon-button-div {
-  width: 400px;
+  margin-block: 1rem;
+  display: flex;
+  justify-content: center;
+
+  div button {
+    padding-inline: 40px;
+    width: var(--homepage-button-length);
+  }
 }
