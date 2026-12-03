@@ -7,6 +7,8 @@ html {
   margin: auto;
 }
 
+/* GRID */
+
 body {
   display: grid;
   grid-template-columns:
@@ -43,18 +45,24 @@ section * {
 
 :root {
   /* SPACING */
-  --fluid-24-240: clamp(
-    1.5rem,
-    -4.2857rem + 25.7143cqi,
-    15rem
+  --fluid-30-35: clamp(
+    1.875rem,
+    1.7708rem + 0.463cqi,
+    2.1875rem
   );
-  --margin-main: var(--fluid-16-60);
 
   --fluid-16-60: clamp(
     1rem,
     0.0833rem + 4.0741vw,
     3.75rem
   );
+
+  /* SPACING TOKENS  */
+
+  --margin-main: var(--fluid-16-60);
+  --section-spacing: var(--fluid-30-35);
+
+  /* COLORS */
 
   --dark-purple: oklch(24.183% 0.02693 297.438);
   --off-white: oklch(97.549% 0.01599 64.506);
@@ -133,11 +141,6 @@ section * {
     0.7917rem + 0.3704cqi,
     1.125rem
   );
-  /* clamp(
-    1rem,
-    -0.4205rem + 2.2727vw,
-    1.625rem
-  ); */
 
   /* Button styling */
   --btn-padding-block: 12px;
@@ -150,6 +153,7 @@ section * {
 }
 
 @theme inline {
+  /* COLOR TOKENS */
   --color-background: var(--dark-purple);
   --color-foreground: var(--off-white);
   --text-color: var(--off-white);
@@ -160,6 +164,7 @@ section * {
   --low-opacity-dark-card-background: var(
     --low-opacity-off-black
   );
+  /*  FONT TOKENS */
   --font-serif: var(--font-manufacturing-consent);
   --font-sans: var(--font-roboto-condensed);
 }
