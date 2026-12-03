@@ -63,11 +63,18 @@ section * {
     5rem
   );
 
+  --fluid-300-400: clamp(
+    18.75rem,
+    16.6667rem + 9.2593vw,
+    25rem
+  );
+
   /* SPACING TOKENS  */
 
   --margin-main: var(--fluid-16-60);
   --section-spacing: var(--fluid-30-35);
   --hero-margin: var(--fluid-20-80);
+  --homepage-button-length: var(--fluid-300-400);
 
   /* COLORS */
 
@@ -151,7 +158,7 @@ section * {
 
   /* Button styling */
   --btn-padding-block: 12px;
-  --btn-padding-inline: 20px;
+  --btn-padding-inline: 30px;
   --btn-text-transform: uppercase;
   --btn-font-size: var(--CTA-font-size);
   --btn-padding: var(--btn-padding-block)

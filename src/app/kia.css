@@ -1,20 +1,3 @@
-/* STORYBLOK BUTTON */
-
-.storyblok-button {
-  border: 2px solid var(--parchment-yellow);
-  color: var(--parchment-yellow);
-  padding-block: 8px;
-  padding-inline: 40px;
-  font-weight: var(--font-weight-medium);
-  text-transform: uppercase;
-  cursor: pointer;
-}
-
-.storyblok-button:hover {
-  background-color: var(--parchment-yellow);
-  color: var(--dark-purple);
-}
-
 /* FOOTER */
 
 .footer-wrapper {
@@ -122,7 +105,7 @@ footer {
 }
 
 .hero-section {
-  margin-top: var(--hero-margin);
+  margin-block: var(--hero-margin);
   display: flex;
   flex-wrap: wrap;
 
@@ -145,6 +128,19 @@ footer {
   display: flex;
   flex-direction: column;
   gap: 1rem;
+}
+
+.section-headline {
+  h1 {
+    font-family: var(--font-serif);
+    font-size: var(--h1-font-size);
+  }
+}
+
+.hero-description {
+  p {
+    font-weight: var(--font-weight-medium);
+  }
 }
 
 .hero-button {
@@ -184,9 +180,9 @@ footer {
 }
 
 .section-headline {
-  h1 {
+  h2 {
     font-family: var(--font-serif);
-    font-size: var(--h1-font-size);
+    font-size: var(--h2-font-size);
   }
 }
 
@@ -200,4 +196,83 @@ footer {
   width: 100%;
   display: flex;
   justify-content: end;
+}
+
+/* SECTION 3 HOMEPAGE - LOBSTER MOON SHOP */
+
+.lobstermoon-section {
+  background-image: url("/assets/bg_purple_wood.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-clip: padding-box;
+  margin-block: var(--section-spacing);
+}
+
+.lobstermoon-wrapper {
+  margin-block: var(--section-spacing);
+  margin-inline: var(--margin-main);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: end;
+}
+
+.lobstermoon-deco-stars-div {
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  margin: 2rem;
+  max-width: 200px;
+}
+
+@media (width < 876px) {
+  .lobstermoon-wrapper {
+    align-items: center;
+  }
+  .lobstermoon-deco-stars-div {
+    display: none;
+  }
+}
+
+.lobstermoon-text-content-and-image-div {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.lobstermoon-text-content-div {
+  width: var(--homepage-button-length);
+}
+
+.lobstermoon-description {
+  max-width: 380px;
+  p {
+    font-size: var(--h3-font-size);
+    text-transform: uppercase;
+  }
+}
+
+.lobstermoon-headline h2 {
+  font-size: var(--h2-font-size);
+  font-family: var(--font-serif);
+}
+
+.lobstermoon-image-div {
+  width: var(--homepage-button-length);
+  background-color: var(--off-black);
+  padding-block: 3rem;
+  padding-inline: 6rem;
+}
+
+.lobstermoon-button-div {
+  margin-block: 1rem;
+  display: flex;
+  justify-content: center;
+
+  div button {
+    padding-inline: 40px;
+    width: var(--homepage-button-length);
+  }
 }
