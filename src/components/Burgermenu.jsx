@@ -48,14 +48,42 @@ export default function Burgermenu() {
             isOpen ? "hidden" : "dropdown-content"
           }`}
         >
-          <Link href={"/"}>Home</Link>
-          <Link href={"/"}>Work With Me</Link>
-          <Link href={"/"}>
+          <Link
+            className="burger-menu-point"
+            href={"/"}
+          >
+            Home
+          </Link>
+          <Link
+            className="burger-menu-point"
+            href={"/"}
+          >
+            Work With Me
+          </Link>
+          <Link
+            className="burger-menu-point"
+            href={"/"}
+          >
             Personal Tarot Reading
           </Link>
-          <Link href={"/"}>The Blog</Link>
-          <Link href={"/"}>Booking</Link>
-          <Link href={"/"}>Contact</Link>
+          <Link
+            className="burger-menu-point"
+            href={"/"}
+          >
+            The Blog
+          </Link>
+          <Link
+            className="burger-menu-point"
+            href={"/"}
+          >
+            Booking
+          </Link>
+          <Link
+            className="burger-menu-point"
+            href={"/"}
+          >
+            Contact
+          </Link>
         </div>
       </div>
     </div>
