@@ -276,3 +276,70 @@ footer {
     width: var(--homepage-button-length);
   }
 }
+
+/* SECTION 4 HOMEPAGE - COC  */
+
+.coc-section {
+  background-image: url("/assets/bg_purple_wood.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-clip: padding-box;
+  margin-block: var(--section-spacing);
+}
+
+.coc-wrapper {
+  margin-block: var(--section-spacing);
+  margin-inline: var(--margin-main);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: start;
+}
+
+.coc-deco-moons-div {
+  position: absolute;
+  top: -50;
+  max-width: 600px;
+}
+
+.coc-text-content-and-image-div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.coc-text-content-div {
+  width: var(--homepage-button-length);
+}
+
+.coc-description {
+  max-width: 380px;
+  p {
+    font-size: var(--h3-font-size);
+    text-transform: uppercase;
+  }
+}
+
+.coc-headline h2 {
+  font-size: var(--h2-font-size);
+  font-family: var(--font-serif);
+}
+
+.coc-image-div {
+  width: var(--homepage-button-length);
+  background-color: var(--off-black);
+  padding-block: 3rem;
+  padding-inline: 6rem;
+}
+
+.coc-button-div {
+  margin-block: 1rem;
+  display: flex;
+  justify-content: center;
+
+  div button {
+    padding-inline: 40px;
+    width: var(--homepage-button-length);
+  }
+}

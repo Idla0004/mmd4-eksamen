@@ -1,3 +1,4 @@
+import COC from "@/components/home/coc/COC";
 import Hero from "@/components/home/hero/Hero";
 import LobsterMoon from "@/components/home/lobstermoon/LobsterMoon";
 import PersonalTarot from "@/components/home/personaltarot/PersonalTarot";
@@ -21,7 +22,8 @@ export const getStoryblokApi = storyblokInit({
     hero_section: Hero,
     testimonials: Testimonials,
     testimonial: TestimonialCard,
-    lobster_moon: LobsterMoon,
+    lobster_moon_section: LobsterMoon,
+    coc_section: COC,
   },
   apiOptions: {
     region: "eu",
