@@ -14,16 +14,6 @@ export default function FreeTarotSpread({
       className="free-tarot-section"
     >
       <div className="free-tarot-post-wrapper">
-        {blok.image?.filename && (
-          <img
-            src={blok.image.filename}
-            alt={
-              blok.image.alt ||
-              blok.headline ||
-              ""
-            }
-          />
-        )}
         <div className="free-tarot-text-content-and-button-div">
           <div className="free-tarot-text-content-div">
             <FreeTarotHeadline
@@ -43,6 +33,16 @@ export default function FreeTarotSpread({
             ></StoryblokButtonPurple>
           </div>
         </div>
+        {blok.image?.filename && (
+          <img
+            src={blok.image.filename}
+            alt={
+              blok.image.alt ||
+              blok.headline ||
+              ""
+            }
+          />
+        )}
       </div>
     </section>
   );

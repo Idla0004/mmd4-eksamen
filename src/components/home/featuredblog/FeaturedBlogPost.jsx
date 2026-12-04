@@ -17,6 +17,9 @@ export default function FeaturedBlogPost({
     >
       <div className="featured-blog-post-wrapper">
         <div className="featured-blog-post-image-and-headline-div">
+          <FeaturedBlogPostHeadline
+            headline={blok.headline}
+          ></FeaturedBlogPostHeadline>
           {blok.image?.filename && (
             <img
               src={blok.image.filename}
@@ -27,10 +30,6 @@ export default function FeaturedBlogPost({
               }
             />
           )}
-
-          <FeaturedBlogPostHeadline
-            headline={blok.headline}
-          ></FeaturedBlogPostHeadline>
         </div>
         <div className="featured-blog-post-text-content-and-button-div">
           <FeaturedBlogSubheadline
@@ -51,6 +50,18 @@ export default function FeaturedBlogPost({
               button={blok.button}
             ></StoryblokButtonPurple>
           </div>
+        </div>
+        <div className="featured-blog-post-stars-div">
+          {blok.stars_image?.filename && (
+            <img
+              src={blok.stars_image.filename}
+              alt={
+                blok.stars_image.alt ||
+                blok.headline ||
+                ""
+              }
+            />
+          )}
         </div>
       </div>
     </section>
