@@ -7,6 +7,7 @@ import PersonalTarot from "@/components/home/personaltarot/PersonalTarot";
 import TestimonialCard from "@/components/home/Testimonials/TestimonialCard";
 import Testimonials from "@/components/home/Testimonials/Testimonials";
 import Page from "@/components/Page";
+import PageWork from "@/components/PageWork";
 
 import {
   apiPlugin,

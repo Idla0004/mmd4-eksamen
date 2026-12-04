@@ -23,7 +23,7 @@ const Header = () => {
           </Link>
           <Link
             className="header-text"
-            href={"/"}
+            href={"/work"}
           >
             Work with me
           </Link>
