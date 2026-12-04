@@ -394,3 +394,203 @@ header {
     }
   }
 }
+
+/* WORK WITH ME */
+.work-with-me-section {
+  gap: 1.5rem;
+  background-image: url(/assets/bg_wood_transparent.webp);
+  padding-block: 2rem;
+}
+
+.work-with-me-headline {
+  font-family: var(--font-serif);
+  font-size: var(--h2-font-size);
+}
+
+.work-with-me-button {
+  margin-inline-start: auto;
+}
+
+/* WORK WITH ME CARD */
+.work-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--off-black);
+  width: 100%;
+  max-width: 280px;
+  height: 430px;
+  margin-inline: auto;
+  align-items: stretch;
+  border-top-left-radius: 600px;
+  border-top-right-radius: 600px;
+  border: var(--light-purple) 2px solid;
+
+  img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-top-left-radius: 600px;
+    border-top-right-radius: 600px;
+  }
+
+  .work-title-and-btn {
+    display: flex;
+    flex-direction: column;
+    padding-inline: 1rem;
+    padding-block: 1rem;
+    flex: 1;
+  }
+
+  .work-headline {
+    font-size: var(--h3-font-size);
+    text-transform: uppercase;
+    align-self: flex-start;
+  }
+
+  button {
+    font-size: 16px;
+    align-self: flex-end;
+    margin-top: auto;
+  }
+}
+
+/* DIALOG BOX */
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 50;
+}
+
+.dialog-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--off-black);
+  border: var(--light-purple) 1px solid;
+  padding: 1rem;
+  width: min(500px, 90vw);
+  z-index: 60;
+}
+
+.dialog-headline-and-close-btn {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  place-content: start;
+
+  .dialog-headline {
+    font-size: var(--h3-font-size);
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+    width: fit-content;
+    place-self: flex-start;
+    padding-inline-start: 1rem;
+  }
+
+  .close-dialog-btn {
+    place-self: flex-end;
+    margin-bottom: 1rem;
+  }
+
+  .purple-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+.dialog-text-area {
+  display: flex;
+  flex-direction: column;
+  gap: 10;
+  padding-inline: 1rem;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--p-light-font-size);
+
+  .dialog-subhead {
+    font-size: 18px;
+    font-weight: var(--font-weight-medium);
+  }
+
+  .dialog-endtext {
+    font-size: 14px;
+    font-style: italic;
+    font-weight: var(--font-weight-light);
+  }
+}
+
+/* WORK CARDS CAROUSEL */
+.embla-work {
+  position: relative;
+}
+
+.embla-work-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.embla-work-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.embla-work-slide {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+@media (max-width: 1285px) {
+  .embla-work-container {
+    justify-content: flex-start;
+    gap: 0;
+  }
+  .embla-work-slide {
+    flex: 0 0 50%;
+    min-width: 0;
+    padding-inline: 25px;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 799px) {
+  .embla-work-slide {
+    flex: 0 0 100%;
+    padding-inline: 40px;
+  }
+}
+
+.embla-work-prev,
+.embla-work-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: none;
+  border: none;
+  color: var(--light-purple);
+  border: var(--light-purple) 1px solid;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.embla-work-prev {
+  left: 0rem;
+  svg {
+    margin-right: 1.4px;
+  }
+}
+.embla-work-next {
+  right: 0rem;
+  svg {
+    margin-left: 1.4px;
+  }
+}
+
+.embla-work-prev:hover,
+.embla-work-next:hover {
+  color: var(--dark-purple);
+  background-color: var(--light-purple);
+  transition: 0.5s;
+}
