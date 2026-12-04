@@ -3,6 +3,7 @@ import { connection } from "next/server";
 import { getStoryblokApi } from "@/lib/storyblok";
 import { StoryblokStory } from "@storyblok/react/rsc";
 import AboutMariia from "@/components/work/AboutMariia";
+import Bio from "@/components/work/Bio";
 
 async function StoryblokContent() {
   await connection();
@@ -21,6 +22,7 @@ export default function Work() {
   return (
     <main className="page">
       <AboutMariia></AboutMariia>
+      <Bio></Bio>
       <Suspense
         fallback={<p>loading content...</p>}
       >
