@@ -16,15 +16,19 @@ export default function FreeTarotSpread({
       <div className="free-tarot-post-wrapper">
         <div className="free-tarot-text-content-and-button-div">
           <div className="free-tarot-text-content-div">
-            <FreeTarotHeadline
-              headline={blok.headline}
-            ></FreeTarotHeadline>
-            <FreeTarotSubheadline
-              subheadline={blok.subheadline}
-            ></FreeTarotSubheadline>
-            <FreeTarotDescription
-              description={blok.description}
-            ></FreeTarotDescription>
+            <div>
+              <FreeTarotHeadline
+                headline={blok.headline}
+              ></FreeTarotHeadline>
+            </div>
+            <div className="free-tarot-subheadline-and-description">
+              <FreeTarotSubheadline
+                subheadline={blok.subheadline}
+              ></FreeTarotSubheadline>
+              <FreeTarotDescription
+                description={blok.description}
+              ></FreeTarotDescription>
+            </div>
           </div>
           <div className="free-tarot-button">
             <StoryblokButtonPurple

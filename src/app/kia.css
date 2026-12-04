@@ -305,6 +305,7 @@ footer {
 
   img {
     max-width: 400px;
+    width: 100%;
   }
 }
 
@@ -383,6 +384,7 @@ footer {
   gap: clamp(1.25rem, 0rem + 5.5556vw, 5rem);
   flex-wrap: wrap;
   position: relative;
+  justify-content: center;
 }
 
 .featured-blog-post-image-and-headline-div {
@@ -446,7 +448,72 @@ footer {
   .featured-blog-post-stars-div {
     display: none;
   }
-  .featured-blog-post-wrapper {
+}
+
+/* SECTION 7 HOMEPAGE - FREE TAROT SPREADS */
+
+.free-tarot-section {
+  background-image: url("/assets/bg_purple_wood.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-clip: padding-box;
+  margin-block: var(--section-spacing);
+}
+
+.free-tarot-post-wrapper {
+  margin-block: var(--section-spacing);
+  margin-inline: var(--margin-main);
+  display: flex;
+  gap: clamp(1.25rem, 0rem + 5.5556vw, 5rem);
+  flex-wrap: wrap-reverse;
+  position: relative;
+  justify-content: center;
+
+  img {
+    max-width: 500px;
+    width: 100%;
+  }
+}
+
+.free-tarot-text-content-and-button-div {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  gap: 1rem;
+}
+
+.free-tarot-text-content-div {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.free-tarot-subheadline-and-description {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.free-tarot-headline h2 {
+  font-size: var(--h2-font-size);
+  font-family: var(--font-serif);
+}
+.free-tarot-description {
+  max-width: 380px;
+  font-size: var(--p-font-size);
+}
+.free-tarot-subheadline {
+  font-size: var(--h3-font-size);
+  text-transform: uppercase;
+  font-weight: var(--font-weight-medium);
+}
+
+.free-tarot-button {
+  margin-top: auto;
+}
+
+@media (width < 876px) {
+  .free-tarot-wrapper {
     justify-content: center;
   }
 }
