@@ -1,8 +1,9 @@
 "use client";
 import FreeTarotDescription from "./FreeTarotDescription";
 import FreeTarotHeadline from "./FreeTarotHeadline";
-import StoryblokButton from "../../StoryblokButton";
+import StoryblokButtonPurple from "../../StoryblokButtonPurple";
 import { storyblokEditable } from "@storyblok/react/rsc";
+import FreeTarotSubheadline from "./FreeTarotSubheadline";
 
 export default function FreeTarotSpread({
   blok,
@@ -28,15 +29,18 @@ export default function FreeTarotSpread({
             <FreeTarotHeadline
               headline={blok.headline}
             ></FreeTarotHeadline>
+            <FreeTarotSubheadline
+              subheadline={blok.subheadline}
+            ></FreeTarotSubheadline>
             <FreeTarotDescription
               description={blok.description}
             ></FreeTarotDescription>
           </div>
           <div className="free-tarot-button">
-            <StoryblokButton
+            <StoryblokButtonPurple
               button_text={blok.button_text}
               button={blok.button}
-            ></StoryblokButton>
+            ></StoryblokButtonPurple>
           </div>
         </div>
       </div>
