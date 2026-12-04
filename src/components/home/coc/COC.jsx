@@ -3,20 +3,22 @@ import COCDescription from "./COCDescription";
 import COCHeadline from "./COCHeadline";
 import StoryblokButtonLight from "../../StoryblokButtonLight";
 import { storyblokEditable } from "@storyblok/react/rsc";
+import COCSubheadline from "./COCSubheadline";
+import COCBottomQuote from "./COCBottomQuote";
 
 export default function COC({ blok }) {
   return (
     <section
       {...storyblokEditable(blok)}
-      className="lobstermoon-and-coc-section"
+      className="coc-section"
     >
       <div className="coc-wrapper">
         <div className="coc-deco-moons-div">
-          {blok.starsimage?.filename && (
+          {blok.moonsimage?.filename && (
             <img
-              src={blok.starsimage.filename}
+              src={blok.moonsimage.filename}
               alt={
-                blok.starsimage.alt ||
+                blok.moonsimage.alt ||
                 blok.headline ||
                 ""
               }
@@ -24,15 +26,6 @@ export default function COC({ blok }) {
           )}
         </div>
         <div className="coc-text-content-and-image-div">
-          <div className="coc-text-content-div">
-            <LobsterHeadline
-              headline={blok.headline}
-            ></LobsterHeadline>
-            <LobsterDescription
-              description={blok.description}
-            ></LobsterDescription>
-          </div>
-
           <div className="coc-image-div">
             {blok.image?.filename && (
               <img
@@ -44,6 +37,20 @@ export default function COC({ blok }) {
                 }
               />
             )}
+          </div>
+          <div className="coc-text-content-div">
+            <COCHeadline
+              headline={blok.headline}
+            ></COCHeadline>
+            <COCSubheadline
+              subheadline={blok.subheadline}
+            ></COCSubheadline>
+            <COCDescription
+              description={blok.description}
+            ></COCDescription>
+            <COCBottomQuote
+              bottom_quote={blok.bottom_quote}
+            ></COCBottomQuote>
           </div>
         </div>
         <div className="coc-button-div">
