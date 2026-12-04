@@ -5,13 +5,13 @@ import {
 
 export default function Page({ blok }) {
   return (
-    <main>
+    <div className="main-wrapper">
       {blok.body?.map((nestedBlok) => (
         <StoryblokServerComponent
           blok={nestedBlok}
           key={nestedBlok._uid}
         />
       ))}
-    </main>
+    </div>
   );
 }

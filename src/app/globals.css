@@ -20,13 +20,13 @@ body {
   grid-template-rows: auto;
 }
 
-.page {
+main {
   display: grid;
   grid-template-columns: subgrid;
   grid-column: full;
 }
 
-main {
+.main-wrapper {
   display: grid;
   grid-template-columns: subgrid;
   grid-column: full;
