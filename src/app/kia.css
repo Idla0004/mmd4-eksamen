@@ -1,4 +1,4 @@
-/* FOOTER */
+/*********** FOOTER ***********/
 
 .footer-wrapper {
   grid-column: full-start / full-end;
@@ -94,6 +94,8 @@ footer {
   font-weight: var(--font-weight-light);
   font-style: italic;
 }
+
+/*********** HOMEPAGE ***********/
 
 /* HERO */
 
@@ -517,3 +519,5 @@ footer {
     justify-content: center;
   }
 }
+
+/************ WORK WITH ME PAGE ***********/
