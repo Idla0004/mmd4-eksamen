@@ -5,7 +5,6 @@
   border: var(--parchment-yellow) 1px solid;
   color: var(--parchment-yellow);
   font-size: var(--CTA-font-size);
-  font-weight: var(--font-weight-medium);
   padding: var(--btn-padding);
   text-transform: var(--btn-text-transform);
   transition: 0.5s;
@@ -13,6 +12,7 @@
 .yellow-btn:hover {
   background-color: var(--parchment-yellow);
   color: var(--dark-purple);
+  font-weight: var(--font-weight-medium);
   cursor: pointer;
 }
 
@@ -21,7 +21,6 @@
   border: var(--light-purple) 1px solid;
   color: var(--light-purple);
   font-size: var(--CTA-font-size);
-  font-weight: var(--font-weight-medium);
   padding: var(--btn-padding);
   text-transform: var(--btn-text-transform);
   transition: 0.5s;
@@ -29,6 +28,7 @@
 .purple-btn:hover {
   background-color: var(--light-purple);
   color: var(--dark-purple);
+  font-weight: var(--font-weight-medium);
   cursor: pointer;
 }
 
@@ -37,7 +37,6 @@
   border: var(--off-white) 1px solid;
   color: var(--off-white);
   font-size: var(--CTA-font-size);
-  font-weight: var(--font-weight-medium);
   padding: var(--btn-padding);
   text-transform: var(--btn-text-transform);
   transition: 0.5s;
@@ -45,6 +44,7 @@
 .white-btn:hover {
   background-color: var(--off-white);
   color: var(--dark-purple);
+  font-weight: var(--font-weight-medium);
   cursor: pointer;
 }
 
@@ -408,7 +408,9 @@ header {
 }
 
 .work-with-me-button {
-  margin-inline-start: auto;
+  display: flex;
+  width: 100%;
+  place-content: end;
 }
 
 /* WORK WITH ME CARD */
@@ -533,7 +535,7 @@ header {
 .embla-work-container {
   display: flex;
   justify-content: center;
-  gap: 50px;
+  gap: 6rem;
 }
 
 .embla-work-slide {
@@ -576,13 +578,13 @@ header {
 }
 
 .embla-work-prev {
-  left: 0rem;
+  left: -10px;
   svg {
     margin-right: 1.4px;
   }
 }
 .embla-work-next {
-  right: 0rem;
+  right: -10px;
   svg {
     margin-left: 1.4px;
   }

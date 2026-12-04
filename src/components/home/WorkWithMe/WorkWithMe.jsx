@@ -1,6 +1,6 @@
 "use client";
 import { storyblokEditable } from "@storyblok/react";
-import StoryblokButton from "@/components/StoryblokButton";
+import StoryblokButtonLight from "@/components/StoryblokButtonLight";
 import WorkCardsCarousel from "./WorkWithMeCarousel";
 
 const WorkWithMe = ({ blok }) => {
@@ -16,12 +16,12 @@ const WorkWithMe = ({ blok }) => {
       <div className="work-with-me-content-wrapper">
         <WorkCardsCarousel cards={workcards} />
       </div>
-      <button className="work-with-me-button">
-        <StoryblokButton
+      <div className="work-with-me-button">
+        <StoryblokButtonLight
           button_text={blok.button_text}
           button={blok.button}
-        ></StoryblokButton>
-      </button>
+        ></StoryblokButtonLight>
+      </div>
     </section>
   );
 };
