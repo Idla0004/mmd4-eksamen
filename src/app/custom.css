@@ -5,6 +5,7 @@
   border: var(--parchment-yellow) 1px solid;
   color: var(--parchment-yellow);
   font-size: var(--CTA-font-size);
+  font-weight: var(--font-weight-medium);
   padding: var(--btn-padding);
   text-transform: var(--btn-text-transform);
   transition: 0.5s;
@@ -12,7 +13,6 @@
 .yellow-btn:hover {
   background-color: var(--parchment-yellow);
   color: var(--dark-purple);
-  font-weight: var(--font-weight-medium);
   cursor: pointer;
 }
 
@@ -21,6 +21,7 @@
   border: var(--light-purple) 1px solid;
   color: var(--light-purple);
   font-size: var(--CTA-font-size);
+  font-weight: var(--font-weight-medium);
   padding: var(--btn-padding);
   text-transform: var(--btn-text-transform);
   transition: 0.5s;
@@ -28,7 +29,6 @@
 .purple-btn:hover {
   background-color: var(--light-purple);
   color: var(--dark-purple);
-  font-weight: var(--font-weight-medium);
   cursor: pointer;
 }
 
@@ -37,6 +37,7 @@
   border: var(--off-white) 1px solid;
   color: var(--off-white);
   font-size: var(--CTA-font-size);
+  font-weight: var(--font-weight-medium);
   padding: var(--btn-padding);
   text-transform: var(--btn-text-transform);
   transition: 0.5s;
@@ -44,7 +45,6 @@
 .white-btn:hover {
   background-color: var(--off-white);
   color: var(--dark-purple);
-  font-weight: var(--font-weight-medium);
   cursor: pointer;
 }
 

@@ -3,7 +3,7 @@ export default function PersonalTarotHeadline({
 }) {
   return (
     <div className="personal-tarot-headline section-headline">
-      <h1>{headline}</h1>
+      <h2>{headline}</h2>
     </div>
   );
 }
