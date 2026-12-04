@@ -18,12 +18,12 @@ async function StoryblokContent() {
 
 export default function Home() {
   return (
-    <div className="page">
+    <main className="page">
       <Suspense
         fallback={<p>loading content...</p>}
       >
         <StoryblokContent />
       </Suspense>
-    </div>
+    </main>
   );
 }

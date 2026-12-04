@@ -1,4 +1,4 @@
-/* FOOTER */
+/*********** FOOTER ***********/
 
 .footer-wrapper {
   grid-column: full-start / full-end;
@@ -94,6 +94,8 @@ footer {
   font-weight: var(--font-weight-light);
   font-style: italic;
 }
+
+/*********** HOMEPAGE ***********/
 
 /* HERO */
 
@@ -470,7 +472,7 @@ footer {
   justify-content: center;
 
   img {
-    max-width: 500px;
+    max-width: 600px;
     width: 100%;
   }
 }
@@ -515,5 +517,93 @@ footer {
 @media (width < 876px) {
   .free-tarot-wrapper {
     justify-content: center;
+  }
+}
+
+/************ WORK WITH ME PAGE ***********/
+
+.about-section-wrapper {
+  background-image: url("/assets/bg_nebula.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-clip: padding-box;
+}
+
+.about-section {
+  margin-block: var(--hero-margin);
+  margin-inline: var(--margin-main);
+  display: flex;
+  gap: 4rem;
+  flex-wrap: wrap;
+
+  .about-img-wrapper {
+    max-width: 500px;
+  }
+
+  img {
+    width: 100%;
+  }
+}
+
+.about-text-content-and-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  min-width: 300px;
+  justify-content: space-between;
+
+  h2 {
+    font-family: var(--font-serif);
+    font-size: var(--h2-font-size);
+  }
+}
+
+.about-text-div {
+  display: flex;
+  max-width: 500px;
+  gap: 2rem;
+
+  div {
+    max-width: 240px;
+    width: 50%;
+
+    p {
+      font-size: var(--p-font-size);
+    }
+  }
+}
+
+.about-capital-first-letter-div {
+  display: flex;
+}
+
+.about-first-letter {
+  font-family: var(--font-serif);
+  font-size: var(--h2-font-size);
+  margin-top: -0.5rem;
+}
+
+.about-second-column {
+  display: flex;
+  flex-direction: column;
+
+  .about-bottom-quote {
+    margin-top: auto;
+  }
+}
+
+.about-button-div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+@media (width < 876px) {
+  .about-section-wrapper {
+    justify-content: center;
+  }
+
+  .about-img-wrapper {
+    display: none;
   }
 }
