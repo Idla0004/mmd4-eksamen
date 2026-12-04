@@ -29,25 +29,25 @@ const Header = () => {
           </Link>
           <Link
             className="header-text"
-            href={"/"}
+            href={"/personal"}
           >
             Personal tarot reading
           </Link>
           <Link
             className="header-text"
-            href={"/"}
+            href={"/blog"}
           >
             The Blog
           </Link>
           <Link
             className="header-text"
-            href={"/"}
+            href={"/booking"}
           >
             Booking
           </Link>
           <Link
             className="header-text"
-            href={"/"}
+            href={"/contact"}
           >
             Contact
           </Link>

@@ -56,31 +56,31 @@ export default function Burgermenu() {
           </Link>
           <Link
             className="burger-menu-point"
-            href={"/"}
+            href={"/work"}
           >
             Work With Me
           </Link>
           <Link
             className="burger-menu-point"
-            href={"/"}
+            href={"/personal"}
           >
             Personal Tarot Reading
           </Link>
           <Link
             className="burger-menu-point"
-            href={"/"}
+            href={"/blog"}
           >
             The Blog
           </Link>
           <Link
             className="burger-menu-point"
-            href={"/"}
+            href={"/booking"}
           >
             Booking
           </Link>
           <Link
             className="burger-menu-point"
-            href={"/"}
+            href={"/contact"}
           >
             Contact
           </Link>

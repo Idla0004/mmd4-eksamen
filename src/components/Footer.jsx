@@ -24,7 +24,7 @@ const Footer = () => {
             ></Image>
             <Link
               className="footer-link"
-              href={"/"}
+              href={"/contact"}
             >
               CONTACT
             </Link>
