@@ -31,10 +31,7 @@ const BioDialogBox = () => {
               }
             ></Image>
             <div className="bio-dialog-text-area">
-              <Dialog.Title className="bio-dialog-headline">
-                Bio and Occult Vitae
-              </Dialog.Title>
-              <h3 className="bio-dialog-subhead">
+              <h3 className="bio-dialog-headline">
                 Bio
               </h3>
               <h4 className="bio-dialog-sub-subhead">
@@ -70,22 +67,49 @@ const BioDialogBox = () => {
             </div>
           </div>
           <div className="bio-dialog-occult-vitae-div">
-            <h3 className="bio-dialog-subhead">
+            <h3 className="bio-dialog-headline">
               OccultVitae
             </h3>
             <div className="bio-dialog-occult-vitae-text-div">
               <h4 className="bio-dialog-sub-subhead">
-                Sub
+                Esoteric Training & Courses
               </h4>
-              <Dialog.Description>
-                <ol>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                </ol>
-              </Dialog.Description>
+
+              <ul>
+                <li>
+                  Day of the Dead / All Souls Day
+                  - Ritual workshops by Ida Van
+                  Der Lee (Københavns Kommune -
+                  Vester Kirkegård)
+                </li>
+                <li>
+                  Esoteric astrology at
+                  Astrologiskolen with Jona
+                  Olavsdottir in Copenhagen
+                </li>
+                <li>
+                  Biddy Tarot Certified Tarot
+                  Advisor. 
+                </li>
+                <li>
+                  Plus various online courses from
+                  esoteric teachers, modern
+                  witches, magicians and tarot
+                  readers: Marco Visconti, Linda
+                  Rauch, Liz Worth, Sarah Faith
+                  Gottesdiener, Mami Onami, Gina
+                  Spriggs etc.
+                </li>
+                <li>
+                  Clairvoyance school in
+                  Copenhagen
+                </li>
+                <li>
+                  Clairvoyance course in
+                  Klampenborg
+                </li>
+              </ul>
+
               <h4 className="bio-dialog-sub-subhead">
                 Sub
               </h4>

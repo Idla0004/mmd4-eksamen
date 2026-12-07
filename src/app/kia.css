@@ -662,7 +662,7 @@ footer {
   background-color: var(--off-black);
   border: var(--light-purple) 1px solid;
   padding: 1rem;
-  width: min(500px, 90vw);
+  width: min(900px, 90vw);
   height: min(700px, 85vh);
   max-height: 85vh;
   display: flex;
@@ -697,6 +697,22 @@ footer {
   }
 }
 
+.bio-dialog-img-and-title-text-div {
+  display: flex;
+  flex-direction: row;
+
+  h3 {
+    font-size: var(--h2-font-size);
+    font-family: var(--font-serif);
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    max-width: 400px;
+  }
+}
+
 .bio-dialog-text-area {
   display: flex;
   flex-direction: column;
@@ -704,16 +720,37 @@ footer {
   padding-inline: 1rem;
   font-weight: var(--font-weight-normal);
   font-size: var(--p-light-font-size);
+}
 
-  .bio-dialog-subhead {
-    font-size: 18px;
-    font-weight: var(--font-weight-medium);
+.bio-dialog-subhead {
+  font-size: 18px;
+  font-weight: var(--font-weight-medium);
+}
+
+.bio-dialog-sub-subhead {
+  font-size: var(--p-font-size);
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+}
+
+.bio-dialog-occult-vitae-div {
+  h3 {
+    font-size: var(--h2-font-size);
+    font-family: var(--font-serif);
+  }
+}
+
+.bio-dialog-occult-vitae-text-div {
+  h4 {
+    margin-block: 0.5rem;
   }
 
-  .bio-dialog-endtext {
-    font-size: 14px;
-    font-style: italic;
-    font-weight: var(--font-weight-light);
+  ul {
+    padding-inline: 2rem;
+  }
+  li {
+    list-style-type: disc;
+    list-style-position: outside;
   }
 }
 
