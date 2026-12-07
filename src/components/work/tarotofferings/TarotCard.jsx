@@ -41,7 +41,7 @@ const TarotCard = ({
           )
         }
       >
-        read more
+        {`${isClicked ? "show less" : "show more"}`}
       </button>
     </div>
   );
