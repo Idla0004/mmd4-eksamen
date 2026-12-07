@@ -598,6 +598,8 @@ header {
 }
 
 /* PERSONAL TAROT READING PAGE */
+
+/* PERSONAL TAROT INTRODUCTION */
 .personal-reading-section {
   background-image: url(/assets/work-with-me-top-bg.webp);
   padding-block: 4rem;
@@ -663,6 +665,81 @@ header {
     .personal-reading-section,
     .personal-top-wrapper {
       padding-inline: 0;
+    }
+  }
+}
+
+/* MY READING STYLE */
+.reading-background {
+  grid-column: full;
+  grid-template-columns: subgrid;
+  display: grid;
+  background-image: url(/assets/bg_moon.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-block: 2rem;
+  margin-block-start: 2rem;
+
+  @media (max-width: 1266px) {
+    background-image: url(/assets/full-moon-bg.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-clip: padding-box;
+  }
+}
+
+.my-reading-style-section {
+  .my-reading-style-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+
+    .my-reading-headline {
+      font-family: var(--font-serif);
+      font-size: var(--h2-font-size);
+      align-self: center;
+      margin-block-start: 5rem;
+    }
+
+    .moon-phases {
+      height: 100%;
+      width: 100%;
+      max-width: 400px;
+      place-self: center;
+    }
+
+    .my-reading-text-wrapper {
+      display: flex;
+      flex-direction: column;
+      padding-inline: 4rem;
+      padding-block: 2rem;
+      background-color: var(
+        --low-opacity-off-black
+      );
+      max-width: 1050px;
+      margin-inline: auto;
+
+      .my-reading-text-content {
+        display: flex;
+        gap: 2rem;
+        margin-block-end: 2rem;
+      }
+
+      .my-reading-text-blok {
+        max-width: 430px;
+        line-height: 1.8;
+      }
+
+      .my-reading-btn {
+        align-self: flex-end;
+      }
+    }
+  }
+
+  @media (max-width: 701px) {
+    .my-reading-text-wrapper,
+    .my-reading-text-content {
+      flex-direction: column;
     }
   }
 }
