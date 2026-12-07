@@ -22,14 +22,36 @@ export default function TarotCarousel({
         ref={emblaRef}
       >
         <div className="embla-container">
-          {tarotcards.map((tarotcard) => (
-            <div
-              className="embla-slide"
-              key={tarotcard._uid}
-            >
-              <TarotCard title={title} />
-            </div>
-          ))}
+          <div className="embla-slide">
+            <TarotCard
+              title={"online via zoom"}
+              src={"/assets/tarot_moon.webp"}
+              alt={
+                "image of tarot card: the moon"
+              }
+            />
+            <TarotCard
+              title={"face-to-face in copenhagen"}
+              src={"/assets/tarot_priestess.webp"}
+              alt={
+                "image of tarot card: the moon"
+              }
+            />
+            <TarotCard
+              title={"events"}
+              src={"/assets/tarot_hangedman.webp"}
+              alt={
+                "image of tarot card: the moon"
+              }
+            />
+            <TarotCard
+              title={"pdf readings"}
+              src={"/assets/tarot_star.webp"}
+              alt={
+                "image of tarot card: the moon"
+              }
+            />
+          </div>
         </div>
       </div>
       <button

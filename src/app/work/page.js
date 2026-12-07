@@ -4,6 +4,7 @@ import { getStoryblokApi } from "@/lib/storyblok";
 import { StoryblokStory } from "@storyblok/react/rsc";
 import AboutMariia from "@/components/work/about/AboutMariia";
 import Bio from "@/components/work/bio/Bio";
+import TarotOfferings from "@/components/work/tarotofferings/TarotOfferings";
 
 async function StoryblokContent() {
   await connection();
@@ -29,6 +30,7 @@ export default function Work() {
         {" "}
         <StoryblokContent />
       </Suspense>
+      <TarotOfferings></TarotOfferings>
     </main>
   );
 }

@@ -1,18 +1,26 @@
-const TarotCard = ({ blok }) => {
+import NextButtonYellow from "@/components/buttons/NextButtonYellow";
+import Image from "next/image";
+
+const TarotCard = ({ src, alt, title }) => {
   return (
-    <div className="testimonial-card">
-      {blok.quoteicon && (
-        <img
-          src={blok.quoteicon.filename}
-          alt={blok.name}
-          className="testimonial-card-image"
-        />
-      )}
-      <blockquote className="testimonial-card-quote">
-        {blok.quote}
+    <div className="tarot-offerings-card">
+      <Image
+        width={500}
+        height={500}
+        src={src}
+        alt={alt}
+        className="tarot-card-image"
+      />
+
+      <blockquote className="tarot-card-quote">
+        {title}
       </blockquote>
+      <NextButtonYellow
+        href={""}
+        title={"read more"}
+      ></NextButtonYellow>
     </div>
   );
 };
 
-export default TestimonialCard;
+export default TarotCard;

@@ -1,8 +1,13 @@
+import TarotCarousel from "./TarotCarousel";
+
 const TarotOfferings = () => {
   return (
-    <div className="tarot-offerings-wrapper">
-      <section className="tarot-offerings-section"></section>
-    </div>
+    <section className="tarot-offerings-section">
+      <div className="tarot-offerings-wrapper">
+        <h2>Tarot Offerings</h2>
+        <TarotCarousel></TarotCarousel>
+      </div>
+    </section>
   );
 };
 
