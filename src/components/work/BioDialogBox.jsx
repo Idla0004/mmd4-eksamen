@@ -262,13 +262,13 @@ const BioDialogBox = () => {
               <h4 className="bio-dialog-sub-subhead">
                 Various events
               </h4>
-              <Dialog.Description>
+              <p className="bio-dialog-various-intro">
                 Over the years, I’ve brought my
                 tarot and witchy hosting to a wide
                 range of events. Here are some of
                 the collaborators I’ve had the
                 pleasure of working with:
-              </Dialog.Description>
+              </p>
 
               <div className="bio-dialog-various-events-div">
                 <div className="bio-first-ul-div">
@@ -315,11 +315,11 @@ const BioDialogBox = () => {
                   <p>... and more</p>
                 </div>
               </div>
-              <Dialog.Description>
+              <p className="bio-dialog-end-text">
                 If you want to work with me feel
                 free to contact me:
                 lobstermoontarot@gmail.com
-              </Dialog.Description>
+              </p>
             </div>
           </div>
         </BioScrollBar>

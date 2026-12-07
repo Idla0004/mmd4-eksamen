@@ -18,12 +18,6 @@ export default function BioScrollBar({
       >
         <ScrollArea.Thumb className="ScrollAreaThumb" />
       </ScrollArea.Scrollbar>
-      <ScrollArea.Scrollbar
-        className="ScrollAreaScrollbar"
-        orientation="horizontal"
-      >
-        <ScrollArea.Thumb className="ScrollAreaThumb" />
-      </ScrollArea.Scrollbar>
       <ScrollArea.Corner className="ScrollAreaCorner" />
     </ScrollArea.Root>
   );
