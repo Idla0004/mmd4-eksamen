@@ -30,6 +30,8 @@ export default function TarotCarousel({
                 "image of tarot card: the moon"
               }
             />
+          </div>
+          <div className="tarot-embla-slide">
             <TarotCard
               title={"face-to-face in copenhagen"}
               src={"/assets/tarot_priestess.webp"}
@@ -37,6 +39,8 @@ export default function TarotCarousel({
                 "image of tarot card: the moon"
               }
             />
+          </div>
+          <div className="tarot-embla-slide">
             <TarotCard
               title={"events"}
               src={"/assets/tarot_hangedman.webp"}
@@ -44,6 +48,8 @@ export default function TarotCarousel({
                 "image of tarot card: the moon"
               }
             />
+          </div>
+          <div className="tarot-embla-slide">
             <TarotCard
               title={"pdf readings"}
               src={"/assets/tarot_star.webp"}
