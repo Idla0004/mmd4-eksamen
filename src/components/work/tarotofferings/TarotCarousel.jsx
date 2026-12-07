@@ -61,7 +61,7 @@ export default function TarotCarousel({
         </div>
       </div>
       <button
-        className="embla-prev"
+        className="tarot-embla-prev"
         onClick={() => emblaApi?.scrollPrev()}
       >
         <MdArrowBackIosNew
@@ -70,7 +70,7 @@ export default function TarotCarousel({
         />
       </button>
       <button
-        className="embla-next"
+        className="tarot-embla-next"
         onClick={() => emblaApi?.scrollNext()}
       >
         <MdArrowForwardIos

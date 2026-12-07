@@ -892,6 +892,7 @@ footer {
 
 .tarot-embla {
   position: relative;
+  margin-inline: 2rem;
 }
 
 .tarot-embla-viewport {
@@ -904,31 +905,69 @@ footer {
   display: flex;
   align-items: stretch;
   justify-content: space-between;
+  gap: 1rem;
 }
 
 .tarot-embla-slide {
   display: flex;
-  gap: 1rem;
-  flex: 0 0 25%;
+  flex: 0 0 20%;
   min-width: 0px;
-  padding-inline: 1.2rem;
 }
 
-@media (max-width: 1200px) {
-  .tarot-embla-slide {
-    flex: 0 0 50%;
-    padding-inline: 1.1rem;
+.tarot-embla-prev,
+.tarot-embla-next {
+  display: none;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  color: var(--parchment-yellow);
+  background: transparent;
+  border: var(--parchment-yellow) 1px solid;
+  margin: auto;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.tarot-embla-prev {
+  left: -45px;
+  svg {
+    margin-right: 1.4px;
   }
 }
 
-@media (max-width: 800px) {
+.tarot-embla-next {
+  right: -45px;
+  svg {
+    margin-left: 1.4px;
+  }
+}
+
+.tarot-embla-prev:hover,
+.tarot_embla-next:hover {
+  color: var(--dark-purple);
+  background-color: var(--parchment-yellow);
+  transition: 0.5s;
+}
+
+@media (max-width: 1200px) {
+  .tarot-embla-prev,
+  .tarot-embla-next {
+    display: block;
+  }
+  .tarot-embla-slide {
+    flex: 0 0 50%;
+    padding-inline: 0;
+  }
+}
+
+@media (max-width: 650px) {
   .tarot-embla-slide {
     flex: 0 0 100%;
     padding: 0;
   }
   .tarot-embla-viewport {
     overflow: hidden;
-    margin: auto;
     padding-inline: 0;
   }
 }
