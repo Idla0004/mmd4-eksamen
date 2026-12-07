@@ -638,6 +638,7 @@ footer {
 
 .bio-teaser-info-text {
   font-size: var(--p-font-size);
+  margin-bottom: 2rem;
 }
 
 .bio-dialog-box-closed {
