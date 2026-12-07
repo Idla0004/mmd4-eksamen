@@ -612,6 +612,9 @@ footer {
 
 /* SECTION 2 WORK PAGE - BIO AND OCCULT VITAE */
 
+.bio-section-wrapper {
+  margin-block: var(--section-spacing);
+}
 .bio-section {
   padding-inline: var(--margin-main);
   margin-top: var(--section-spacing);
