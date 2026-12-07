@@ -863,6 +863,17 @@ footer {
   }
 }
 
+.tarot-offerings-content-div {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+
+  .tarot-personal-btn-div {
+    display: flex;
+    justify-content: center;
+  }
+}
+
 .tarot-offerings-card {
   background-color: var(
     --low-opacity-light-purple
