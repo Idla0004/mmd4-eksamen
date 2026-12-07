@@ -111,74 +111,215 @@ const BioDialogBox = () => {
               </ul>
 
               <h4 className="bio-dialog-sub-subhead">
-                Sub
+                Passion projects
               </h4>
-              <Dialog.Description>
-                <ol>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                </ol>
-              </Dialog.Description>
-              <h4 className="bio-dialog-sub-subhead">
-                Sub
-              </h4>
-              <Dialog.Description>
-                <ol>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                </ol>
-              </Dialog.Description>
-              <h4 className="bio-dialog-sub-subhead">
-                Sub
-              </h4>
-              <Dialog.Description>
-                <ol>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                  <li></li>
-                </ol>
-              </Dialog.Description>
-              <h4 className="bio-dialog-sub-subhead">
-                Sub
-              </h4>
-              <Dialog.Description></Dialog.Description>
 
-              <Dialog.Description></Dialog.Description>
+              <ul>
+                <li>
+                  Founder, facilitator and hostess
+                  of the Copenhagen Occult Club
+                </li>
+                <li>
+                  Lecture: Witchcraft as Inner
+                  Activism: From Individual
+                  Practice to the Magick of
+                  Community at the seminar;
+                  Witchcraft and Ecospirituality
+                  at the University of Copenhagen
+                </li>
+                <li>
+                  Lecture: “Tarot: Ancient Magick
+                  For Today’s Binge-Watcher” and
+                  co-facilitator of “Sacred
+                  Ceremony of the Dark Feminine”
+                  at Occulture Conference Berlin
+                  2023.
+                </li>
+                <li>
+                  Organizer of the Witch Markets
+                  and Det Okkulte Marked (Køge
+                  Museum)
+                </li>
+                <li>
+                  Creator of the concept and
+                  hostess at Det Okkulte Dilemma
+                </li>
+              </ul>
+
+              <h4 className="bio-dialog-sub-subhead">
+                Collaborations
+              </h4>
+
+              <ul>
+                <li>
+                  Author of the Earth Magick -
+                  Hermetic Prophecies Tarot
+                  guidebook. Collaboration with
+                  Daniel Martin Diaz.
+                </li>
+                <li>
+                  Co-creator of ENIGMA23 - Lucha
+                  Libre Tarot. Collaboration with
+                  Zven Balslev Cult Pump.
+                </li>
+                <li>
+                  CPH:DOX Opening ritual + talk
+                  for HEKS / WITCH by Emil
+                  Nørgaard Munk.
+                </li>
+                <li>
+                  CC X THE OCCULT. Collaboration
+                  with Copenhagen Contemporary’s
+                  Museum shop. Products on
+                  display, exhibition & events +
+                  taroscopes for their app.
+                </li>
+                <li>
+                  “Love Magic” Valentine’s
+                  Pop-Up-Shop (+ Tarot Readings)
+                  at Hotel 25 Hours Copenhagen.
+                </li>
+                <li>
+                  Guest blog post on Black Flowers
+                  “The Making of a Modern
+                  Magician: Embracing the Weirdo
+                  Within”
+                </li>
+                <li>
+                  Official Tarot Witch of
+                  Copenhell (2024 + 2025)
+                </li>
+                <li>
+                  Køge Museum X Copenhagen Occult
+                  Club “Witch Tales Unveiled” +
+                  Det Okkulte Marked
+                </li>
+                <li>
+                  Tarot Readings at The Fool’s
+                  Journey group exhibition curated
+                  by Rose Eken at Gallery Eighteen
+                  / Gallery V1 in Copenhagen.
+                </li>
+                <li>
+                  Field Trip to HEX! Museum of
+                  Witch Hunt in Ribe
+                </li>
+              </ul>
+
+              <h4 className="bio-dialog-sub-subhead">
+                Podcasts
+              </h4>
+
+              <ul>
+                <li>
+                  Fårking Uhyggeligt X Det Okkulte
+                  Dilemma (in Danish): (Spotify)
+                  To be found on all podcast
+                  platforms.
+                </li>
+                <li>
+                  Sjælehverv (in Danish) :
+                  “Tarotheks Mariia Snebjørk”
+                  (Spotify) To be found on all
+                  podcast platforms.
+                </li>
+                <li>
+                  Fårking Uhyggeligt (in Danish) :
+                  “Tarot - En guide til de okkulte
+                  kort med Mariia Snebjørk”
+                  (Spotify) To be found on all
+                  podcast platforms.
+                </li>
+                <li>
+                  Biddy Tarot Podcast: “Modern
+                  Magic with Mariia Snebjørk
+                  Damkjær” (YouTube) Also to be
+                  found on all podcast platforms.
+                </li>
+                <li>
+                  Det Spirituelle Hjørne (in
+                  Danish) : “Et okkult kortspil 
+                  (tarot, mystik &
+                  underbevidsthed)“  (Spotify) To
+                  be found on all podcast
+                  platforms.
+                </li>
+                <li>
+                  Det Spirituelle Hjørne (in
+                  Danish) : “Skabelse,
+                  bogskrivning og mere om tarot”
+                  (Spotify) To be found on all
+                  podcast platforms.
+                </li>
+                <li>
+                  Tarot er Hot (in Danish) :
+                  “Mariia Snebjørk Damkjær er i
+                  studiet” (Spotify) To be found
+                  on all podcast platforms.
+                </li>
+              </ul>
+
+              <h4 className="bio-dialog-sub-subhead">
+                Various events
+              </h4>
+              <Dialog.Description>
+                Over the years, I’ve brought my
+                tarot and witchy hosting to a wide
+                range of events. Here are some of
+                the collaborators I’ve had the
+                pleasure of working with:
+              </Dialog.Description>
+
               <div className="bio-dialog-various-events-div">
-                <Dialog.Description>
-                  <ol>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                  </ol>
-                </Dialog.Description>
-                <Dialog.Description>
-                  <ol>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
-                  </ol>
+                <div className="bio-first-ul-div">
+                  <ul>
+                    <li>Køge Museum</li>
+                    <li>Copenhell</li>
+                    <li>CPH:DOX film festival</li>
+                    <li>
+                      Zadig & Voltaire -
+                      Copenhague Flagship
+                    </li>
+                    <li>La Diosa Copenhagen</li>
+                    <li>
+                      AC Hotel Bella Sky
+                      Copenhagen.
+                    </li>
+                    <li>
+                      Hotel 25 Hours Copenhagen
+                    </li>
+                    <li>
+                      Copenhagen Comtemporary.
+                    </li>
+                    <li>
+                      Gallery Eighteen / Gallery
+                      V1 in Copenhagen.
+                    </li>
+                  </ul>
+                </div>
+                <div className="bio-last-ul-div">
+                  <ul>
+                    <li>
+                      Hotel 25 Hours Paper Island
+                    </li>
+                    <li>Netflix (Wednesday)</li>
+                    <li>VILLA CPH</li>
+                    <li>Mercedes</li>
+                    <li>NIMB Tivoli</li>
+                    <li>
+                      Kulturhuset Islands Brygge
+                    </li>
+                    <li>Bryggekælderen</li>
+                    <li>H15 Scene + Studio</li>
+                  </ul>
                   <p>... and more</p>
-                </Dialog.Description>
+                </div>
               </div>
-              <Dialog.Description></Dialog.Description>
+              <Dialog.Description>
+                If you want to work with me feel
+                free to contact me:
+                lobstermoontarot@gmail.com
+              </Dialog.Description>
             </div>
           </div>
         </BioScrollBar>
