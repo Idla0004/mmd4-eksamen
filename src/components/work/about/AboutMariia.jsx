@@ -1,5 +1,5 @@
 import Image from "next/image";
-import NextButtonYellow from "../buttons/NextButtonYellow";
+import NextButtonYellow from "../../buttons/NextButtonYellow";
 
 const AboutMariia = () => {
   return (
