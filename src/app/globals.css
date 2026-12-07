@@ -85,8 +85,8 @@ section * {
     80.746% 0.07872 73.93
   );
   --off-black: oklch(15.583% 0.01155 311.755);
-  --low-opacity-off-black: oklab(
-    16.643% 0.03671 -0.02546 / 0.6
+  --low-opacity-off-black: oklch(
+    15.583% 0.01155 311.755 / 0.6
   );
   --low-opacity-light-purple: oklch(
     79.176% 0.09194 303.215 / 0.236
