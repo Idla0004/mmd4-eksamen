@@ -2,8 +2,8 @@ import { Suspense } from "react";
 import { connection } from "next/server";
 import { getStoryblokApi } from "@/lib/storyblok";
 import { StoryblokStory } from "@storyblok/react/rsc";
-import AboutMariia from "@/components/work/AboutMariia";
-import Bio from "@/components/work/Bio";
+import AboutMariia from "@/components/work/about/AboutMariia";
+import Bio from "@/components/work/bio/Bio";
 
 async function StoryblokContent() {
   await connection();
