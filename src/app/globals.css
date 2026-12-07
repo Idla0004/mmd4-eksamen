@@ -166,6 +166,35 @@ section * {
   --btn-text-style: var(--btn-text-transform);
 }
 
+/* GENANVENDELIG SCROLL BAR */
+.ScrollAreaRoot {
+  --scrollbar-thumb-color: var(--light-purple);
+  --scrollbar-track-color: oklch(
+    24.354% 0.00003 271.152 / 0.722
+  );
+}
+
+.ScrollAreaRoot[data-color="yellow"] {
+  --scrollbar-thumb-color: var(
+    --parchment-yellow
+  );
+}
+
+.ScrollAreaRoot[data-color="white"] {
+  --scrollbar-thumb-color: var(--off-white);
+}
+
+.ScrollAreaScrollbar {
+  background-color: var(--scrollbar-track-color);
+}
+
+.ScrollAreaThumb {
+  flex: 1;
+  background: var(--scrollbar-thumb-color);
+  border-radius: var(--scrollbar-size);
+  position: relative;
+}
+
 @theme inline {
   /* COLOR TOKENS */
   --color-background: var(--dark-purple);

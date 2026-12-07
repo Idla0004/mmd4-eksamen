@@ -22,7 +22,7 @@ const PersonalReading = () => {
               </p>
               <Link
                 aria-label="get in touch button"
-                href=""
+                href="/contact"
                 className="yellow-btn personal-reading-btn"
               >
                 Get in touch
@@ -41,7 +41,7 @@ const PersonalReading = () => {
               </p>
               <Link
                 aria-label="scroll to more information about tarot"
-                href=""
+                href="#what-is-tarot-section"
                 className="yellow-btn personal-reading-btn"
               >
                 Read More

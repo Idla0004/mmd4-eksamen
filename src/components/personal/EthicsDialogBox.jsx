@@ -1,7 +1,7 @@
 "use client";
 import * as Dialog from "@radix-ui/react-dialog";
 import Image from "next/image";
-import EthicsScrollBar from "./EthicsScrollBar";
+import ScrollBar from "./ScrollBar";
 import Link from "next/link";
 
 const EthicsDialogBox = () => {
@@ -19,7 +19,7 @@ const EthicsDialogBox = () => {
             </button>
           </Dialog.Close>
         </div>
-        <EthicsScrollBar>
+        <ScrollBar>
           <div className="ethics-dialog-text-area">
             <h3 className="ethics-dialog-headline">
               Code of Ethics
@@ -96,6 +96,7 @@ const EthicsDialogBox = () => {
                 href={
                   "https://www.strangecreativespacecrafts.com/blog/the-tarot-basics"
                 }
+                target="_blank"
               >
                 blog post
               </Link>{" "}
@@ -120,6 +121,7 @@ const EthicsDialogBox = () => {
             <Link
               href={"/work"}
               className="yellow-btn ethics-btn"
+              target="_blank"
             >
               Work with me
             </Link>
@@ -271,6 +273,7 @@ const EthicsDialogBox = () => {
                 href={
                   "https://www.strangecreativespacecrafts.com/terms-conditions"
                 }
+                target="_blank"
               >
                 {" "}
                 here.
@@ -280,7 +283,7 @@ const EthicsDialogBox = () => {
               Thank you for your understanding!
             </Dialog.Description>
           </div>
-        </EthicsScrollBar>
+        </ScrollBar>
       </Dialog.Content>
     </Dialog.Portal>
   );

@@ -398,8 +398,10 @@ header {
 /* WORK WITH ME */
 .work-with-me-section {
   gap: 1.5rem;
-  background-image: url(/assets/bg_wood_transparent.webp);
+  background-image: url(/assets/grainy-blur-bg.webp);
   padding-block: 2rem;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 .work-with-me-headline {
@@ -601,8 +603,10 @@ header {
 
 /* PERSONAL TAROT INTRODUCTION */
 .personal-reading-section {
-  background-image: url(/assets/work-with-me-top-bg.webp);
+  background-image: url(/assets/nebula-gradient-bg.webp);
   padding-block: 4rem;
+  background-repeat: no-repeat;
+  background-size: cover;
 
   .personal-tarot-headline {
     font-family: var(--font-serif);
@@ -861,5 +865,179 @@ header {
 }
 
 .ethics-btn {
+  width: fit-content;
+}
+
+/* WHAT IS TAROT */
+.what-is-tarot-section {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin-inline: var(--fluid-20-80);
+  .what-is-tarot-wrapper {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--fluid-30-35);
+    justify-content: space-evenly;
+    margin-block: 3rem;
+
+    .what-is-tarot-text-content {
+      display: flex;
+      flex-direction: column;
+      max-width: 550px;
+      gap: 0.5rem;
+      justify-content: space-between;
+
+      .what-is-tarot-headline {
+        font-size: var(--h2-font-size);
+        font-family: var(--font-serif);
+        text-box-trim: trim-start;
+        text-box-edge: cap;
+      }
+
+      h4 {
+        text-transform: uppercase;
+        font-weight: var(--font-weight-medium);
+      }
+
+      .what-is-tarot-text {
+        line-height: 1.8;
+      }
+
+      .what-is-tarot-btn {
+        align-self: flex-end;
+        width: fit-content;
+      }
+    }
+    .what-is-tarot-img {
+      width: 100%;
+      height: fit-content;
+      min-width: 0;
+      max-width: 410px;
+      min-height: 0;
+    }
+  }
+}
+
+.what-is-tarot-dialog-box-closed {
+  width: fit-content;
+  place-self: flex-end;
+}
+
+/* WHAT IS TAROT DIALOG BOX */
+.what-is-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 50;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+.what-is-dialog-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--off-black);
+  border: var(--parchment-yellow) 1px solid;
+  padding: 1rem;
+  width: min(900px, 90vw);
+  height: min(700px, 85vh);
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 60;
+  line-height: 1.8;
+}
+
+.what-is-close-btn {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  place-content: start;
+
+  .what-is-close-dialog-btn {
+    place-self: flex-end;
+  }
+
+  .yellow-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+.what-is-dialog-headline {
+  font-size: var(--h3-font-size);
+  text-transform: uppercase;
+  font-weight: var(--font-weight-medium);
+  width: fit-content;
+  place-self: flex-start;
+}
+
+.what-is-dialog-text-area {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-inline: 1.2rem;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--p-light-font-size);
+
+  h3 {
+    font-size: var(--h3-font-size);
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+  }
+
+  h4 {
+    font-weight: var(--font-weight-medium);
+    text-transform: uppercase;
+  }
+
+  .what-is-text-divider {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+
+    .what-is-text-area-one,
+    .what-is-text-area-two {
+      max-width: 330px;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+  }
+
+  @media (max-width: 785px) {
+    .what-is-text-divider {
+      flex-direction: column;
+      gap: 1rem;
+
+      .what-is-text-area-one,
+      .what-is-text-area-two {
+        max-width: 400px;
+      }
+    }
+  }
+}
+
+.what-is-list {
+  ul {
+    list-style-position: inside;
+  }
+
+  li {
+    list-style-type: disc;
+    margin-inline-start: 10px;
+    padding-inline-start: 10px;
+    line-height: 2;
+  }
+}
+
+.what-is-dialog-link {
+  color: var(--parchment-yellow);
+  font-weight: var(--font-weight-medium);
   width: fit-content;
 }
