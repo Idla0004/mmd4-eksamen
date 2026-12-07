@@ -3,6 +3,7 @@ import { connection } from "next/server";
 import { getStoryblokApi } from "@/lib/storyblok";
 import { StoryblokStory } from "@storyblok/react/rsc";
 import PersonalReading from "@/components/personal/PersonalReading";
+import MyReadingStyle from "@/components/personal/MyReadingStyle";
 
 async function StoryblokContent() {
   await connection();
@@ -21,6 +22,7 @@ export default function Personal() {
   return (
     <main className="page">
       <PersonalReading />
+      <MyReadingStyle />
       <Suspense
         fallback={<p>loading content...</p>}
       >
