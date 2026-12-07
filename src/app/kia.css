@@ -899,6 +899,29 @@ footer {
   }
 }
 
+.tarot-img-and-overlay {
+  position: relative;
+}
+
+.tarot-overlay {
+  border-radius: 15px;
+  padding: 2rem;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: 0.5s ease;
+  background-color: var(--off-black);
+}
+
+.tarot-img-and-overlay:hover .tarot-overlay {
+  opacity: 95%;
+}
+
 /* CAROUSEL */
 
 .tarot-embla {
