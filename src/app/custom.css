@@ -596,3 +596,73 @@ header {
   background-color: var(--light-purple);
   transition: 0.5s;
 }
+
+/* PERSONAL TAROT READING PAGE */
+.personal-reading-section {
+  background-image: url(/assets/work-with-me-top-bg.webp);
+  padding-block: 4rem;
+
+  .personal-tarot-headline {
+    font-family: var(--font-serif);
+    font-size: var(--h1-font-size);
+    text-box-trim: trim-start;
+    text-box-edge: cap;
+  }
+
+  .personal-headline-and-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .personal-text {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .personal-top-wrapper {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--fluid-20-80);
+    place-content: center;
+
+    .personal-first-text-row,
+    .personal-second-text-row {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 280px;
+      justify-content: space-between;
+    }
+
+    .personal-reading-btn {
+      margin-block-start: 1.1rem;
+      width: fit-content;
+      place-self: start;
+    }
+
+    .personal-uppercase-text {
+      font-size: var(--p-font-size);
+      text-transform: uppercase;
+      font-weight: var(--font-weight-medium);
+    }
+
+    .personal-tarot-img {
+      width: 100%;
+      height: fit-content;
+      min-width: 0;
+      max-width: 410px;
+      min-height: 0;
+    }
+  }
+
+  @media (max-width: 1000px) {
+    .personal-reading-section,
+    .personal-top-wrapper {
+      padding-inline: 0;
+    }
+  }
+}
