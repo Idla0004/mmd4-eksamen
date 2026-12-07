@@ -674,17 +674,17 @@ header {
   grid-column: full;
   grid-template-columns: subgrid;
   display: grid;
-  background-image: url(/assets/bg_moon.webp);
+  background-image: url(/assets/moon-bg.webp);
   background-repeat: no-repeat;
   background-size: cover;
   padding-block: 2rem;
   margin-block-start: 2rem;
+  background-position: top center;
 
-  @media (max-width: 1266px) {
-    background-image: url(/assets/full-moon-bg.webp);
+  @media (max-width: 801px) {
+    /* background-image: url(/assets/full-moon-bg.webp); */
     background-repeat: no-repeat;
-    background-size: cover;
-    background-clip: padding-box;
+    background-position: top center;
   }
 }
 
@@ -730,7 +730,7 @@ header {
         line-height: 1.8;
       }
 
-      .my-reading-btn {
+      .ethics-dialog-box-closed {
         align-self: flex-end;
       }
     }
@@ -742,4 +742,124 @@ header {
       flex-direction: column;
     }
   }
+}
+
+/* READING STYLE DIALOG BOX */
+.ethics-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 50;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+.ethics-dialog-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--off-black);
+  border: var(--light-purple) 1px solid;
+  padding: 1rem;
+  width: min(900px, 90vw);
+  height: min(700px, 85vh);
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 60;
+  line-height: 1.8;
+}
+
+.ethics-dialog-headline-and-close-btn {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  place-content: start;
+
+  .ethics-dialog-headline {
+    font-size: var(--h3-font-size);
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+    width: fit-content;
+    place-self: flex-start;
+    padding-inline-start: 1rem;
+  }
+
+  .ethics-close-dialog-btn {
+    place-self: flex-end;
+    margin-bottom: 1rem;
+  }
+
+  .purple-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+.ethics-dialog-text-area {
+  h3 {
+    font-size: var(--h3-font-size);
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+  }
+
+  h4 {
+    font-weight: var(--font-weight-medium);
+    text-transform: uppercase;
+  }
+
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 600px;
+  padding-inline: 1.2rem;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--p-light-font-size);
+}
+
+.ethics-dialog-subhead {
+  font-size: 18px;
+  font-weight: var(--font-weight-medium);
+}
+
+.ethics-dialog-sub-subhead {
+  font-size: var(--p-font-size);
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+}
+
+.ethics-list {
+  ul {
+    list-style-position: inside;
+  }
+  li {
+    list-style-type: disc;
+    line-height: 2;
+  }
+}
+
+.ethics-dialog-end-text {
+  text-transform: uppercase;
+  font-size: var(--p-font-size);
+  font-weight: var(--font-weight-medium);
+  margin-block: 2rem;
+}
+
+.ethics-dialog-link {
+  color: var(--parchment-yellow);
+  font-weight: var(--font-weight-medium);
+}
+
+.ethics-focus-text {
+  font-weight: var(--font-weight-medium);
+}
+
+.ethics-finishing-text {
+  font-style: italic;
+}
+
+.ethics-btn {
+  width: fit-content;
 }

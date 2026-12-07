@@ -1,5 +1,7 @@
-import { div } from "motion/react-client";
 import Image from "next/image";
+import * as Dialog from "@radix-ui/react-dialog";
+import NextButtonYellow from "../buttons/NextButtonYellow";
+import EthicsDialogBox from "./EthicsDialogBox";
 
 const MyReadingStyle = () => {
   return (
@@ -47,9 +49,18 @@ const MyReadingStyle = () => {
                 dive in to my code of ethics!
               </p>
             </div>
-            <button className="yellow-btn my-reading-btn">
-              Code of Ethics
-            </button>
+            <div className="ethics-dialog-box-closed">
+              <Dialog.Root>
+                <Dialog.Trigger asChild>
+                  <NextButtonYellow
+                    href={""}
+                    title={"Code of Ethics"}
+                  ></NextButtonYellow>
+                </Dialog.Trigger>
+
+                <EthicsDialogBox />
+              </Dialog.Root>
+            </div>
           </div>
           <Image
             className="moon-phases"
