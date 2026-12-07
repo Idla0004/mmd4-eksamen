@@ -1,4 +1,7 @@
 import Image from "next/image";
+import * as Dialog from "@radix-ui/react-dialog";
+import NextButtonYellow from "../buttons/NextButtonYellow";
+import BioDialogBox from "./BioDialogBox";
 
 const Bio = () => {
   return (
@@ -19,6 +22,18 @@ const Bio = () => {
             where intuition, magick, and community
             can meet.
           </p>
+          <Dialog.Root>
+            <Dialog.Trigger asChild>
+              <NextButtonYellow
+                href={""}
+                title={
+                  "full Bio and Occult Vitae"
+                }
+              ></NextButtonYellow>
+            </Dialog.Trigger>
+
+            <BioDialogBox></BioDialogBox>
+          </Dialog.Root>
         </div>
         <div className="bio-image-wrapper">
           <Image
