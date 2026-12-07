@@ -1,4 +1,5 @@
-import NextButtonYellow from "@/components/buttons/NextButtonYellow";
+"use client";
+
 import Image from "next/image";
 import { useState } from "react";
 
@@ -8,7 +9,8 @@ const TarotCard = ({
   title,
   description,
 }) => {
-  isClicked = useState(false);
+  const [isClicked, setIsClicked] =
+    useState(false);
   return (
     <div className="tarot-offerings-card">
       <div className="tarot-img-and-overlay">
@@ -19,8 +21,10 @@ const TarotCard = ({
           alt={alt}
           className="tarot-card-image"
         />
-        <div class="tarot-overlay">
-          <p class="tarot-overlay-text">
+        <div
+          className={`tarot-overlay ${isClicked ? "show-overlay" : ""}`}
+        >
+          <p className="tarot-overlay-text">
             {description}
           </p>
         </div>
@@ -29,11 +33,16 @@ const TarotCard = ({
       <blockquote className="tarot-card-quote">
         {title}
       </blockquote>
-      <NextButtonYellow
-        onClick={isClicked}
-        href={""}
-        title={"read more"}
-      ></NextButtonYellow>
+      <button
+        className="yellow-btn"
+        onClick={() =>
+          setIsClicked(
+            (showOverlay) => !showOverlay,
+          )
+        }
+      >
+        read more
+      </button>
     </div>
   );
 };

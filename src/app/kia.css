@@ -918,7 +918,7 @@ footer {
   background-color: var(--off-black);
 }
 
-.tarot-img-and-overlay:hover .tarot-overlay {
+.tarot-overlay.show-overlay {
   opacity: 95%;
 }
 
