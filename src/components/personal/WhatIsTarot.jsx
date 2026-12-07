@@ -1,10 +1,16 @@
 import Image from "next/image";
+import * as Dialog from "@radix-ui/react-dialog";
+import NextButtonYellow from "../buttons/NextButtonYellow";
+import WhatIsTarotDialogBox from "./WhatIsTarotDialog";
 
 Image;
 
 const WhatIsTarot = () => {
   return (
-    <section className="what-is-tarot-section">
+    <section
+      className="what-is-tarot-section"
+      id="what-is-tarot-section"
+    >
       <div className="what-is-tarot-wrapper">
         <div className="what-is-tarot-text-content">
           <h2 className="what-is-tarot-headline">
@@ -21,9 +27,18 @@ const WhatIsTarot = () => {
             perspective and to gain inspiration
             for moving forward.
           </p>
-          <button className="yellow-btn what-is-tarot-btn">
-            Read More
-          </button>
+          <div className="what-is-tarot-dialog-box-closed">
+            <Dialog.Root>
+              <Dialog.Trigger asChild>
+                <NextButtonYellow
+                  href={""}
+                  title={"Read More"}
+                />
+              </Dialog.Trigger>
+
+              <WhatIsTarotDialogBox />
+            </Dialog.Root>
+          </div>
         </div>
         <Image
           className="what-is-tarot-img"
