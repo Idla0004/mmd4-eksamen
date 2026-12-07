@@ -711,7 +711,7 @@ header {
     .my-reading-text-wrapper {
       display: flex;
       flex-direction: column;
-      padding-inline: 4rem;
+      padding-inline: 2.5rem;
       padding-block: 2rem;
       background-color: var(
         --low-opacity-off-black
