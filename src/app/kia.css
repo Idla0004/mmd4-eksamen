@@ -918,6 +918,10 @@ footer {
   background-color: var(--off-black);
 }
 
+.tarot-overlay-text {
+  font-size: var(--p-font-size);
+}
+
 .tarot-overlay.show-overlay {
   opacity: 95%;
 }
