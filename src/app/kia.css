@@ -843,3 +843,92 @@ footer {
 .ScrollAreaCorner {
   background: var(--off-black);
 }
+
+/* SECTION 5 WORK PAGE - TAROT OFFERINGS  */
+
+.tarot-offerings-section {
+  background-image: url("/assets/bg_purple_wood.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-clip: padding-box;
+  margin-block: var(--section-spacing);
+  padding-block: var(--section-spacing);
+}
+
+.tarot-offerings-wrapper {
+  h2 {
+    font-family: var(--font-serif);
+    font-size: var(--h2-font-size);
+    margin-bottom: 1rem;
+  }
+}
+
+.tarot-offerings-card {
+  background-color: var(
+    --low-opacity-light-purple
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding-inline: 10px;
+  padding-block: 15px;
+  border-radius: 10px;
+  min-width: 200px;
+
+  blockquote {
+    font-size: var(--h3-font-size);
+    font-weight: var(--font-weight-medium);
+    text-transform: uppercase;
+    text-align: center;
+  }
+
+  .yellow-btn {
+    margin-top: auto;
+  }
+}
+
+/* CAROUSEL */
+
+.tarot-embla {
+  position: relative;
+}
+
+.tarot-embla-viewport {
+  overflow: hidden;
+  padding-inline: 1rem;
+  height: 100%;
+}
+
+.tarot-embla-container {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+}
+
+.tarot-embla-slide {
+  display: flex;
+  gap: 1rem;
+  flex: 0 0 25%;
+  min-width: 0px;
+  padding-inline: 1.2rem;
+}
+
+@media (max-width: 1200px) {
+  .tarot-embla-slide {
+    flex: 0 0 50%;
+    padding-inline: 1.1rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .tarot-embla-slide {
+    flex: 0 0 100%;
+    padding: 0;
+  }
+  .tarot-embla-viewport {
+    overflow: hidden;
+    margin: auto;
+    padding-inline: 0;
+  }
+}

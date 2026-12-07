@@ -16,13 +16,13 @@ export default function TarotCarousel({
   });
 
   return (
-    <div className="embla">
+    <div className="tarot-embla">
       <div
-        className="embla-viewport"
+        className="tarot-embla-viewport"
         ref={emblaRef}
       >
-        <div className="embla-container">
-          <div className="embla-slide">
+        <div className="tarot-embla-container">
+          <div className="tarot-embla-slide">
             <TarotCard
               title={"online via zoom"}
               src={"/assets/tarot_moon.webp"}
