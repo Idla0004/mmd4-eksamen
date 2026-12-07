@@ -522,6 +522,8 @@ footer {
 
 /************ WORK WITH ME PAGE ***********/
 
+/* SECTION 1 WORK PAGE - ABOUT MARIIA */
+
 .about-section-wrapper {
   background-image: url("/assets/bg_nebula.webp");
   background-repeat: no-repeat;
@@ -606,4 +608,238 @@ footer {
   .about-img-wrapper {
     display: none;
   }
+}
+
+/* SECTION 2 WORK PAGE - BIO AND OCCULT VITAE */
+
+.bio-section-wrapper {
+  margin-block: var(--section-spacing);
+}
+.bio-section {
+  padding-inline: var(--margin-main);
+  margin-top: var(--section-spacing);
+  display: flex;
+  flex-wrap: wrap-reverse;
+  justify-content: space-between;
+}
+
+.bio-text-content-and-button-div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 600px;
+  h2 {
+    font-family: var(--font-serif);
+    font-size: var(--h2-font-size);
+  }
+}
+
+.bio-subheadline {
+  font-size: var(--h3-font-size);
+  font-weight: var(--font-weight-medium);
+}
+
+.bio-teaser-info-text {
+  font-size: var(--p-font-size);
+  margin-bottom: 2rem;
+}
+
+.bio-dialog-box-closed {
+  margin-top: auto;
+}
+
+/* DIALOG BOX */
+.bio-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 50;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.bio-dialog-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--off-black);
+  border: var(--light-purple) 1px solid;
+  padding: 1rem;
+  width: min(900px, 90vw);
+  height: min(700px, 85vh);
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 60;
+}
+
+.bio-dialog-headline-and-close-btn {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  place-content: start;
+
+  .bio-dialog-headline {
+    font-size: var(--h3-font-size);
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+    width: fit-content;
+    place-self: flex-start;
+    padding-inline-start: 1rem;
+  }
+
+  .bio-close-dialog-btn {
+    place-self: flex-end;
+    margin-bottom: 1rem;
+  }
+
+  .purple-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+.bio-dialog-img-and-title-text-div {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+  h3 {
+    font-size: var(--h2-font-size);
+    font-family: var(--font-serif);
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    max-width: 400px;
+  }
+}
+
+.bio-dialog-text-area {
+  display: flex;
+  flex-direction: column;
+  gap: 10;
+  max-width: 400px;
+  padding-inline: 1rem;
+  font-weight: var(--font-weight-normal);
+  font-size: var(--p-light-font-size);
+}
+
+.bio-dialog-subhead {
+  font-size: 18px;
+  font-weight: var(--font-weight-medium);
+}
+
+.bio-dialog-sub-subhead {
+  font-size: var(--p-font-size);
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+}
+
+.bio-dialog-occult-vitae-div {
+  margin-top: 2rem;
+  h3 {
+    font-size: var(--h2-font-size);
+    font-family: var(--font-serif);
+  }
+}
+
+.bio-dialog-occult-vitae-text-div {
+  h4 {
+    margin-bottom: 0.5rem;
+    margin-top: 1.5rem;
+  }
+
+  ul {
+    padding-inline: 2rem;
+  }
+  li {
+    list-style-type: disc;
+    list-style-position: outside;
+  }
+}
+
+.bio-dialog-various-events-div {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.bio-dialog-various-intro {
+  font-size: var(--p-font-size);
+  font-style: italic;
+  margin-block: 0.5rem;
+}
+
+.bio-last-ul-div p {
+  margin-inline: 1rem;
+  font-style: italic;
+}
+
+.bio-dialog-end-text {
+  text-transform: uppercase;
+  font-size: var(--p-font-size);
+  font-weight: var(--font-weight-medium);
+  margin-block: 2rem;
+}
+
+/* SCROLLBAR */
+
+.ScrollAreaRoot {
+  width: 100%;
+  min-height: 0;
+  flex: 1;
+  border-radius: 4px;
+  overflow: hidden;
+  --scrollbar-size: 10px;
+}
+
+.ScrollAreaViewport {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.ScrollAreaScrollbar {
+  display: flex;
+  /* ensures no selection */
+  user-select: none;
+  /* disable browser handling of all panning and zooming gestures on touch devices */
+  touch-action: none;
+  padding: 2px;
+  background: var(--dark-purple);
+  transition: 160ms ease-out;
+}
+.ScrollAreaScrollbar:hover {
+  background: var(--off-black);
+}
+.ScrollAreaScrollbar[data-orientation="vertical"] {
+  width: var(--scrollbar-size);
+}
+
+.ScrollAreaThumb {
+  flex: 1;
+  background: var(--light-purple);
+  border-radius: var(--scrollbar-size);
+  position: relative;
+}
+/* increase target size for touch devices https://www.w3.org/WAI/WCAG21/Understanding/target-size.html */
+.ScrollAreaThumb::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.ScrollAreaCorner {
+  background: var(--off-black);
 }
