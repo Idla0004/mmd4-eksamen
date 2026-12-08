@@ -1,7 +1,6 @@
 "use client";
 import * as Dialog from "@radix-ui/react-dialog";
-import Image from "next/image";
-import ScrollBar from "./ScrollBar";
+import ScrollBar from "../../ScrollBar";
 import Link from "next/link";
 
 const EthicsDialogBox = () => {

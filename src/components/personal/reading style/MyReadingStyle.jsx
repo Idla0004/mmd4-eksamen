@@ -1,6 +1,6 @@
 import Image from "next/image";
 import * as Dialog from "@radix-ui/react-dialog";
-import NextButtonYellow from "../buttons/NextButtonYellow";
+import NextButtonYellow from "../../buttons/NextButtonYellow";
 import EthicsDialogBox from "./EthicsDialogBox";
 
 const MyReadingStyle = () => {
