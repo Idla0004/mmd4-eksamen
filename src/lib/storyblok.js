@@ -9,6 +9,7 @@ import Testimonials from "@/components/home/Testimonials/Testimonials";
 import WorkCards from "@/components/home/WorkWithMe/WorkCards";
 import WorkDialogBox from "@/components/home/WorkWithMe/WorkDialogBox";
 import WorkWithMe from "@/components/home/WorkWithMe/WorkWithMe";
+import BlogPage from "@/components/page_components/BlogPage";
 import Page from "@/components/page_components/Page";
 import WorkPage from "@/components/page_components/WorkPage";
 
@@ -25,6 +26,7 @@ export const getStoryblokApi = storyblokInit({
   components: {
     page: Page,
     work: WorkPage,
+    blog: BlogPage,
     personal_tarot_section: PersonalTarot,
     hero_section: Hero,
     testimonials: Testimonials,

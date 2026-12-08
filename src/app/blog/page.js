@@ -19,6 +19,7 @@ async function StoryblokContent() {
 export default function Blog() {
   return (
     <main className="page">
+      <TheBlog></TheBlog>
       <Suspense
         fallback={<p>loading content...</p>}
       >
