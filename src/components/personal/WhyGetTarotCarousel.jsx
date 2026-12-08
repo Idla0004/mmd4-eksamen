@@ -6,7 +6,7 @@ import {
   MdArrowBackIosNew,
 } from "react-icons/md";
 
-export default function TarotCarousel({
+export default function WhyGetTarotCarousel({
   children,
   options = {},
   className = "",

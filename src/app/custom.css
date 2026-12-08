@@ -1041,3 +1041,18 @@ header {
   font-weight: var(--font-weight-medium);
   width: fit-content;
 }
+
+/* WHY GET A TAROT READING */
+.why-get-a-card-wrapper {
+  display: flex;
+
+  .why-get-outer-frame {
+    border: var(--off-white) 1px solid;
+  }
+
+  .why-get-inner-frame {
+    display: flex;
+    flex-direction: column;
+    border: var(--off-white) 1px solid;
+  }
+}

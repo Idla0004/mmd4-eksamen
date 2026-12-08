@@ -3,8 +3,9 @@ import { connection } from "next/server";
 import { getStoryblokApi } from "@/lib/storyblok";
 import { StoryblokStory } from "@storyblok/react/rsc";
 import PersonalReading from "@/components/personal/PersonalReading";
-import MyReadingStyle from "@/components/personal/MyReadingStyle";
-import WhatIsTarot from "@/components/personal/WhatIsTarot";
+import MyReadingStyle from "@/components/personal/reading style/MyReadingStyle";
+import WhatIsTarot from "@/components/personal/what is tarot/WhatIsTarot";
+import WhyGetATarot from "@/components/personal/why get a tarot reading/WhyGetATarot";
 
 async function StoryblokContent() {
   await connection();
@@ -25,6 +26,7 @@ export default function Personal() {
       <PersonalReading />
       <MyReadingStyle />
       <WhatIsTarot />
+      <WhyGetATarot />
       <Suspense
         fallback={<p>loading content...</p>}
       >
