@@ -1017,3 +1017,85 @@ footer {
     padding-inline: 0;
   }
 }
+
+/************ THE BLOG PAGE ***********/
+
+/* SECTION 1 THE BLOG PAGE - THE BLOG */
+
+.the-blog-section {
+  background-image: url("/assets/bg_nebula.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-clip: padding-box;
+}
+
+.the-blog-section-wrapper {
+  margin-block: var(--hero-margin);
+  margin-inline: var(--margin-main);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  h1 {
+    font-family: var(--font-serif);
+    font-size: var(--h1-font-size);
+  }
+}
+
+.the-blog-text-div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+
+  div {
+    max-width: 400px;
+    width: 50%;
+
+    p {
+      font-size: var(--p-font-size);
+    }
+  }
+}
+
+.the-blog-bottom-quote-div {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  p {
+    font-size: var(--p-font-size);
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+  }
+}
+.the-blog-lobster-moon-mail {
+  color: var(--parchment-yellow);
+}
+
+.the-blog-text-column-two {
+  display: none;
+}
+
+.the-blog-text-column-two.show-text {
+  display: block;
+}
+
+@media (max-width: 1000px) {
+  .the-blog-text-div {
+    div {
+      width: 100%;
+    }
+  }
+}
+
+@media (min-width: 1000px) {
+  .the-blog-button {
+    display: none;
+  }
+  .the-blog-text-column-two {
+    display: block;
+  }
+}
+
+.show-text {
+  display: block;
+}
