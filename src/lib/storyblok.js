@@ -12,6 +12,8 @@ import WorkWithMe from "@/components/home/WorkWithMe/WorkWithMe";
 import BlogPage from "@/components/page_components/BlogPage";
 import Page from "@/components/page_components/Page";
 import WorkPage from "@/components/page_components/WorkPage";
+import GuestBloggers from "@/components/blog/GuestBloggers";
+import GuestBloggerCard from "@/components/blog/GuestBloggerCard";
 
 import {
   apiPlugin,
@@ -38,6 +40,8 @@ export const getStoryblokApi = storyblokInit({
     coc_section: COC,
     featured_blog_section: FeaturedBlogPost,
     free_tarot_section: FreeTarotSpread,
+    guest_blogger_section: GuestBloggers,
+    guest_blogger: GuestBloggerCard,
   },
   apiOptions: {
     region: "eu",

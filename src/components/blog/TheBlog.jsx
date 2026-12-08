@@ -7,7 +7,7 @@ const TheBlog = () => {
   return (
     <section className="the-blog-section">
       <div className="the-blog-section-wrapper">
-        <h1>The blog</h1>
+        <h1>The Blog</h1>
         <div className="the-blog-text-div">
           <div className="the-blog-text-column-one-div">
             <p>
