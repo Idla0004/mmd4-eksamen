@@ -6,6 +6,8 @@ import PersonalReading from "@/components/personal/PersonalReading";
 import MyReadingStyle from "@/components/personal/reading style/MyReadingStyle";
 import WhatIsTarot from "@/components/personal/what is tarot/WhatIsTarot";
 import WhyGetATarot from "@/components/personal/why get a tarot reading/WhyGetATarot";
+import TarotOfferings from "@/components/work/tarotofferings/TarotOfferings";
+import FaceToFace from "@/components/personal/f2f tarot readings/FaceToFace";
 
 async function StoryblokContent() {
   await connection();
@@ -25,8 +27,10 @@ export default function Personal() {
     <main className="page">
       <PersonalReading />
       <MyReadingStyle />
+      <TarotOfferings />
       <WhatIsTarot />
       <WhyGetATarot />
+      <FaceToFace />
       <Suspense
         fallback={<p>loading content...</p>}
       >
