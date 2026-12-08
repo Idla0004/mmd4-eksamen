@@ -10,7 +10,12 @@ const GuestBloggers = ({ blok }) => {
       <h2 className="guest-bloggers-headline">
         {blok.title}
       </h2>
-      <GuestBloggerCard headline={headline} />
+      {blok.guest_card?.map((card) => (
+        <GuestBloggerCard
+          key={card._uid}
+          blok={card}
+        />
+      ))}
     </section>
   );
 };

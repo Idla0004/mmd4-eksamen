@@ -1,4 +1,5 @@
 import { storyblokEditable } from "@storyblok/react";
+import StoryblokButtonPurple from "@/components/buttons/StoryblokButtonPurple";
 
 const GuestBloggerCard = ({ blok }) => {
   return (
@@ -6,13 +7,19 @@ const GuestBloggerCard = ({ blok }) => {
       {...storyblokEditable(blok)}
       className="guest-blogger-card-div"
     >
-      {blok.guest_image && (
-        <img
-          src={blok.guest_image.filename}
-          alt={blok.name}
-          className="guest-blogger-card-image"
-        />
-      )}
+      <div className="guest-blogger-div">
+        {blok.image?.filename && (
+          <img
+            src={blok.image.filename}
+            alt={
+              blok.image.alt ||
+              blok.headline ||
+              ""
+            }
+            className="guest-blogger-card-image"
+          />
+        )}
+      </div>
       <div className="guest-blogger-text-div">
         <p className="guest-blogger-date">
           {blok.date}
@@ -27,11 +34,14 @@ const GuestBloggerCard = ({ blok }) => {
           {blok.byblogger}
         </p>
         <p className="guest-blogger-blogger">
-          {blok.blogger}
+          {blok.name}
         </p>
       </div>
+      <StoryblokButtonPurple
+        button_text={blok.button_text}
+        button={blok.button}
+      ></StoryblokButtonPurple>
     </div>
   );
 };
-
 export default GuestBloggerCard;
