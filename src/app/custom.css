@@ -902,7 +902,7 @@ header {
       }
 
       .what-is-tarot-text {
-        line-height: 1.8;
+        line-height: 1.7;
       }
 
       .what-is-tarot-btn {
@@ -1020,6 +1020,10 @@ header {
         max-width: 400px;
       }
     }
+
+    .what-is-tarot-dialog-box-closed {
+      margin-block-start: 1rem;
+    }
   }
 }
 
@@ -1047,6 +1051,7 @@ header {
   margin-inline: var(--fluid-20-80);
   gap: 2rem;
   align-items: stretch;
+  margin-block-end: var(--section-spacing);
 
   h2 {
     font-size: var(--h2-font-size);
@@ -1056,6 +1061,7 @@ header {
 
 .tarot-carousel-wrapper {
   margin-inline: var(--fluid-20-80);
+  margin-block-end: var(--fluid-30-35);
 }
 
 .why-get-outer-frame {
@@ -1084,5 +1090,171 @@ header {
 
   p {
     font-size: var(--p-font-size);
+  }
+}
+
+/* FACE TO FACE TAROT READINGS */
+
+/* FACE TO FACE INFO */
+.face-to-face-section {
+  background-image: url(/assets/grainy-blur-bg.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-block: var(--fluid-16-60);
+  margin-block: var(--fluid-20-80);
+
+  h2 {
+    font-size: var(--h2-font-size);
+    font-family: var(--font-serif);
+    margin-inline: var(--fluid-20-80);
+  }
+
+  .practical-title {
+    font-size: var(--h3-font-size);
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+  }
+}
+
+.face-to-options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-inline: var(--fluid-20-80);
+
+  .face-to-face-end-text {
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+    text-align: center;
+  }
+
+  .booking-btn {
+    float: inline-end;
+    align-self: flex-end;
+  }
+
+  .options-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: var(--fluid-16-60);
+
+    .face-option {
+      display: flex;
+      flex-direction: column;
+      justify-content: stretch;
+      gap: 0.5rem;
+
+      h4 {
+        font-size: var(--p-font-size);
+        text-transform: uppercase;
+        font-weight: var(--font-weight-medium);
+      }
+
+      p {
+        max-width: 400px;
+        font-size: var(--p-font-size);
+        line-height: 1.7;
+      }
+
+      .option-illustration {
+        margin: 0;
+        margin-inline: auto;
+        height: 50px;
+        width: 50px;
+      }
+    }
+  }
+
+  @media (max-width: 850px) {
+    .options-wrapper {
+      flex-direction: column;
+
+      .face-option {
+        p {
+          min-width: none;
+          max-width: 500px;
+        }
+      }
+    }
+  }
+}
+
+/* FACE TO FACE OPTIONS */
+.practical-stuff {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-inline: var(--fluid-20-80);
+
+  .practical-stuff-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: var(--fluid-16-60);
+    justify-content: space-around;
+  }
+
+  .practical-stuff-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    background-color: var(
+      --low-opacity-off-black
+    );
+    padding-inline: 20;
+    padding-block: 30;
+
+    h4 {
+      font-size: var(--p-font-size);
+      text-transform: uppercase;
+      font-weight: var(--font-weight-medium);
+      margin-inline: auto;
+    }
+
+    p {
+      font-size: var(--p-light-font-size);
+      line-height: 1.7;
+      text-box-trim: trim-start;
+      text-box-edge: cap;
+      max-width: 350px;
+    }
+
+    .practical-price {
+      text-transform: uppercase;
+      font-weight: var(--font-weight-medium);
+    }
+
+    .attention-headline {
+      color: var(--parchment-yellow);
+    }
+
+    .practical-list {
+      display: flex;
+      flex-direction: row;
+      align-items: start;
+      gap: 1rem;
+
+      img {
+        height: 20px;
+        width: 20px;
+      }
+    }
+  }
+
+  @media (max-width: 850px) {
+    .practical-stuff-wrapper {
+      flex-direction: column;
+
+      .practical-stuff-card {
+        p {
+          max-width: 500px;
+        }
+      }
+    }
   }
 }
