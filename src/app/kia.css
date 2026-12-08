@@ -919,7 +919,7 @@ footer {
 }
 
 .tarot-overlay-text {
-  font-size: var(--p-font-size);
+  font-size: var(--p-disclaimer-font-size);
 }
 
 .tarot-overlay.show-overlay {
@@ -996,9 +996,18 @@ footer {
     flex: 0 0 50%;
     padding-inline: 0;
   }
+  .tarot-overlay-text {
+    font-size: var(--p-font-size);
+  }
 }
 
-@media (max-width: 650px) {
+@media (max-width: 800px) {
+  .tarot-overlay-text {
+    font-size: var(--p-light-font-size);
+  }
+}
+
+@media (max-width: 700px) {
   .tarot-embla-slide {
     flex: 0 0 100%;
     padding: 0;
