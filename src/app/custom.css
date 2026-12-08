@@ -1043,32 +1043,46 @@ header {
 }
 
 /* WHY GET A TAROT READING */
-.why-get-card-wrapper {
-  display: flex;
+.why-get-a-tarot-section {
+  margin-inline: var(--fluid-20-80);
+  gap: 2rem;
+  align-items: stretch;
 
-  .why-get-outer-frame {
-    border: var(--off-white) 1px solid;
-    padding: 0.5rem;
+  h2 {
+    font-size: var(--h2-font-size);
+    font-family: var(--font-serif);
+  }
+}
+
+.tarot-carousel-wrapper {
+  margin-inline: var(--fluid-20-80);
+}
+
+.why-get-outer-frame {
+  border: var(--off-white) 1px solid;
+  padding: 0.5rem;
+}
+
+.why-get-inner-frame {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background-color: var(--low-opacity-off-black);
+  border: var(--off-white) 1px solid;
+  justify-content: flex-start;
+  padding-block: 30px;
+  padding-inline: 15px;
+  align-items: stretch;
+  text-align: center;
+  height: 100%;
+
+  h4 {
+    font-size: var(--p-font-size);
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
   }
 
-  .why-get-inner-frame {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    background-color: var(
-      --low-opacity-off-black
-    );
-    border: var(--off-white) 1px solid;
-    width: 200px;
-    padding-block: 30px;
-    padding-inline: 15px;
-    align-items: center;
-    text-align: center;
-
-    h4 {
-      font-size: var(--p-font-size);
-      text-transform: uppercase;
-      font-weight: var(--font-weight-medium);
-    }
+  p {
+    font-size: var(--p-font-size);
   }
 }
