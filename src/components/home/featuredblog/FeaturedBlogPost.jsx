@@ -4,7 +4,7 @@ import FeaturedBlogPostHeadline from "./FeaturedBlogHeadline";
 import { storyblokEditable } from "@storyblok/react/rsc";
 import FeaturedBlogSubheadline from "./FeaturedBlogSubheadline";
 import FeaturedBlogBlogger from "./FeaturedBlogBlogger";
-import StoryblokButtonPurple from "@/components/StoryblokButtonPurple";
+import StoryblokButtonPurple from "@/components/buttons/StoryblokButtonPurple";
 import FeaturedBlogByHeadline from "./FeaturedBlogByHeadline";
 
 export default function FeaturedBlogPost({

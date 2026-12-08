@@ -1,6 +1,6 @@
 "use client";
 import { storyblokEditable } from "@storyblok/react";
-import StoryblokButtonLight from "@/components/StoryblokButtonLight";
+import StoryblokButtonLight from "@/components/buttons/StoryblokButtonLight";
 import WorkCardsCarousel from "./WorkWithMeCarousel";
 
 const WorkWithMe = ({ blok }) => {

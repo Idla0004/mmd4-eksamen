@@ -1,7 +1,7 @@
 "use client";
 import LobsterDescription from "./LobsterDescription";
 import LobsterHeadline from "./LobsterHeadline";
-import StoryblokButtonLight from "../../StoryblokButtonLight";
+import StoryblokButtonLight from "../../buttons/StoryblokButtonLight";
 import { storyblokEditable } from "@storyblok/react/rsc";
 
 export default function LobsterMoon({ blok }) {
