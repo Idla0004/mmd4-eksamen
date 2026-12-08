@@ -1043,16 +1043,32 @@ header {
 }
 
 /* WHY GET A TAROT READING */
-.why-get-a-card-wrapper {
+.why-get-card-wrapper {
   display: flex;
 
   .why-get-outer-frame {
     border: var(--off-white) 1px solid;
+    padding: 0.5rem;
   }
 
   .why-get-inner-frame {
     display: flex;
     flex-direction: column;
+    gap: 0.5rem;
+    background-color: var(
+      --low-opacity-off-black
+    );
     border: var(--off-white) 1px solid;
+    width: 200px;
+    padding-block: 30px;
+    padding-inline: 15px;
+    align-items: center;
+    text-align: center;
+
+    h4 {
+      font-size: var(--p-font-size);
+      text-transform: uppercase;
+      font-weight: var(--font-weight-medium);
+    }
   }
 }
