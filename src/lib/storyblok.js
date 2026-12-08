@@ -10,6 +10,7 @@ import WorkCards from "@/components/home/WorkWithMe/WorkCards";
 import WorkDialogBox from "@/components/home/WorkWithMe/WorkDialogBox";
 import WorkWithMe from "@/components/home/WorkWithMe/WorkWithMe";
 import Page from "@/components/Page";
+import WorkPage from "@/components/WorkPage";
 
 import {
   apiPlugin,
@@ -23,6 +24,7 @@ export const getStoryblokApi = storyblokInit({
   use: [apiPlugin],
   components: {
     page: Page,
+    work: WorkPage,
     personal_tarot_section: PersonalTarot,
     hero_section: Hero,
     testimonials: Testimonials,

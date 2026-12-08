@@ -150,6 +150,11 @@ section * {
     0.2917rem + 0.6481cqi,
     0.875rem
   );
+  --p-overlay-font-size: clamp(
+    0.875rem,
+    0.8125rem + 0.5cqi,
+    1rem
+  );
   --header-font-size: clamp(
     0.875rem,
     0.7917rem + 0.3704cqi,
