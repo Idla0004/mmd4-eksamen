@@ -1,37 +1,35 @@
-export default function StoryblokButtonPurple({
+/* AI HELPED WITH THIS - MISTRAL */
+
+"use client";
+import Link from "next/link";
+import { getHref } from "./utils/getHref";
+
+export default function StoryblokButtonLight({
   button_text,
   button,
 }) {
-  const href = button?.url;
+  const href = getHref(button);
 
-  if (!button_text && !href) return null;
+  if (!button_text || !href) return null;
 
-  const handleClick = () => {
-    if (!href) return;
-    if (
-      button?.link === "url" ||
-      href.startWith("http")
-    ) {
-      window.open(
-        href,
-        button?.target || "_self",
-        "noopener,noreferrer",
-      );
-    } else {
-      window.location.href = href.startWith("/")
-        ? href
-        : `/${href}`;
-    }
-  };
+  const isExternal = /^https?:\/\//.test(href);
+
   return (
     <div>
-      <button
-        className="purple-btn"
-        type="button"
-        onClick={handleClick}
-      >
-        {button_text}
-      </button>
+      {isExternal ? (
+        <a
+          className="purple-btn"
+          href={href}
+          target={button?.target || "_blank"}
+          rel="noopener noreferrer"
+        >
+          {button_text}
+        </a>
+      ) : (
+        <Link className="purple-btn" href={href}>
+          {button_text}
+        </Link>
+      )}
     </div>
   );
 }

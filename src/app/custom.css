@@ -406,7 +406,6 @@ header {
 
 .work-with-me-headline {
   font-family: var(--font-serif);
-  font-size: var(--h2-font-size);
 }
 
 .work-with-me-button {
@@ -700,7 +699,6 @@ header {
 
     .my-reading-headline {
       font-family: var(--font-serif);
-      font-size: var(--h2-font-size);
       align-self: center;
       margin-block-start: 5rem;
     }
@@ -1117,6 +1115,7 @@ header {
     font-family: var(--font-sans);
     text-transform: uppercase;
     font-weight: var(--font-weight-medium);
+    margin-inline: var(--fluid-20-80);
   }
 }
 

@@ -8,9 +8,9 @@ const MyReadingStyle = () => {
     <div className="reading-background">
       <section className="my-reading-style-section">
         <div className="my-reading-style-wrapper">
-          <h1 className="my-reading-headline">
+          <h2 className="my-reading-headline">
             My Reading Style
-          </h1>
+          </h2>
           <div className="my-reading-text-wrapper">
             <div className="my-reading-text-content">
               <p className="my-reading-text-blok">
