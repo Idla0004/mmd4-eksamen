@@ -14,6 +14,8 @@ import Page from "@/components/page_components/Page";
 import WorkPage from "@/components/page_components/WorkPage";
 import GuestBloggers from "@/components/blog/guest_bloggers/GuestBloggers";
 import GuestBloggerCard from "@/components/blog/guest_bloggers/GuestBloggerCard";
+import BlogPostSection from "@/components/blog/blogposts/BlogPostSection";
+import BlogPost from "@/components/blog/blogposts/BlogPost";
 
 import {
   apiPlugin,
@@ -42,6 +44,8 @@ export const getStoryblokApi = storyblokInit({
     free_tarot_section: FreeTarotSpread,
     guest_blogger_section: GuestBloggers,
     guest_blogger: GuestBloggerCard,
+    blog_post_section: BlogPostSection,
+    blog_post: BlogPost,
   },
   apiOptions: {
     region: "eu",
