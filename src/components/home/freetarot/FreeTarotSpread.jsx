@@ -1,7 +1,7 @@
 "use client";
 import FreeTarotDescription from "./FreeTarotDescription";
 import FreeTarotHeadline from "./FreeTarotHeadline";
-import StoryblokButtonPurple from "../../StoryblokButtonPurple";
+import StoryblokButtonPurple from "../../buttons/StoryblokButtonPurple";
 import { storyblokEditable } from "@storyblok/react/rsc";
 import FreeTarotSubheadline from "./FreeTarotSubheadline";
 

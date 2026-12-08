@@ -9,8 +9,8 @@ import Testimonials from "@/components/home/Testimonials/Testimonials";
 import WorkCards from "@/components/home/WorkWithMe/WorkCards";
 import WorkDialogBox from "@/components/home/WorkWithMe/WorkDialogBox";
 import WorkWithMe from "@/components/home/WorkWithMe/WorkWithMe";
-import Page from "@/components/Page";
-import WorkPage from "@/components/WorkPage";
+import Page from "@/components/page_components/Page";
+import WorkPage from "@/components/page_components/WorkPage";
 
 import {
   apiPlugin,
