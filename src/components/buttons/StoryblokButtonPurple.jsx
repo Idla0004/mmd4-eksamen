@@ -2,7 +2,7 @@
 
 "use client";
 import Link from "next/link";
-import { getHref } from "./utils/getHref";
+import { getHref } from "../utils/getHref";
 
 export default function StoryblokButtonLight({
   button_text,

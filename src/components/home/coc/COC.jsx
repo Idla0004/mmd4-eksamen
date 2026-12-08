@@ -1,7 +1,7 @@
 "use client";
 import COCDescription from "./COCDescription";
 import COCHeadline from "./COCHeadline";
-import StoryblokButtonLight from "../../StoryblokButtonLight";
+import StoryblokButtonLight from "@/components/buttons/StoryblokButtonLight";
 import { storyblokEditable } from "@storyblok/react/rsc";
 import COCSubheadline from "./COCSubheadline";
 import COCBottomQuote from "./COCBottomQuote";
