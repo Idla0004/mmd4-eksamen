@@ -1187,3 +1187,88 @@ footer {
 .guest-blogger_btn_div {
   align-self: flex-end;
 }
+
+/* SECTION 3 THE BLOG PAGE - ALL BLOG POSTS */
+
+.blog-post-section {
+  background-image: url("/assets/grainy-blur-bg.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-clip: padding-box;
+}
+
+.blog-post-wrapper {
+  margin-block: var(--hero-margin);
+  margin-inline: var(--margin-main);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.blog-post-title {
+  font-family: var(--font-serif);
+  font-size: var(--h2-font-size);
+}
+
+.blog-post-container {
+  display: grid;
+  grid-template-columns: repeat(
+    4,
+    minmax(0, 1fr)
+  );
+  gap: 2em;
+  margin-inline: 2em;
+  margin-block: var(--section-spacing);
+}
+
+/* AI HJALP MED DETTE  */
+/* Reference: Microsoft, 2026. Copilot (baseret på GPT-6 Luna) [Lokaliseret 08/12/2026] */
+
+.blog-post-container > * {
+  grid-column: auto;
+}
+/********/
+
+.blog-post-card-div {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  background-color: var(--off-black);
+  padding: 1rem;
+}
+
+.blog-post-image-div {
+  img {
+    aspect-ratio: 4 / 3;
+    width: 100%;
+    object-fit: cover;
+    object-position: top center;
+  }
+}
+
+.blog-post-text-div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: 100%;
+}
+
+.blog-post-date {
+  color: var(--light-purple);
+}
+
+.blog-post-headline {
+  font-size: var(--h3-font-size);
+  text-transform: uppercase;
+  font-weight: var(--font-weight-medium);
+}
+
+.blog-post-description {
+  font-size: var(--p-font-size);
+}
+
+.blog-post-btn-div {
+  align-self: flex-end;
+  margin-top: auto;
+}
