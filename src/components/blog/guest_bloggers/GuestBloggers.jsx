@@ -1,5 +1,5 @@
 import { storyblokEditable } from "@storyblok/react";
-import GuestBloggerCard from "@/components/blog/GuestBloggerCard";
+import GuestBloggerCard from "@/components/blog/guest_bloggers/GuestBloggerCard";
 
 const GuestBloggers = ({ blok }) => {
   return (
