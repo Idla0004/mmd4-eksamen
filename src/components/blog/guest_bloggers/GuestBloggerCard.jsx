@@ -1,3 +1,4 @@
+"use client";
 import { storyblokEditable } from "@storyblok/react";
 import StoryblokButtonPurple from "@/components/buttons/StoryblokButtonPurple";
 
@@ -30,17 +31,21 @@ const GuestBloggerCard = ({ blok }) => {
         <p className="guest-blogger-description">
           {blok.description}
         </p>
-        <p className="guest-blogger-byblogger">
-          {blok.byblogger}
-        </p>
-        <p className="guest-blogger-blogger">
-          {blok.name}
-        </p>
+        <div className="guest-blogger-byblogger-div">
+          <p className="guest-blogger-byblogger">
+            {blok.byblogger}
+          </p>
+          <p className="guest-blogger-blogger">
+            {blok.blogger}
+          </p>
+        </div>
       </div>
-      <StoryblokButtonPurple
-        button_text={blok.button_text}
-        button={blok.button}
-      ></StoryblokButtonPurple>
+      <div className="guest-blogger_btn_div">
+        <StoryblokButtonPurple
+          button_text={blok.button_text}
+          button={blok.button}
+        ></StoryblokButtonPurple>
+      </div>
     </div>
   );
 };
