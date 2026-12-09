@@ -59,14 +59,14 @@ export default function WorkCardsCarousel({
           <button
             className="embla-work-prev"
             onClick={() => emblaApi?.scrollPrev()}
-            aria-label="Gå til forrige cards"
+            aria-label="Go to previous card"
           >
             <MdArrowBackIosNew size={25} />
           </button>
           <button
             className="embla-work-next"
             onClick={() => emblaApi?.scrollNext()}
-            aria-label="Gå til næste cards"
+            aria-label="Go to next card"
           >
             <MdArrowForwardIos size={25} />
           </button>

@@ -11,14 +11,14 @@ const EthicsDialogBox = () => {
         <div className="ethics-dialog-headline-and-close-btn">
           <Dialog.Close asChild>
             <button
-              className="ethics-close-dialog-btn purple-btn"
+              className="ethics-close-dialog-btn yellow-btn"
               aria-label="Close dialog"
             >
               Close
             </button>
           </Dialog.Close>
         </div>
-        <ScrollBar>
+        <ScrollBar color="yellow">
           <div className="ethics-dialog-text-area">
             <h3 className="ethics-dialog-headline">
               Code of Ethics
@@ -26,7 +26,7 @@ const EthicsDialogBox = () => {
             <h4 className="ethics-dialog-sub-subhead">
               Terms of use / The process:
             </h4>
-            <Dialog.Description>
+            <p>
               I believe that Tarot can help you
               see opportunities that you were not
               aware of or help you shift
@@ -34,23 +34,23 @@ const EthicsDialogBox = () => {
               issue. It can provide you with some
               freedom from overthinking or help
               you accept things.
-            </Dialog.Description>
-            <Dialog.Description>
+            </p>
+            <p>
               A tarot reading can inspire you
               moving forward and to find solutions
               to problems or issues in your life.
               A tarot reading can provide clarity,
               insights and guidance. It can help
               you make decisions.
-            </Dialog.Description>
-            <Dialog.Description>
+            </p>
+            <p>
               It can identify negative thought
               patterns and help you to break free
               from them. It can show you a way
               forward and inspire you on your
               path.
-            </Dialog.Description>
-            <Dialog.Description>
+            </p>
+            <p>
               I always aim to empower my clients,
               give them inspiration, insights,
               hope, support and when appropriate,
@@ -67,8 +67,8 @@ const EthicsDialogBox = () => {
               will provide you with a professional
               reading that I am proud of, every
               time.
-            </Dialog.Description>
-            <Dialog.Description>
+            </p>
+            <p>
               Always keep in mind that our own
               personal Free Will is the most
               supreme law of the Universe. A tarot
@@ -80,8 +80,8 @@ const EthicsDialogBox = () => {
               your future. It's a snapshot of a
               moment in time, a situation or an
               issue, not the ultimative truth.
-            </Dialog.Description>
-            <Dialog.Description>
+            </p>
+            <p>
               You should only purchase a tarot
               reading from me if you trust the
               process and principle of a tarot
@@ -102,9 +102,9 @@ const EthicsDialogBox = () => {
               or do your own research before
               purchasing a reading from me. Thank
               you!
-            </Dialog.Description>
+            </p>
             <h4>Experience:</h4>
-            <Dialog.Description>
+            <p>
               I am a Biddy Tarot certified Tarot
               Advisor on a lifetime journey with
               the cards, always trying to improve
@@ -116,21 +116,22 @@ const EthicsDialogBox = () => {
               years of life experience for better
               or worse to draw from. Read more
               about me on the Work With Me page.
-            </Dialog.Description>
+            </p>
             <Link
               href={"/work"}
               className="yellow-btn ethics-btn"
               target="_blank"
+              aria-label="Link to Work With Me page"
             >
               Work with me
             </Link>
             <h4>Confidentiality:</h4>
-            <Dialog.Description>
+            <p>
               I will promise your 100%
               confidentiality, your secrets and
               other information are completely
               safe with me.
-            </Dialog.Description>
+            </p>
             <p className="ethics-focus-text">
               I do not read about:
             </p>
@@ -165,11 +166,11 @@ const EthicsDialogBox = () => {
                 game.
               </li>
             </ul>
-            <Dialog.Description>
+            <p>
               I reserve the right to reject any
               customer or question without
               explanation.
-            </Dialog.Description>
+            </p>
             <h4>Disclaimers:</h4>
             <ul className="ethics-list">
               <li>
@@ -195,7 +196,7 @@ const EthicsDialogBox = () => {
               </li>
             </ul>
             <h4>Attention:</h4>
-            <Dialog.Description>
+            <p>
               I don’t see tarot reading as a party
               trick. Any enquires for events or
               parties will be considered on an
@@ -203,15 +204,15 @@ const EthicsDialogBox = () => {
               right to decline any offers that are
               not in line with my principles or
               ethics.
-            </Dialog.Description>
-            <Dialog.Description>
+            </p>
+            <p>
               If a reading does not make sense
               right away, give it some time to
               settle. Save the PDF and go back
               later and read it again.
-            </Dialog.Description>
+            </p>
             <h4>Availability:</h4>
-            <Dialog.Description>
+            <p>
               Please note that this is a one-woman
               operated business so allow some time
               for me to reply. Also I am located
@@ -223,9 +224,9 @@ const EthicsDialogBox = () => {
               during weekdays, but sometimes life
               happens and it can take a bit
               longer.
-            </Dialog.Description>
+            </p>
             <h4>Free Readings:</h4>
-            <Dialog.Description>
+            <p>
               Please do not ask for a discount or
               a free reading, requests for this
               will be ignored. Sometimes I give
@@ -235,23 +236,32 @@ const EthicsDialogBox = () => {
               @youluckydevil_tarot to be updated
               on those kinds of offerings.  For
               free reading requests in general,
-              you can visit eg. www.biddytarot.com
+              you can visit eg.{" "}
+              <Link
+                href={"https://biddytarot.com"}
+                className="ethics-dialog-link"
+                target="_blank"
+                aria-label="link to Biddy Tarot website"
+              >
+                {" "}
+                www.biddytarot.com{" "}
+              </Link>
               who has a free reading program for
               their tarot students. 
-            </Dialog.Description>
+            </p>
             <h4>Testimonials:</h4>
-            <Dialog.Description>
+            <p>
               If I wish to share your feedback or
               testimonial (or parts of it) on
               Social Media or here on the website
               it will always be in an 100%
               anonymized version.
-            </Dialog.Description>
+            </p>
             <h4>Refunds / Cancellations:</h4>
             <p className="ethics-focus-text">
               Readings:
             </p>
-            <Dialog.Description>
+            <p>
               Once the order for a reading is
               placed and paid for it is
               non-refundable and cannot be
@@ -261,11 +271,11 @@ const EthicsDialogBox = () => {
               effort and energy on it and
               therefore I have a strict no-refund
               policy.
-            </Dialog.Description>
+            </p>
             <p className="ethics-focus-text">
               Physical product:
             </p>
-            <Dialog.Description>
+            <p>
               Please read Terms & Conditions{" "}
               <Link
                 className="ethics-dialog-link"
@@ -277,10 +287,10 @@ const EthicsDialogBox = () => {
                 {" "}
                 here.
               </Link>
-            </Dialog.Description>
-            <Dialog.Description className="ethics-finishing-text">
+            </p>
+            <p className="ethics-finishing-text">
               Thank you for your understanding!
-            </Dialog.Description>
+            </p>
           </div>
         </ScrollBar>
       </Dialog.Content>

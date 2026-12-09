@@ -13,14 +13,16 @@ const WorkWithMe = ({ blok }) => {
       <h2 className="work-with-me-headline">
         {blok.headline}
       </h2>
-      <div className="work-with-me-content-wrapper">
-        <WorkCardsCarousel cards={workcards} />
-      </div>
-      <div className="work-with-me-button">
-        <StoryblokButtonLight
-          button_text={blok.button_text}
-          button={blok.button}
-        ></StoryblokButtonLight>
+      <div className="work-with-me-cards-and-btn-wrapper">
+        <div className="work-with-me-content-wrapper">
+          <WorkCardsCarousel cards={workcards} />
+        </div>
+        <div className="work-with-me-button">
+          <StoryblokButtonLight
+            button_text={blok.button_text}
+            button={blok.button}
+          ></StoryblokButtonLight>
+        </div>
       </div>
     </section>
   );

@@ -5,6 +5,7 @@ import { StoryblokStory } from "@storyblok/react/rsc";
 import AboutMariia from "@/components/work/about/AboutMariia";
 import Bio from "@/components/work/bio/Bio";
 import TarotOfferings from "@/components/work/tarotofferings/TarotOfferings";
+import Loading from "@/lib/loading";
 
 async function StoryblokContent() {
   await connection();
@@ -22,18 +23,16 @@ async function StoryblokContent() {
 export default function Work() {
   return (
     <main className="page">
-      <AboutMariia></AboutMariia>
-      <Bio></Bio>
-      <Suspense
-        fallback={<p>loading content...</p>}
-      >
-        {" "}
-        <StoryblokContent />
-      </Suspense>
+      <Suspense fallback={<Loading />}>
+        <AboutMariia></AboutMariia>
+        <Bio></Bio> <StoryblokContent />
+        
+      
       <TarotOfferings
         href={"/personal"}
         title={"personal tarot reading"}
       ></TarotOfferings>
+</Suspense>
     </main>
   );
 }

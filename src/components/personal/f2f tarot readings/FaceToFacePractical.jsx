@@ -1,3 +1,4 @@
+import NextButtonYellow from "@/components/buttons/NextButtonYellow";
 import Image from "next/image";
 
 const FaceToFacecPractical = () => {
@@ -62,6 +63,12 @@ const FaceToFacecPractical = () => {
             </p>
           </div>
         </div>
+      </div>
+      <div className="booking-btn">
+        <NextButtonYellow
+          href={"/booking"}
+          title={"Book personal tarot reading"}
+        />
       </div>
     </div>
   );

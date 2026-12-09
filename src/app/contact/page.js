@@ -3,6 +3,7 @@ import { connection } from "next/server";
 import { getStoryblokApi } from "@/lib/storyblok";
 import { StoryblokStory } from "@storyblok/react/rsc";
 import ContactFormSection from "@/components/contact/ContactFormSection";
+import Loading from "@/lib/loading";
 
 async function StoryblokContent() {
   await connection();
@@ -20,10 +21,10 @@ async function StoryblokContent() {
 export default function Contact() {
   return (
     <main className="page">
-      <ContactFormSection></ContactFormSection>
-      <Suspense
-        fallback={<p>loading content...</p>}
-      >
+    <Suspense fallback={<Loading />}>  
+    <ContactFormSection></ContactFormSection>
+     
+      
         <StoryblokContent />
       </Suspense>
     </main>

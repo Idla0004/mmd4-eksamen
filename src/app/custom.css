@@ -1,5 +1,17 @@
-/* BUTTON STYLING */
+/* LOADING STATE */
+.loading-state {
+  height: 100vh;
+  margin-block: var(--hero-margin);
 
+  .loading-container {
+    display: flex;
+    flex-direction: column;
+    align-content: start center;
+    margin-inline: auto;
+  }
+}
+
+/* BUTTON STYLING */
 /* YELLOW BUTTON */
 .yellow-btn {
   border: var(--parchment-yellow) 1px solid;
@@ -246,7 +258,7 @@ header {
   gap: 20;
   padding-inline: 3rem;
   margin-inline: var(--section-spacing);
-  margin-block: 6rem;
+  margin-block: var(--section-spacing);
 }
 .testimonials-headline {
   font-family: var(--font-serif);
@@ -399,7 +411,8 @@ header {
 .work-with-me-section {
   gap: 1.5rem;
   background-image: url(/assets/grainy-blur-bg.webp);
-  padding-block: 2rem;
+  padding-block: var(--section-spacing);
+  margin-block: var(--section-spacing);
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -412,6 +425,12 @@ header {
   display: flex;
   width: 100%;
   place-content: end;
+}
+
+.work-with-me-cards-and-btn-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
 
 /* WORK WITH ME CARD */
@@ -535,8 +554,8 @@ header {
 
 .embla-work-container {
   display: flex;
-  justify-content: center;
-  gap: 6rem;
+  justify-content: space-between;
+  gap: 1rem;
 }
 
 .embla-work-slide {
@@ -603,7 +622,8 @@ header {
 /* PERSONAL TAROT INTRODUCTION */
 .personal-reading-section {
   background-image: url(/assets/nebula-gradient-bg.webp);
-  padding-block: 4rem;
+  padding-block: var(--section-spacing);
+  margin-block-end: var(--section-spacing);
   background-repeat: no-repeat;
   background-size: cover;
 
@@ -681,7 +701,7 @@ header {
   background-repeat: no-repeat;
   background-size: cover;
   padding-block: 2rem;
-  margin-block-start: 2rem;
+  margin-block: var(--section-spacing);
   background-position: top center;
 
   @media (max-width: 801px) {
@@ -762,7 +782,7 @@ header {
   left: 50%;
   transform: translate(-50%, -50%);
   background-color: var(--off-black);
-  border: var(--light-purple) 1px solid;
+  border: var(--parchment-yellow) 1px solid;
   padding: 1rem;
   width: min(900px, 90vw);
   height: min(700px, 85vh);
@@ -794,7 +814,7 @@ header {
     margin-bottom: 1rem;
   }
 
-  .purple-btn {
+  .yellow-btn {
     font-size: 14px;
     padding: 10px 20px;
   }
@@ -872,6 +892,8 @@ header {
   flex-direction: column;
   align-items: stretch;
   margin-inline: var(--fluid-20-80);
+  margin-block: var(--section-spacing);
+
   .what-is-tarot-wrapper {
     display: flex;
     flex-direction: row;
@@ -1049,7 +1071,7 @@ header {
   margin-inline: var(--fluid-20-80);
   gap: 2rem;
   align-items: stretch;
-  margin-block-end: var(--section-spacing);
+  margin-block: var(--section-spacing);
 
   h2 {
     font-size: var(--h2-font-size);
@@ -1102,7 +1124,7 @@ header {
   flex-direction: column;
   gap: 2rem;
   padding-block: var(--fluid-16-60);
-  margin-block: var(--fluid-20-80);
+  margin-block: var(--section-spacing);
 
   h2 {
     font-size: var(--h2-font-size);
@@ -1130,11 +1152,6 @@ header {
     text-transform: uppercase;
     font-weight: var(--font-weight-medium);
     text-align: center;
-  }
-
-  .booking-btn {
-    float: inline-end;
-    align-self: flex-end;
   }
 
   .options-wrapper {
@@ -1187,15 +1204,18 @@ header {
 .practical-stuff {
   display: flex;
   flex-direction: column;
-  align-items: center;
   gap: 2rem;
+  align-items: center;
   margin-inline: var(--fluid-20-80);
 
   .practical-stuff-wrapper {
     display: flex;
     flex-direction: row;
     gap: var(--fluid-16-60);
-    justify-content: space-around;
+  }
+
+  .booking-btn {
+    place-self: center;
   }
 
   .practical-stuff-card {

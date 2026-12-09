@@ -79,12 +79,6 @@ const FaceToFaceOptions = () => {
         unveiling the secrets your "fortune"
         holds.
       </p>
-      <div className="booking-btn">
-        <NextButtonYellow
-          href={"/booking"}
-          title={"Book personal tarot reading"}
-        />
-      </div>
     </div>
   );
 };
