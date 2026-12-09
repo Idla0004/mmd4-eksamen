@@ -160,6 +160,7 @@ footer {
   flex: 1 1 0;
   gap: 2rem;
   padding-block: 20px;
+  margin-block: var(--section-spacing);
   margin-inline: var(--margin-main);
 
   img {
@@ -1297,12 +1298,101 @@ footer {
     text-transform: uppercase;
     font-weight: var(--font-weight-medium);
   }
+
+  input,
+  textarea {
+    border: var(--light-purple) 1px solid;
+    color: var(--light-purple);
+    font-size: var(--CTA-font-size);
+    padding: var(--btn-padding);
+    transition: 0.5s;
+    cursor: text;
+    background-color: var(
+      --low-opacity-off-black
+    );
+  }
+
+  textarea {
+    min-height: 150px;
+  }
+
+  input:focus,
+  textarea:focus {
+    border-color: var(--off-white);
+    background-color: var(
+      --low-opacity-dark-purple
+    );
+  }
 }
+
+.contact-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-form-div {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  input,
+  textarea {
+    width: 100%;
+  }
+}
+
+.contact-form-names {
+  display: flex;
+  gap: 1rem;
+}
+
+.contact-form-email-and-message {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-send-btn-div {
+  margin-left: auto;
+}
+
+.message-for-input p {
+  color: var(--light-purple);
+  font-size: var(--h3-font-size);
+  text-transform: uppercase;
+}
+
+.message-for-input {
+  display: flex;
+  justify-content: center;
+}
+
+/* SECTION 2 CONTACT PAGE - MOON MAIL SIGNUP */
 
 .contact-moon-mail-div {
   display: flex;
   flex-direction: column;
   align-items: center;
+  gap: 1rem;
+}
+
+.contact-moon-mail-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.contact-moon-mail-input-and-btn-div {
+  display: flex;
   gap: 1rem;
 }
 
@@ -1318,5 +1408,3 @@ footer {
   font-style: italic;
   font-weight: var(--font-weight-light);
 }
-
-/* SECTION 2 CONTACT PAGE - MOON MAIL SIGNUP */

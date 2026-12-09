@@ -15,7 +15,7 @@ const ContactForm = () => {
   const onSubmit = (data) => {
     console.log(data);
     setMessage(
-      "Thank you for submitting your message!",
+      "Thank you for submitting your message ♡",
     );
     reset();
   };
@@ -23,8 +23,16 @@ const ContactForm = () => {
   return (
     <div className="contact-div">
       <h2>Get in touch with Mariia</h2>
-      <div className="contact-form">
-        <form onSubmit={handleSubmit(onSubmit)}>
+      <div className="contact-form-div">
+        <form
+          className="contact-form"
+          onSubmit={handleSubmit(onSubmit)}
+        >
+          {errors.firstname && (
+            <div className="contact-firstname-error">
+              {errors.firstname.message}
+            </div>
+          )}
           <div className="contact-form-names">
             <input
               {...register("firstname", {
@@ -36,11 +44,6 @@ const ContactForm = () => {
               type="text"
               placeholder="First name"
             />
-            {errors.firstname && (
-              <div className="contact-firstname-error">
-                {errors.firstname.message}
-              </div>
-            )}
             <input
               {...register("lastname")}
               className="contact-email-input-field"
@@ -50,42 +53,48 @@ const ContactForm = () => {
             />
           </div>
           <div className="contact-form-email-and-message">
+            {errors.email && (
+              <div className="contact-email-error">
+                {errors.email.message}
+              </div>
+            )}
             <input
               {...register("email", {
-                required: "Email is required",
+                required: "Email is required.",
               })}
               className="contact-email-input-field"
               id="email"
               type="text"
               placeholder="E-mail"
             />
-            {errors.email && (
+            {errors.textmessage && (
               <div className="contact-email-error">
-                {errors.email.message}
+                {errors.textmessage.message}
               </div>
             )}
             <textarea
               {...register("textmessage", {
-                required: "Message is required",
+                required:
+                  "Please write your message in the text field.",
               })}
               className="contact-email-input-field"
               id="textmessage"
               type="text"
               placeholder="Write your message here"
             />
-            {errors.textmessage && (
-              <div className="contact-email-error">
-                {errors.textmessage.message}
-              </div>
-            )}
           </div>
           <div className="contact-send-btn-div">
-            <button type="submit">Send</button>
-          </div>
-          <div className="message-for-input">
-            <p>{message}</p>
+            <button
+              className="purple-btn"
+              type="submit"
+            >
+              Send
+            </button>
           </div>
         </form>
+        <div className="message-for-input">
+          <p>{message}</p>
+        </div>
       </div>
     </div>
   );

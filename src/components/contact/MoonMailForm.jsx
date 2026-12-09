@@ -15,7 +15,7 @@ const MoonMailForm = () => {
   const onSubmit = (data) => {
     console.log(data);
     setMessage(
-      "Thank you for signing up for the moon mail!",
+      "Thank you for signing up for the moon mail ♡",
     );
     reset();
   };
@@ -42,21 +42,28 @@ const MoonMailForm = () => {
           onSubmit={handleSubmit(onSubmit)}
           className="contact-moon-mail-form"
         >
-          <input
-            {...register("email", {
-              required: "Email is required",
-            })}
-            className="contact-email-input-field"
-            id="email"
-            type="text"
-            placeholder="Enter e-mail..."
-          />
           {errors.email && (
             <div className="email-error">
               {errors.email.message}
             </div>
           )}
-          <button type="submit">Sign up</button>
+          <div className="contact-moon-mail-input-and-btn-div">
+            <input
+              {...register("email", {
+                required: "Email is required",
+              })}
+              className="contact-email-input-field"
+              id="email"
+              type="text"
+              placeholder="Enter e-mail..."
+            />
+            <button
+              className="purple-btn"
+              type="submit"
+            >
+              Sign up
+            </button>
+          </div>
           <div className="message-for-input">
             <p>{message}</p>
           </div>
