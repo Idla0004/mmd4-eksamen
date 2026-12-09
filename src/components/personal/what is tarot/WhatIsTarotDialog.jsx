@@ -25,21 +25,21 @@ const WhatIsTarotDialogBox = () => {
               </h3>
               <div className="what-is-text-divider">
                 <div className="what-is-text-area-one">
-                  <Dialog.Description>
+                  <p>
                     I personally like to think of
                     tarot as an occult and
                     mystical card game that I use
                     to connect with the Universe
                     as well as my own
                     subconscious.
-                  </Dialog.Description>
-                  <Dialog.Description>
+                  </p>
+                  <p>
                     Tarot is a tool that helps put
                     issues, situations and
                     challenges into perspective
                     and to gain inspiration for
                     moving forward.
-                  </Dialog.Description>
+                  </p>
                   <h4>
                     Tarot can be used for many
                     things:
@@ -64,17 +64,17 @@ const WhatIsTarotDialogBox = () => {
                       spiritual beings.
                     </li>
                   </ul>
-                  <Dialog.Description>
+                  <p>
                     I use tarot to help my clients
                     with everything from broken
                     hearts to spiritual
                     awakenings, and from everyday
                     shenanigans to life or death
                     issues.
-                  </Dialog.Description>
+                  </p>
                 </div>
                 <div className="what-is-text-area-two">
-                  <Dialog.Description>
+                  <p>
                     One word of advice for the
                     seeker is to always approach a
                     tarot reading with openness
@@ -84,8 +84,8 @@ const WhatIsTarotDialogBox = () => {
                     process and be open to what
                     messages you might be
                     receiving.
-                  </Dialog.Description>
-                  <Dialog.Description>
+                  </p>
+                  <p>
                     Also be aware that every tarot
                     reader is different and will
                     put their personal
@@ -93,13 +93,13 @@ const WhatIsTarotDialogBox = () => {
                     personality into the reading.
                     So every reading will be
                     unique. 
-                  </Dialog.Description>
-                  <Dialog.Description>
+                  </p>
+                  <p>
                     If you’re interested in
                     learning more about the basics
                     of tarot please check out my
                     blog post, The Tarot basics…
-                  </Dialog.Description>
+                  </p>
                   <Link
                     className="what-is-dialog-link yellow-btn"
                     href={
