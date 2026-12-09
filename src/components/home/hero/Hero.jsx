@@ -1,7 +1,7 @@
 "use client";
 import HeroDescription from "./HeroDescription";
 import HeroHeadline from "./HeroHeadline";
-import StoryblokButton from "../../buttons/StoryblokButton";
+import StoryblokButton from "@/components/buttons/StoryblokButton";
 import { storyblokEditable } from "@storyblok/react/rsc";
 
 export default function Hero({ blok }) {

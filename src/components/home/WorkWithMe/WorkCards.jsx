@@ -21,9 +21,9 @@ const WorkCards = ({ blok }) => {
           />
         )}
         <div className="work-title-and-btn">
-          <h2 className="work-headline">
+          <h3 className="work-headline">
             {blok.title}
-          </h2>
+          </h3>
           <Dialog.Trigger asChild>
             <button className="purple-btn">
               {blok.button_text}

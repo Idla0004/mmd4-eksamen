@@ -6,9 +6,9 @@ const FaceToFace = () => {
     <section className="face-to-face-section">
       <h2>Face-to-face tarot readings</h2>
       <FaceToFaceOptions />
-      <h2 className="practical-title">
+      <h3 className="practical-title">
         The Practical Stuff
-      </h2>
+      </h3>
       <FaceToFacecPractical />
     </section>
   );

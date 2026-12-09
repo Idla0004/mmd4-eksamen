@@ -7,6 +7,42 @@ html {
   margin: auto;
 }
 
+/* FONT STØRRELSER */
+h1 {
+  font-size: var(--h1-font-size);
+  font-family: var(--font-serif);
+  text-box-trim: trim-start;
+  text-box-edge: cap;
+}
+
+h2 {
+  font-size: var(--h2-font-size);
+  text-box-trim: trim-start;
+  text-box-edge: cap;
+}
+
+h3 {
+  font-size: var(--h3-font-size);
+  font-family: var(--font-sans);
+}
+
+h4 {
+  font-size: var(--h4-font-size);
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  font-weight: var(--font-weight-medium);
+}
+
+p {
+  font-size: var(--p-font-size);
+  line-height: 1.65;
+}
+
+button {
+  font-size: var(--CTA-font-size);
+  width: fit-content;
+}
+
 /* GRID */
 
 body {
@@ -115,13 +151,18 @@ section * {
     4rem
   );
   --h2-font-size: clamp(
-    1.25rem,
-    0.9167rem + 1.4815vw,
-    2.25rem
+    1.75rem,
+    1.496rem + 1.129cqi,
+    2.625rem
   );
   --h3-font-size: clamp(
     1rem,
     0.9167rem + 0.3704cqi,
+    1.25rem
+  );
+  --h4-font-size: clamp(
+    1rem,
+    0.9274rem + 0.3226cqi,
     1.25rem
   );
   --p-font-size: clamp(

@@ -1,7 +1,7 @@
 "use client";
 import * as Dialog from "@radix-ui/react-dialog";
 import Image from "next/image";
-import BioScrollBar from "./BioScrollBar";
+import ScrollBar from "@/components/ScrollBar";
 
 const BioDialogBox = () => {
   return (
@@ -18,7 +18,7 @@ const BioDialogBox = () => {
             </button>
           </Dialog.Close>
         </div>
-        <BioScrollBar>
+        <ScrollBar>
           <div className="bio-dialog-img-and-title-text-div">
             <Image
               src={
@@ -322,7 +322,7 @@ const BioDialogBox = () => {
               </p>
             </div>
           </div>
-        </BioScrollBar>
+        </ScrollBar>
       </Dialog.Content>
     </Dialog.Portal>
   );

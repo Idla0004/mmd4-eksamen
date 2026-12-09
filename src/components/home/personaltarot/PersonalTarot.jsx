@@ -1,7 +1,7 @@
 "use client";
 import PersonalTarotDescription from "./PersonalTarotDescription";
 import PersonalTarotHeadline from "./PersonalTarotHeadline";
-import StoryblokButton from "../../buttons/StoryblokButton";
+import StoryblokButton from "@/components/buttons/StoryblokButton";
 import { storyblokEditable } from "@storyblok/react/rsc";
 
 export default function PersonalTarot({ blok }) {
