@@ -4,9 +4,6 @@ import BlogPost from "./BlogPost";
 import { useState } from "react";
 
 const BlogPostSection = ({ blok }) => {
-  const [isClicked, setIsClicked] =
-    useState(false);
-
   /* AI HAR HJULPET MED DETTE  */
   /* Reference: Microsoft, 2026. Copilot (baseret på GPT-6 Luna) [Lokaliseret 09/12/2026] */
   const [visibleCount, setVisibleCount] =

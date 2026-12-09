@@ -1,7 +1,7 @@
 import NextButtonYellow from "@/components/buttons/NextButtonYellow";
 import TarotCarousel from "./TarotCarousel";
 
-const TarotOfferings = () => {
+const TarotOfferings = ({ href, title }) => {
   return (
     <section className="tarot-offerings-section">
       <div className="tarot-offerings-wrapper">
@@ -10,8 +10,8 @@ const TarotOfferings = () => {
           <TarotCarousel></TarotCarousel>
           <div className="tarot-personal-btn-div">
             <NextButtonYellow
-              title={"personal tarot reading"}
-              href={"/personal"}
+              title={title}
+              href={href}
             ></NextButtonYellow>
           </div>
         </div>

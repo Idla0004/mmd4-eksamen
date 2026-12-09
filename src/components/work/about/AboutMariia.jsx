@@ -14,7 +14,7 @@ const AboutMariia = () => {
           ></Image>
         </div>
         <div className="about-text-content-and-buttons">
-          <h2>About Mariia</h2>
+          <h1>About Mariia</h1>
           <div className="about-text-div">
             <div className="about-capital-first-letter-div">
               <p className="about-first-letter">

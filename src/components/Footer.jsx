@@ -4,11 +4,24 @@ import Image from "next/image";
 import { useForm } from "react-hook-form";
 import { FaInstagram } from "react-icons/fa";
 import { FaFacebook } from "react-icons/fa";
+import { useState } from "react";
 
 const Footer = () => {
-  const { register, handleSubmit } = useForm();
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors },
+  } = useForm();
+
+  const [message, setMessage] = useState("");
+
   const onSubmit = (data) => {
     console.log(data);
+    setMessage(
+      "Thank you for signing up to the moon mail!",
+    );
+    reset();
   };
   return (
     <div className="footer-wrapper">
@@ -48,16 +61,26 @@ const Footer = () => {
                 className="form-moon-mail"
               >
                 <input
-                  {...register("e-mail")}
+                  {...register("email", {
+                    required: "Email is required",
+                  })}
                   className="email-input-field"
-                  name="e-mail"
+                  id="email"
                   type="text"
                   placeholder="Enter e-mail..."
                 />
+                {errors.email && (
+                  <div className="email-error">
+                    {errors.email.message}
+                  </div>
+                )}
                 <button type="submit">
                   Sign up
                 </button>
               </form>
+              <div className="message-for-input">
+                <p>{message}</p>
+              </div>
             </div>
           </div>
           <div className="footer-third-column footer-column">

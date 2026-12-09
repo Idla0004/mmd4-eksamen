@@ -26,13 +26,17 @@ async function StoryblokContent() {
 export default function Personal() {
   return (
     <main className="page">
-      <Suspense fallback={<Loading />}>
-        <PersonalReading />
-        <MyReadingStyle />
-        <TarotOfferings />
-        <WhatIsTarot />
-        <WhyGetATarot />
-        <FaceToFace />
+    <Suspense fallback={<Loading />}>
+      <PersonalReading />
+      <MyReadingStyle />
+      <TarotOfferings
+        href={"/booking"}
+        title={"go to booking"}
+      />
+      <WhatIsTarot />
+      <WhyGetATarot />
+      <FaceToFace />
+      
         <StoryblokContent />
       </Suspense>
     </main>

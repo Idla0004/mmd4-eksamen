@@ -26,8 +26,13 @@ export default function Work() {
       <Suspense fallback={<Loading />}>
         <AboutMariia></AboutMariia>
         <Bio></Bio> <StoryblokContent />
-        <TarotOfferings></TarotOfferings>
-      </Suspense>
+        
+      
+      <TarotOfferings
+        href={"/personal"}
+        title={"personal tarot reading"}
+      ></TarotOfferings>
+</Suspense>
     </main>
   );
 }
