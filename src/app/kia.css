@@ -1210,7 +1210,8 @@ footer {
   font-size: var(--h2-font-size);
 }
 
-.blog-post-container {
+.blog-post-container,
+.blog-post-container-two {
   display: grid;
   grid-template-columns: repeat(
     auto-fit,
@@ -1228,6 +1229,10 @@ footer {
   grid-column: auto;
 }
 /********/
+
+.blog-post-container-two > * {
+  grid-column: auto;
+}
 
 .blog-post-card-div {
   display: flex;
@@ -1272,4 +1277,21 @@ footer {
 .blog-post-btn-div {
   align-self: flex-end;
   margin-top: auto;
+}
+
+.blog-post-container-two {
+  display: none;
+}
+
+.blog-post-container-two.show-blog {
+  display: grid;
+}
+
+.show-blog-text {
+  display: block;
+}
+
+.all-blog-posts-more-btn {
+  display: flex;
+  justify-content: center;
 }
