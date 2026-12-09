@@ -27,7 +27,10 @@ export default function Personal() {
     <main className="page">
       <PersonalReading />
       <MyReadingStyle />
-      <TarotOfferings />
+      <TarotOfferings
+        href={"/booking"}
+        title={"go to booking"}
+      />
       <WhatIsTarot />
       <WhyGetATarot />
       <FaceToFace />

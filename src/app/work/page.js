@@ -30,7 +30,10 @@ export default function Work() {
         {" "}
         <StoryblokContent />
       </Suspense>
-      <TarotOfferings></TarotOfferings>
+      <TarotOfferings
+        href={"/personal"}
+        title={"personal tarot reading"}
+      ></TarotOfferings>
     </main>
   );
 }
