@@ -100,7 +100,7 @@ footer {
 /* HERO */
 
 .hero-section-wrapper {
-  background-image: url("/assets/bg_nebula.webp");
+  background-image: url("/assets/nebula-gradient-bg.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-clip: padding-box;
@@ -525,7 +525,7 @@ footer {
 /* SECTION 1 WORK PAGE - ABOUT MARIIA */
 
 .about-section-wrapper {
-  background-image: url("/assets/bg_nebula.webp");
+  background-image: url("/assets/nebula-gradient-bg.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-clip: padding-box;
@@ -554,9 +554,9 @@ footer {
   min-width: 300px;
   justify-content: space-between;
 
-  h2 {
+  h1 {
     font-family: var(--font-serif);
-    font-size: var(--h2-font-size);
+    font-size: var(--h1-font-size);
   }
 }
 
@@ -568,10 +568,6 @@ footer {
   div {
     max-width: 240px;
     width: 50%;
-
-    p {
-      font-size: var(--p-font-size);
-    }
   }
 }
 
@@ -581,8 +577,8 @@ footer {
 
 .about-first-letter {
   font-family: var(--font-serif);
-  font-size: var(--h2-font-size);
-  margin-top: -0.5rem;
+  font-size: 32px;
+  margin-top: -0.7rem;
 }
 
 .about-second-column {
@@ -1023,7 +1019,7 @@ footer {
 /* SECTION 1 THE BLOG PAGE - THE BLOG */
 
 .the-blog-section {
-  background-image: url("/assets/bg_nebula.webp");
+  background-image: url("/assets/nebula-gradient-bg.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-clip: padding-box;
