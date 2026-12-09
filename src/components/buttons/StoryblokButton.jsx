@@ -1,4 +1,5 @@
-/* AI HELPED WITH THIS - MISTRAL */
+/* AI HELPED WITH THIS */
+/* Google, 2026. Google Gemini (Version 3.5 og 4). [Lokaliseret 01/12/2026] https://gemini.google.com/app */
 
 "use client";
 import Link from "next/link";

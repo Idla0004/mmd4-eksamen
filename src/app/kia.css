@@ -1191,10 +1191,9 @@ footer {
 /* SECTION 3 THE BLOG PAGE - ALL BLOG POSTS */
 
 .blog-post-section {
-  background-image: url("/assets/grainy-blur-bg.webp");
+  background-image: url("/assets/bg_wood_transparent.webp");
   background-repeat: no-repeat;
   background-size: cover;
-  background-clip: padding-box;
 }
 
 .blog-post-wrapper {
@@ -1272,4 +1271,9 @@ footer {
 .blog-post-btn-div {
   align-self: flex-end;
   margin-top: auto;
+}
+
+.all-blog-posts-more-btn {
+  display: flex;
+  justify-content: center;
 }
