@@ -1,5 +1,17 @@
-/* BUTTON STYLING */
+/* LOADING STATE */
+.loading-state {
+  height: 100vh;
+  margin-block: var(--hero-margin);
 
+  .loading-container {
+    display: flex;
+    flex-direction: column;
+    align-content: start center;
+    margin-inline: auto;
+  }
+}
+
+/* BUTTON STYLING */
 /* YELLOW BUTTON */
 .yellow-btn {
   border: var(--parchment-yellow) 1px solid;

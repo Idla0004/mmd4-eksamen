@@ -6,6 +6,8 @@ import {
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { Suspense } from "react";
+import Loading from "@/lib/loading";
 
 const ManufacturingConsent =
   Manufacturing_Consent({
@@ -36,7 +38,9 @@ export default function RootLayout({ children }) {
           <div className="sticky-container">
             <Header />
           </div>
-          {children}
+          <Suspense fallback={<Loading />}>
+            {children}
+          </Suspense>
           <Footer />
         </body>
       </html>
