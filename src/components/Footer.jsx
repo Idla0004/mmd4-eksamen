@@ -19,7 +19,7 @@ const Footer = () => {
   const onSubmit = (data) => {
     console.log(data);
     setMessage(
-      "Thank you for submitting your message!",
+      "Thank you for signing up to the moon mail!",
     );
     reset();
   };

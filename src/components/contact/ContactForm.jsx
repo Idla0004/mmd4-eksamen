@@ -1,36 +1,93 @@
+"use client";
+import { useForm } from "react-hook-form";
+import { useState } from "react";
+
 const ContactForm = () => {
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors },
+  } = useForm();
+
+  const [message, setMessage] = useState("");
+
+  const onSubmit = (data) => {
+    console.log(data);
+    setMessage(
+      "Thank you for submitting your message!",
+    );
+    reset();
+  };
+
   return (
-    <section className="contact-section">
-      <div className="contact-wrapper">
-        <h1>Contact</h1>
-        <div className="contact-div">
-          <h2>Get in touch with Mariia</h2>
-          <div className="contact-form">
-            <form></form>
+    <div className="contact-div">
+      <h2>Get in touch with Mariia</h2>
+      <div className="contact-form">
+        <form onSubmit={handleSubmit(onSubmit)}>
+          <div className="contact-form-names">
+            <input
+              {...register("firstname", {
+                required:
+                  "Please enter your name.",
+              })}
+              className="contact-firstname-input-field"
+              id="firstname"
+              type="text"
+              placeholder="First name"
+            />
+            {errors.firstname && (
+              <div className="contact-firstname-error">
+                {errors.firstname.message}
+              </div>
+            )}
+            <input
+              {...register("lastname")}
+              className="contact-email-input-field"
+              id="lastname"
+              type="text"
+              placeholder="Last name"
+            />
           </div>
-        </div>
-        <div className="contact-moon-mail-div">
-          <h2>Seeking free Tarot guidance?</h2>
-          <p className="contact-sign-up-text">
-            Sign up for the Moon Mail to receive
-            your Taroscope every Dark & Full Moon!
-          </p>
-          <p className="contact-moon-mail-offers-text">
-            Along with tarot card deep-dives from
-            the Earth Magick deck, special offers,
-            blog updates, new designs, limited
-            edition deals, and more...
-          </p>
-          <p className="contact-moon-mail-bottom-text">
-            No spam! Only good stuff. Unsubscribe
-            any time.
-          </p>
-          <div className="contact-moon-mail-form">
-            <form></form>
+          <div className="contact-form-email-and-message">
+            <input
+              {...register("email", {
+                required: "Email is required",
+              })}
+              className="contact-email-input-field"
+              id="email"
+              type="text"
+              placeholder="E-mail"
+            />
+            {errors.email && (
+              <div className="contact-email-error">
+                {errors.email.message}
+              </div>
+            )}
+            <textarea
+              {...register("textmessage", {
+                required: "Message is required",
+              })}
+              className="contact-email-input-field"
+              id="textmessage"
+              type="text"
+              placeholder="Write your message here"
+            />
+            {errors.textmessage && (
+              <div className="contact-email-error">
+                {errors.textmessage.message}
+              </div>
+            )}
           </div>
-        </div>
+          <div className="contact-send-btn-div">
+            <button type="submit">Send</button>
+          </div>
+          <div className="message-for-input">
+            <p>{message}</p>
+          </div>
+        </form>
       </div>
-    </section>
+    </div>
   );
 };
 

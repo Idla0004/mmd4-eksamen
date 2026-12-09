@@ -1310,6 +1310,10 @@ footer {
   text-transform: uppercase;
 }
 
+.contact-moon-mail-offers-text {
+  max-width: 500px;
+}
+
 .contact-moon-mail-bottom-text {
   font-style: italic;
   font-weight: var(--font-weight-light);
