@@ -16,10 +16,9 @@ export default function StoryblokButton({
   const isExternal = /^https?:\/\//.test(href);
 
   return (
-    <div>
+    <div className="yellow-btn">
       {isExternal ? (
         <a
-          className="yellow-btn"
           href={href}
           target={button?.target || "_blank"}
           rel="noopener noreferrer"
@@ -27,9 +26,7 @@ export default function StoryblokButton({
           {button_text}
         </a>
       ) : (
-        <Link className="yellow-btn" href={href}>
-          {button_text}
-        </Link>
+        <Link href={href}>{button_text}</Link>
       )}
     </div>
   );
