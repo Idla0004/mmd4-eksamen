@@ -1284,4 +1284,35 @@ footer {
   background-size: cover;
 }
 
+.contact-wrapper {
+  margin-block: var(--hero-margin);
+  margin-inline: var(--margin-main);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+
+  h2 {
+    font-size: var(--h2-font-size);
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+  }
+}
+
+.contact-moon-mail-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-sign-up-text {
+  text-transform: uppercase;
+}
+
+.contact-moon-mail-bottom-text {
+  font-style: italic;
+  font-weight: var(--font-weight-light);
+}
+
 /* SECTION 2 CONTACT PAGE - MOON MAIL SIGNUP */
