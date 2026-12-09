@@ -1273,3 +1273,15 @@ footer {
   display: flex;
   justify-content: center;
 }
+
+/************ CONTACT PAGE ***********/
+
+/* SECTION 1 CONTACT PAGE - CONTACT FORM */
+
+.contact-section {
+  background-image: url("/assets/bg_wood_transparent.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* SECTION 2 CONTACT PAGE - MOON MAIL SIGNUP */
