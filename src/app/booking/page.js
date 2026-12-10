@@ -3,6 +3,7 @@ import { connection } from "next/server";
 import { getStoryblokApi } from "@/lib/storyblok";
 import { StoryblokStory } from "@storyblok/react/rsc";
 import Loading from "@/lib/loading";
+import BookingCalendar from "@/components/booking/BookingCalendar";
 
 async function StoryblokContent() {
   await connection();
@@ -21,6 +22,7 @@ export default function Booking() {
   return (
     <main className="page">
       <Suspense fallback={<Loading />}>
+        <BookingCalendar />
         <StoryblokContent />
       </Suspense>
     </main>
