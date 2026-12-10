@@ -1,3 +1,6 @@
+/* AI HJALP MED DETTE */
+/* Reference: Microsoft, 2026. Copilot (baseret på GPT-6 Luna) [Lokaliseret 10/12/2026] */
+
 require("dotenv").config({ path: ".env.local" });
 const { google } = require("googleapis");
 
