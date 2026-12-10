@@ -5,16 +5,21 @@
   "scripts": {
     "dev": "next dev --experimental-https",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "test:calendar": "node scripts/test-calendar.js"
   },
   "dependencies": {
     "@storyblok/react": "^7.5.2",
+    "date-fns": "^4.4.0",
+    "dotenv": "^18.0.10",
     "embla-carousel-autoplay": "^8.6.0",
     "embla-carousel-react": "^8.6.0",
+    "googleapis": "^191.0.0",
     "motion": "^14.14.0",
     "next": "^16.4.6",
     "radix-ui": "^1.8.1",
     "react": "^19.3.1",
+    "react-day-picker": "^10.0.2",
     "react-dom": "^19.3.1",
     "react-hook-form": "^7.92.0",
     "react-icons": "^5.7.0"
