@@ -18,11 +18,18 @@ export async function POST(req) {
     );
   }
 
-  const { name, email, start } = body;
-  if (!name || !email || !start) {
+  const { firstName, lastName, email, start } =
+    body;
+  if (
+    !firstName ||
+    !lastName ||
+    !email ||
+    !start
+  ) {
     return NextResponse.json(
       {
-        error: "Mangler name, email eller start",
+        error:
+          "Missing first name, last name, email or start time",
       },
       { status: 400 },
     );
@@ -31,7 +38,7 @@ export async function POST(req) {
   const startAt = new Date(start);
   if (isNaN(startAt.getTime())) {
     return NextResponse.json(
-      { error: "Ugyldig starttid" },
+      { error: "Unavailable starttime" },
       { status: 400 },
     );
   }
@@ -64,7 +71,7 @@ export async function POST(req) {
     );
     if (hasConflict) {
       return NextResponse.json(
-        { error: "Tiden er ikke længere ledig" },
+        { error: "Time no longer available" },
         { status: 409 },
       );
     }
@@ -81,8 +88,8 @@ export async function POST(req) {
     const event = await cal.events.insert({
       calendarId: process.env.GOOGLE_CALENDAR_ID,
       requestBody: {
-        summary: `Booking: ${name}`,
-        description: `Booked by ${name} (${email})`,
+        summary: `Booking: ${firstName}`,
+        description: `Booked by ${firstName} (${email})`,
         start: {
           dateTime: startAt.toISOString(),
           timeZone: TIMEZONE,
@@ -91,7 +98,7 @@ export async function POST(req) {
           dateTime: endAt.toISOString(),
           timeZone: TIMEZONE,
         },
-        attendees: [{ email }],
+        // attendees: [{ email }],
       },
     });
     return NextResponse.json({
@@ -103,7 +110,7 @@ export async function POST(req) {
       return NextResponse.json(
         {
           error:
-            "Tiden blev lige booket af en anden",
+            "Time just got booked by someone else",
         },
         { status: 409 },
       );
@@ -114,7 +121,7 @@ export async function POST(req) {
       err.message,
     );
     return NextResponse.json(
-      { error: "Kunne ikke oprette booking" },
+      { error: "Could not submit booking" },
       { status: 500 },
     );
   }

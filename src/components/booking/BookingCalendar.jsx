@@ -1,7 +1,6 @@
 /* AI HJALP MED DETTE */
-/* Reference: DeepAI */
+/* Reference: Deep AI, Inc, 2025. Deep AI (baseret på Claude Haiku 5.5) [Lokaliseret 08/12/2026] */
 "use client";
-
 import { useEffect, useState } from "react";
 import { DayPicker } from "react-day-picker";
 import { enGB } from "date-fns/locale";
@@ -75,7 +74,7 @@ export default function BookingCalendar() {
 
         setSlots(data.slots || []);
       } catch (error) {
-        if (error.firstName !== "AbortError") {
+        if (error.name !== "AbortError") {
           setSlots([]);
           setMessage(
             error.message || "An error occured.",
@@ -110,6 +109,7 @@ export default function BookingCalendar() {
         },
         body: JSON.stringify({
           firstName: firstName.trim(),
+          lastName: lastName.trim(),
           email: email.trim(),
           start: selectedSlot,
         }),
@@ -127,8 +127,7 @@ export default function BookingCalendar() {
             localDateString(selectedDate);
           const availabilityResponse =
             await fetch(
-              `/api/availability?date=${encodeURIComponent(date)}
-          `,
+              `/api/availability?date=${encodeURIComponent(date)}`,
             );
           const availabilityData =
             await availabilityResponse.json();
@@ -145,8 +144,8 @@ export default function BookingCalendar() {
       setMessage(
         "Thank you! Your appointment have been booket. You will receive a confirmation",
       );
-      firstName("");
-      lastName("");
+      setFirstName("");
+      setLastName("");
       setEmail("");
       setSelectedSlot("");
 
@@ -191,21 +190,21 @@ export default function BookingCalendar() {
             }}
             locale={enGB}
             weekStartsOn={1}
-            aria-label="Vælg en dato"
+            aria-label="Pick a date"
           />
         </div>
 
         <div className="booking-details">
           <h2>
             {selectedDate
-              ? `Ledige tider · ${format(
+              ? `Available times · ${format(
                   selectedDate,
                   "d. MMMM yyyy",
                   {
                     locale: enGB,
                   },
                 )}`
-              : "Vælg en dato først"}
+              : "Pick a date first"}
           </h2>
 
           {!selectedDate && (
@@ -313,8 +312,8 @@ export default function BookingCalendar() {
                 disabled={submitting}
               >
                 {submitting
-                  ? "Booker…"
-                  : "Bekræft booking"}
+                  ? "Booking…"
+                  : "Confirm booking"}
               </button>
             </form>
           )}

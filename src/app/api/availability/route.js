@@ -22,8 +22,9 @@ export async function GET(req) {
   const dayStart = new Date(
     `${date}T00:00:00+01:00`,
   );
-  const dayEnd = new Date(dayStart);
-  dayEnd.setHours(23, 59, 59);
+  const dayEnd = new Date(
+    `${date}T23:59:59+01:00`,
+  );
 
   try {
     // 1. Hent alle events den dag (dine private aftale blokerer altså automatisk tider)

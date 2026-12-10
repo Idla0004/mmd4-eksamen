@@ -1,7 +1,7 @@
 /* AI HJALP MED DETTE */
 /* Reference: Microsoft, 2026. Copilot (baseret på GPT-6 Luna) [Lokaliseret 10/12/2026] */
 
-const { google } = require("googleapis");
+import { google } from "googleapis";
 
 function normalizeKey(raw) {
   if (!raw)
