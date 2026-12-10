@@ -165,7 +165,7 @@ export default function BookingCalendar() {
   }
 
   return (
-    <section className="booking">
+    <div className="booking">
       <div className="booking-intro">
         <h1>Book an appointment</h1>
         <p>
@@ -328,6 +328,6 @@ export default function BookingCalendar() {
           )}
         </div>
       </div>
-    </section>
+    </div>
   );
 }

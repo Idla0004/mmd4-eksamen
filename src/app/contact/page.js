@@ -21,10 +21,9 @@ async function StoryblokContent() {
 export default function Contact() {
   return (
     <main className="page">
-    <Suspense fallback={<Loading />}>  
-    <ContactFormSection></ContactFormSection>
-     
-      
+      <Suspense fallback={<Loading />}>
+        <ContactFormSection></ContactFormSection>
+
         <StoryblokContent />
       </Suspense>
     </main>

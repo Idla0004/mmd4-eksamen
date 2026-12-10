@@ -2,7 +2,7 @@
 import { useForm } from "react-hook-form";
 import { useState } from "react";
 
-const ContactForm = () => {
+const ContactForm = ({ title }) => {
   const {
     register,
     handleSubmit,
@@ -22,7 +22,7 @@ const ContactForm = () => {
 
   return (
     <div className="contact-div">
-      <h2>Get in touch with Mariia</h2>
+      <h2>{title}</h2>
       <div className="contact-form-div">
         <form
           className="contact-form"
