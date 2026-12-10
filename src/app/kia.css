@@ -1,3 +1,13 @@
+/*********** HEADER  **********/
+
+.header-active {
+  color: var(--light-purple);
+  align-items: left;
+  text-transform: uppercase;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--header-font-size);
+}
+
 /*********** FOOTER ***********/
 
 .footer-wrapper {
