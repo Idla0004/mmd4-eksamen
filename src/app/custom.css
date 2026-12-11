@@ -1304,7 +1304,7 @@ header {
 /* BOOKING INFORMATION */
 .booking-information {
   display: flex;
-  flex-direction: row;
+  flex-wrap: wrap;
   gap: 2rem;
 
   img {
@@ -1333,7 +1333,7 @@ header {
   margin-block: var(--section-spacing);
   margin-inline: var(--section-spacing);
   color: var(--off-white);
-  align-self: start;
+
   max-width: 1000px;
   min-width: 0;
 }
@@ -1467,16 +1467,21 @@ header {
     }
   }
   .rdp-month_grid {
-    width: 250px;
+    min-width: 300px;
+    width: 100%;
 
     .rdp-weekdays,
-    .rdp-weekday,
     .rdp-weeks,
-    .rdp-day {
+    .rdp-day,
+    .rdp-weekday {
       border: solid 1px var(--light-purple);
       text-align: center;
       padding-block: 5px;
-      padding-inline: 1.5rem;
+      padding-inline: clamp(
+        6px,
+        -1.7727px + 2.1591vw,
+        25px
+      );
       color: var(--off-white);
     }
 
