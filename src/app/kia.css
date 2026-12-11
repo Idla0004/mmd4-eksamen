@@ -284,9 +284,11 @@ footer {
   display: flex;
   justify-content: center;
 
-  div button {
+  div {
     padding-inline: 40px;
     width: var(--homepage-button-length);
+    display: flex;
+    justify-content: center;
   }
 }
 
@@ -368,9 +370,11 @@ footer {
   display: flex;
   justify-content: center;
 
-  div button {
+  div {
     padding-inline: 40px;
     width: var(--homepage-button-length);
+    display: flex;
+    justify-content: center;
   }
 }
 
@@ -447,6 +451,7 @@ footer {
 
 .featured-blog-post-button {
   margin-top: auto;
+  width: fit-content;
 }
 
 .featured-blog-post-stars-div {
@@ -523,6 +528,7 @@ footer {
 
 .free-tarot-button {
   margin-top: auto;
+  width: fit-content;
 }
 
 @media (width < 876px) {
@@ -1417,4 +1423,72 @@ footer {
 .contact-moon-mail-bottom-text {
   font-style: italic;
   font-weight: var(--font-weight-light);
+}
+
+/******** POP-UP NEWSLETTER SIGN-UP ********/
+
+.popover-wrapper-div {
+  z-index: 100;
+  position: sticky;
+  bottom: 0;
+}
+
+.popover-div {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--off-black);
+  position: absolute;
+  max-width: 400px;
+  bottom: 0;
+  right: 0;
+  border: 1px solid var(--light-purple);
+}
+
+.newsletter-popover {
+  display: flex;
+  flex-direction: column;
+  padding-block: 3rem;
+  padding-inline: 1rem;
+
+  h2 {
+    text-transform: uppercase;
+    font-size: var(--h3-font-size);
+    font-weight: var(--font-weight-medium);
+    margin-block: 1rem;
+  }
+
+  p {
+    font-style: italic;
+    font-size: var(--p-light-font-size);
+    font-weight: var(--font-weight-light);
+  }
+}
+
+.popover-newletter-btn {
+  position: absolute;
+  right: 0;
+  margin: 1rem;
+  padding: 0.5rem;
+}
+
+.popup-email-input-field {
+  border: var(--light-purple) 1px solid;
+  color: var(--light-purple);
+  font-size: var(--CTA-font-size);
+  padding: var(--btn-padding);
+  margin-block: 1rem;
+  transition: 0.5s;
+  cursor: text;
+  background-color: var(--low-opacity-off-black);
+}
+
+.popup-email-input-field:focus {
+  border-color: var(--off-white);
+  background-color: var(
+    --low-opacity-dark-purple
+  );
+}
+
+.popover-newsletter-signup-btn {
+  margin-bottom: 1rem;
 }
