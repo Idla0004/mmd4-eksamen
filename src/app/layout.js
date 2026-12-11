@@ -8,6 +8,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Suspense } from "react";
 import Loading from "@/lib/loading";
+import PopUpNewsletter from "@/components/popup/PopUpNewsletter";
 
 const ManufacturingConsent =
   Manufacturing_Consent({
@@ -41,6 +42,7 @@ export default function RootLayout({ children }) {
           <Suspense fallback={<Loading />}>
             {children}
           </Suspense>
+          <PopUpNewsletter></PopUpNewsletter>
           <Footer />
         </body>
       </html>

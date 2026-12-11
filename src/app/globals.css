@@ -40,7 +40,7 @@ p {
 
 button {
   font-size: var(--CTA-font-size);
-  width: fit-content;
+  /* width: fit-content; */
 }
 
 /* GRID */

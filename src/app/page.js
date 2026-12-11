@@ -3,6 +3,7 @@ import { connection } from "next/server";
 import { getStoryblokApi } from "@/lib/storyblok";
 import { StoryblokStory } from "@storyblok/react/rsc";
 import Loading from "@/lib/loading";
+import PopUpNewsletter from "@/components/popup/PopUpNewsletter";
 
 async function StoryblokContent() {
   await connection();
