@@ -25,7 +25,10 @@ const WorkCards = ({ blok }) => {
             {blok.title}
           </h3>
           <Dialog.Trigger asChild>
-            <button className="purple-btn">
+            <button
+              className="purple-btn"
+              aria-label="open dialog box with more info"
+            >
               {blok.button_text}
             </button>
           </Dialog.Trigger>

@@ -6,6 +6,8 @@ import {
   MdArrowBackIosNew,
 } from "react-icons/md";
 
+/* AI HELPED WITH THIS */
+/* Reference: Mistral AI © 2026. Mistral AI (Baseret på Mistral Large 4) [Lokaliseret 08/12/2026] */
 export default function Carousel({
   children,
   options = {},
@@ -17,6 +19,7 @@ export default function Carousel({
     ...options,
     loop: true,
   });
+  /* */
 
   return (
     <div className={`embla ${className}`}>
