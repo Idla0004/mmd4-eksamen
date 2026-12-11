@@ -74,6 +74,7 @@ const PopUpNewsletter = () => {
                 {errors.email.message}
               </div>
             )}
+            <label htmlFor="email"></label>
             <input
               {...register("email", {
                 required: "Email is required",

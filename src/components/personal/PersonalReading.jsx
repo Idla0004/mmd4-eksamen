@@ -44,7 +44,7 @@ const PersonalReading = () => {
                 href="#what-is-tarot-section"
                 className="yellow-btn personal-reading-btn"
               >
-                Read More
+                Read More about tarot
               </Link>
             </div>
           </div>
