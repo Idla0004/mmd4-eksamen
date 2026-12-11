@@ -7,7 +7,9 @@ import {
 } from "react-icons/md";
 import WorkCards from "./WorkCards";
 
-/* AI Mistral hjalp med dette */
+/* AI HELPED WITH THIS */
+/* Reference: Mistral AI © 2026. Mistral AI (Baseret på Mistral Large 4) [Lokaliseret 03/12/2026] */
+
 function useMediaQuery(query) {
   const [matches, setMatches] = useState(false);
   useEffect(() => {
@@ -20,7 +22,6 @@ function useMediaQuery(query) {
   }, [query]);
   return matches;
 }
-/* */
 
 export default function WorkCardsCarousel({
   cards = [],
@@ -28,6 +29,7 @@ export default function WorkCardsCarousel({
   const isCarouselActive = useMediaQuery(
     "(max-width: 1285px)",
   );
+  /* */
 
   const [emblaRef, emblaApi] = useEmblaCarousel({
     loop: true,

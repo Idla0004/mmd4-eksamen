@@ -1,8 +1,6 @@
 "use client";
-import { useEffect, useState } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import {
-  MdArrowBackIos,
   MdArrowForwardIos,
   MdArrowBackIosNew,
 } from "react-icons/md";
