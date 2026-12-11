@@ -18,6 +18,13 @@ export async function GET(req) {
     );
   }
 
+  const weekday = new Date(
+    `${date}T12:00:00Z`,
+  ).getUTCDay(); // 0=sø, 6=lø
+  if (weekday === 0 || weekday === 6) {
+    return NextResponse.json({ slots: [] });
+  }
+
   const cal = getCalendar();
   const dayStart = new Date(
     `${date}T00:00:00+01:00`,

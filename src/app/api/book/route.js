@@ -46,6 +46,22 @@ export async function POST(req) {
     startAt.getTime() + SLOT_MINUTES * 60000,
   );
 
+  const bookingWeekday = new Date(
+    `${startAt.toISOString().slice(0, 10)}T12:00:00Z`,
+  ).getUTCDay();
+  if (
+    bookingWeekday === 0 ||
+    bookingWeekday === 6
+  ) {
+    return NextResponse.json(
+      {
+        error:
+          "We are closed on Saturdays and Sundays",
+      },
+      { status: 400 },
+    );
+  }
+
   const cal = getCalendar();
 
   // Pre-flight: tjek konflikten lige igen, inden vi skriver
