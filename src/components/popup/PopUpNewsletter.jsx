@@ -1,6 +1,7 @@
 "use client";
 import { useForm } from "react-hook-form";
 import { useState } from "react";
+import { useEffect } from "react";
 import { IoMdClose } from "react-icons/io";
 
 const PopUpNewsletter = () => {
@@ -12,8 +13,32 @@ const PopUpNewsletter = () => {
   } = useForm();
 
   const [message, setMessage] = useState("");
-  const [isOpen, setIsOpen] = useState(true);
+  const [isOpen, setIsOpen] = useState(false);
+
+  /* AI HELPED WITH THIS */
+  /* Reference: Microsoft, 2026. Copilot (baseret på GPT-6 Luna) [Lokaliseret 11/12/2026] */
+  useEffect(() => {
+    if (
+      sessionStorage.getItem(
+        "newsletter-popup-shown",
+      )
+    )
+      return;
+
+    const timer = setTimeout(() => {
+      sessionStorage.setItem(
+        "newsletter-popup-shown",
+        "true",
+      );
+      setIsOpen(true);
+    }, 10_000);
+
+    return () => clearTimeout(timer);
+  }, []);
+  /*************/
+
   if (!isOpen) return null;
+
   const onSubmit = (data) => {
     console.log(data);
     setMessage(
@@ -24,7 +49,10 @@ const PopUpNewsletter = () => {
 
   return (
     <section className="popover-wrapper-div">
-      <div className="popover-div">
+      <div
+        className="popover-div"
+        id="popover-div"
+      >
         <button
           className="purple-btn popover-newletter-btn"
           type="button"
