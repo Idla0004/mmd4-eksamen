@@ -184,9 +184,10 @@ export default function BookingCalendar() {
               setSelectedSlot("");
               setMessage("");
             }}
-            disabled={{
-              before: startOfDay(new Date()),
-            }}
+            disabled={[
+              { before: startOfDay(new Date()) },
+              { dayOfWeek: [0, 6] },
+            ]}
             locale={enGB}
             weekStartsOn={1}
             aria-label="Pick a date"
@@ -255,82 +256,81 @@ export default function BookingCalendar() {
                 ))}
               </div>
             )}
-
-          {selectedSlot && (
-            <form
-              className="booking-form"
-              onSubmit={handleSubmit}
-            >
-              <h3>Your information</h3>
-              <div className="booking-info">
-                <div className="first-name-input">
-                  <label></label>
-                  <input
-                    name="first name"
-                    autoComplete="first name"
-                    placeholder="First name..."
-                    required
-                    value={firstName}
-                    onChange={(event) =>
-                      setFirstName(
-                        event.target.value,
-                      )
-                    }
-                  />
-                </div>
-                <div className="last-name-input">
-                  <label></label>
-                  <input
-                    name="last name"
-                    autoComplete="last name"
-                    placeholder="Last name..."
-                    required
-                    value={lastName}
-                    onChange={(event) =>
-                      setLastName(
-                        event.target.value,
-                      )
-                    }
-                  />
-                </div>
-                <div className="email-input">
-                  <label></label>
-
-                  <input
-                    name="email"
-                    type="email"
-                    autoComplete="email"
-                    placeholder="E-mail..."
-                    required
-                    value={email}
-                    onChange={(event) =>
-                      setEmail(event.target.value)
-                    }
-                  />
-                </div>
-
-                <button
-                  className="purple-btn booking-btn"
-                  type="submit"
-                  disabled={submitting}
-                >
-                  {submitting
-                    ? "Booking…"
-                    : "Confirm booking"}
-                </button>
-              </div>
-            </form>
-          )}
-
-          {message && (
-            <p
-              className="booking-message"
-              role="status"
-            >
-              {message}
-            </p>
-          )}
         </div>
+        {selectedSlot && (
+          <form
+            className="booking-form"
+            onSubmit={handleSubmit}
+          >
+            <h3>Your information</h3>
+            <div className="booking-info">
+              <div className="first-name-input">
+                <label></label>
+                <input
+                  name="first name"
+                  autoComplete="first name"
+                  placeholder="First name..."
+                  required
+                  value={firstName}
+                  onChange={(event) =>
+                    setFirstName(
+                      event.target.value,
+                    )
+                  }
+                />
+              </div>
+              <div className="last-name-input">
+                <label></label>
+                <input
+                  name="last name"
+                  autoComplete="last name"
+                  placeholder="Last name..."
+                  required
+                  value={lastName}
+                  onChange={(event) =>
+                    setLastName(
+                      event.target.value,
+                    )
+                  }
+                />
+              </div>
+              <div className="email-input">
+                <label></label>
+
+                <input
+                  name="email"
+                  type="email"
+                  autoComplete="email"
+                  placeholder="E-mail..."
+                  required
+                  value={email}
+                  onChange={(event) =>
+                    setEmail(event.target.value)
+                  }
+                />
+              </div>
+
+              <button
+                className="purple-btn booking-btn"
+                type="submit"
+                disabled={submitting}
+              >
+                {submitting
+                  ? "Booking…"
+                  : "Confirm booking"}
+              </button>
+            </div>
+          </form>
+        )}
+
+        {message && (
+          <p
+            className="booking-message"
+            role="status"
+          >
+            {message}
+          </p>
+        )}
       </div>
     </div>
   );

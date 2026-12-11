@@ -916,7 +916,7 @@ header {
         text-box-edge: cap;
       }
 
-      h4 {
+      h3 {
         text-transform: uppercase;
         font-weight: var(--font-weight-medium);
       }
@@ -1284,39 +1284,86 @@ header {
   background-repeat: repeat-x;
   background-size: cover;
   background-attachment: fixed;
+
+  .contact-form-section {
+    h2 {
+      font-family: var(--font-serif);
+    }
+
+    .contact-wrapper {
+      flex-direction: row;
+      margin-block: 1rem;
+      margin-inline: 0;
+
+      input,
+      .contact-email-input-field {
+        outline: none;
+      }
+
+      .contact-div {
+        display: unset;
+      }
+
+      h2 {
+        font-family: var(--font-sans);
+        text-transform: none;
+        font-size: var(--p-font-size);
+        font-weight: var(--font-weight-normal);
+        max-width: 650px;
+        margin-block-end: 1rem;
+      }
+    }
+  }
 }
 
 .booking-section {
-  margin-block: var(--hero-margin);
+  margin-block-start: var(--hero-margin);
+  margin-block-end: var(--section-spacing);
   margin-inline: var(--margin-main);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 3rem;
-}
-
-.contact-form-section {
-  h2 {
-    font-family: var(--font-serif);
-  }
 }
 
 /* BOOKING INFORMATION */
 .booking-information {
   display: flex;
   flex-wrap: wrap;
-  gap: 2rem;
+  gap: var(--section-spacing);
+  width: 100%;
 
   img {
     width: fit-content;
     height: fit-content;
+    min-width: 0;
+    min-height: 0;
+  }
+
+  .booking-info-text {
+    display: flex;
+    flex-direction: column;
   }
 
   .booking-text-wrapper {
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    max-width: 635px;
+    max-width: 650px;
+  }
+
+  .booking-person {
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+  }
+
+  .booking-price {
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+    color: var(--light-purple);
+    background-color: var(
+      --low-opacity-off-black
+    );
+    width: fit-content;
   }
 
   .booking-info-text-column-two {
@@ -1326,6 +1373,10 @@ header {
   .booking-info-text-column-two.show-text {
     display: block;
   }
+
+  .booking-info-btn {
+    margin-block: 1rem;
+  }
 }
 
 /* BOOKING CALENDAR */
@@ -1333,40 +1384,43 @@ header {
   margin-block: var(--section-spacing);
   margin-inline: var(--section-spacing);
   color: var(--off-white);
-
-  max-width: 1000px;
+  width: 100%;
   min-width: 0;
 }
 
 .booking-intro {
   margin-block-end: 1rem;
+
+  h2 {
+    font-family: var(--font-serif);
+  }
 }
 
 .booking-layout {
   width: 100%;
   display: flex;
   flex-wrap: wrap;
+  gap: 2rem;
 }
 
 .booking-calendar {
   display: flex;
   flex-direction: column;
   margin-block-end: 1rem;
+  width: 100%;
+  height: 100%;
+  max-width: 700px;
+  min-width: 300px;
 }
 
 .booking-info-divider {
   display: flex;
   flex-direction: column;
   gap: 1rem;
-}
 
-.booking-calendar,
-.booking-details {
-  float: left;
-}
-
-.booking-details {
-  margin-inline-start: var(--section-spacing);
+  .booking-text {
+    text-transform: uppercase;
+  }
 }
 
 .booking-slots {
@@ -1375,13 +1429,13 @@ header {
   max-width: 400px;
   min-width: 0;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: 1.5rem;
   margin-block: 1rem;
 }
 
 .booking-slot,
 .booking-form button {
-  padding: 10px 14px;
+  padding: var(--btn-padding);
   border: var(--light-purple) solid 1px;
   color: var(--off-white);
   background-color: var(--low-opacity-off-black);
@@ -1399,9 +1453,8 @@ header {
   flex-direction: column;
   gap: 1rem;
   color: var(--off-white);
-  margin-block: var(--fluid-30-35);
-  width: 100%;
-  min-width: 0;
+  max-width: 100%;
+  min-width: 340px;
 
   h3 {
     text-transform: uppercase;
@@ -1415,7 +1468,7 @@ header {
 }
 
 .booking-form input {
-  padding: 10px;
+  padding: 0.5rem;
   border: 1px solid var(--off-white);
   align-items: end;
   outline: none;
@@ -1424,7 +1477,8 @@ header {
 }
 
 .booking-form .booking-btn {
-  color: var(--off-white);
+  width: fit-content;
+  place-self: flex-end;
 }
 
 .booking-form button:disabled {
@@ -1434,12 +1488,6 @@ header {
 
 .booking-message {
   margin-block: 0.5rem;
-}
-
-@media (max-width: 700px) {
-  .booking-layout {
-    grid-template-columns: 1fr;
-  }
 }
 
 .rdp-months {
@@ -1464,10 +1512,11 @@ header {
     .rdp-caption_label {
       text-align: center;
       font-weight: var(--font-weight-medium);
+      text-transform: uppercase;
+      font-size: var(--p-font-size);
     }
   }
   .rdp-month_grid {
-    min-width: 300px;
     width: 100%;
 
     .rdp-weekdays,
@@ -1495,10 +1544,41 @@ header {
     .rdp-day_button:hover {
       cursor: pointer;
     }
+
+    .rdp-disabled {
+      background-color: var(
+        --low-opacity-off-black
+      );
+      opacity: 0.4;
+    }
+
+    .rdp-disabled:hover {
+      background-color: var(
+        --low-opacity-off-black
+      );
+      opacity: 0.4;
+    }
+
+    .rdp-disabled .rdp-day_button,
+    .rdp-disabled:hover .rdp-day_button {
+      cursor: default;
+      color: var(--off-white);
+      opacity: 0.6;
+    }
   }
 }
 
 .booking-calendar .rdp-button_previous svg,
 .booking-calendar .rdp-button_next svg {
   fill: var(--off-white);
+}
+
+.rdp-button_previous:hover,
+.rdp-button_next:hover {
+  cursor: pointer;
+}
+
+.rdp-button_previous svg:hover,
+.rdp-button_next svg:hover {
+  fill: var(--light-purple);
 }
