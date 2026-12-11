@@ -16,7 +16,7 @@ const WhatIsTarot = () => {
           <h2 className="what-is-tarot-headline">
             What is Tarot?
           </h2>
-          <h4>The Cards Never Lie..</h4>
+          <h3>The Cards Never Lie...</h3>
           <p className="what-is-tarot-text">
             I personally like to think of tarot as
             an occult and mystical card game that
@@ -32,7 +32,7 @@ const WhatIsTarot = () => {
               <Dialog.Trigger asChild>
                 <NextButtonYellow
                   href={""}
-                  title={"Read More"}
+                  title={"Learn more about tarot"}
                 />
               </Dialog.Trigger>
 

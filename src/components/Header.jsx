@@ -20,7 +20,7 @@ const Header = () => {
               src="/assets/logo.png"
               width={150}
               height={50}
-              alt="logo"
+              alt="The Strange Creative SpaceCraft logo"
             ></Image>
           </Link>
           <Link

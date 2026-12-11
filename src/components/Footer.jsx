@@ -33,7 +33,7 @@ const Footer = () => {
               src="/assets/logo.png"
               width={120}
               height={120}
-              alt="logo"
+              alt="image of the logo for Strange Creative Space Crafts"
             ></Image>
             <Link
               className="footer-link"
@@ -43,7 +43,10 @@ const Footer = () => {
             </Link>
             <Link
               className="footer-link"
-              href={"/"}
+              target="_blank"
+              href={
+                "https://www.strangecreativespacecrafts.com/terms-conditions"
+              }
             >
               TERMS AND CONDITIONS
             </Link>
@@ -60,6 +63,7 @@ const Footer = () => {
                 onSubmit={handleSubmit(onSubmit)}
                 className="form-moon-mail"
               >
+                <label htmlFor="email"></label>
                 <input
                   {...register("email", {
                     required: "Email is required",

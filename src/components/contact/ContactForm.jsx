@@ -34,6 +34,7 @@ const ContactForm = ({ title }) => {
             </div>
           )}
           <div className="contact-form-names">
+            <label htmlFor="firstname"></label>
             <input
               {...register("firstname", {
                 required:
@@ -44,6 +45,7 @@ const ContactForm = ({ title }) => {
               type="text"
               placeholder="First name"
             />
+            <label htmlFor="lastname"></label>
             <input
               {...register("lastname")}
               className="contact-email-input-field"
@@ -58,6 +60,7 @@ const ContactForm = ({ title }) => {
                 {errors.email.message}
               </div>
             )}
+            <label htmlFor="email"></label>
             <input
               {...register("email", {
                 required: "Email is required.",
@@ -72,6 +75,7 @@ const ContactForm = ({ title }) => {
                 {errors.textmessage.message}
               </div>
             )}
+            <label htmlFor="textmessage"></label>
             <textarea
               {...register("textmessage", {
                 required:
@@ -88,7 +92,7 @@ const ContactForm = ({ title }) => {
               className="purple-btn"
               type="submit"
             >
-              Send
+              Submit
             </button>
           </div>
         </form>

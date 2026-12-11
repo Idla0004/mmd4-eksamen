@@ -33,10 +33,10 @@ const MoonMailForm = () => {
         updates, new designs, limited edition
         deals, and more...
       </p>
-      <p className="contact-moon-mail-bottom-text">
+      <h3 className="contact-moon-mail-bottom-text">
         No spam! Only good stuff. Unsubscribe any
         time.
-      </p>
+      </h3>
       <div className="contact-moon-mail-form-div">
         <form
           onSubmit={handleSubmit(onSubmit)}
@@ -48,6 +48,7 @@ const MoonMailForm = () => {
             </div>
           )}
           <div className="contact-moon-mail-input-and-btn-div">
+            <label htmlFor="email"></label>
             <input
               {...register("email", {
                 required: "Email is required",
