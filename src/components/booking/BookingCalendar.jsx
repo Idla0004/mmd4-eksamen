@@ -165,18 +165,17 @@ export default function BookingCalendar() {
   }
 
   return (
-    <section className="booking">
+    <div className="booking">
       <div className="booking-intro">
-        <h1>Book an appointment</h1>
+        <h2>Book an appointment</h2>
         <p>
-          Pick a date and then an available
-          appointment.
+          Pick a date in the calendar to see
+          available appointments.
         </p>
       </div>
 
       <div className="booking-layout">
         <div className="booking-calendar">
-          <h2>Pick a date</h2>
           <DayPicker
             mode="single"
             selected={selectedDate}
@@ -195,25 +194,24 @@ export default function BookingCalendar() {
         </div>
 
         <div className="booking-details">
-          <h2>
-            {selectedDate
-              ? `Available times · ${format(
-                  selectedDate,
-                  "d. MMMM yyyy",
-                  {
-                    locale: enGB,
-                  },
-                )}`
-              : "Pick a date first"}
-          </h2>
-
-          {!selectedDate && (
-            <p>
-              Pick a date in the calendar to see
-              available appointments.
-            </p>
-          )}
-
+          <div className="booking-info-divider">
+            <span className="timezone-text">
+              {selectedDate
+                ? "Time Zone: Copenhagen (GMT+01:00)"
+                : " "}
+            </span>
+            <span className="booking-text">
+              {selectedDate
+                ? `Available times · ${format(
+                    selectedDate,
+                    "d. MMMM yyyy",
+                    {
+                      locale: enGB,
+                    },
+                  )}`
+                : " "}
+            </span>
+          </div>
           {selectedDate && loadingSlots && (
             <p>
               Getting available appointments...
@@ -264,57 +262,63 @@ export default function BookingCalendar() {
               onSubmit={handleSubmit}
             >
               <h3>Your information</h3>
+              <div className="booking-info">
+                <div className="first-name-input">
+                  <label></label>
+                  <input
+                    name="first name"
+                    autoComplete="first name"
+                    placeholder="First name..."
+                    required
+                    value={firstName}
+                    onChange={(event) =>
+                      setFirstName(
+                        event.target.value,
+                      )
+                    }
+                  />
+                </div>
+                <div className="last-name-input">
+                  <label></label>
+                  <input
+                    name="last name"
+                    autoComplete="last name"
+                    placeholder="Last name..."
+                    required
+                    value={lastName}
+                    onChange={(event) =>
+                      setLastName(
+                        event.target.value,
+                      )
+                    }
+                  />
+                </div>
+                <div className="email-input">
+                  <label></label>
 
-              <label>
-                First Name
-                <input
-                  name="first name"
-                  autoComplete="first name"
-                  required
-                  value={firstName}
-                  onChange={(event) =>
-                    setFirstName(
-                      event.target.value,
-                    )
-                  }
-                />
-              </label>
-              <label>
-                Last name
-                <input
-                  name="last name"
-                  autoComplete="last name"
-                  required
-                  value={lastName}
-                  onChange={(event) =>
-                    setLastName(
-                      event.target.value,
-                    )
-                  }
-                />
-              </label>
-              <label>
-                E-mail
-                <input
-                  name="email"
-                  type="email"
-                  autoComplete="email"
-                  required
-                  value={email}
-                  onChange={(event) =>
-                    setEmail(event.target.value)
-                  }
-                />
-              </label>
+                  <input
+                    name="email"
+                    type="email"
+                    autoComplete="email"
+                    placeholder="E-mail..."
+                    required
+                    value={email}
+                    onChange={(event) =>
+                      setEmail(event.target.value)
+                    }
+                  />
+                </div>
 
-              <button
-                type="submit"
-                disabled={submitting}
-              >
-                {submitting
-                  ? "Booking…"
-                  : "Confirm booking"}
-              </button>
+                <button
+                  className="purple-btn booking-btn"
+                  type="submit"
+                  disabled={submitting}
+                >
+                  {submitting
+                    ? "Booking…"
+                    : "Confirm booking"}
+                </button>
+              </div>
             </form>
           )}
 
@@ -328,6 +332,6 @@ export default function BookingCalendar() {
           )}
         </div>
       </div>
-    </section>
+    </div>
   );
 }

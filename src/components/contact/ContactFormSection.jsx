@@ -6,7 +6,9 @@ const ContactFormSection = () => {
     <section className="contact-section">
       <div className="contact-wrapper">
         <h1>Contact</h1>
-        <ContactForm></ContactForm>
+        <ContactForm
+          title={"Get in touch with Mariia"}
+        ></ContactForm>
         <MoonMailForm></MoonMailForm>
       </div>
     </section>
