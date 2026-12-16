@@ -24,8 +24,7 @@ import {
 
 export const getStoryblokApi = storyblokInit({
   accessToken:
-    process.env
-      .NEXT_PUBLIC_STORYBLOK_DELIVERY_API_TOKEN,
+    process.env.STORYBLOK_DELIVERY_API_TOKEN,
   use: [apiPlugin],
   components: {
     page: Page,
