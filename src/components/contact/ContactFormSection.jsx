@@ -16,7 +16,7 @@ const ContactFormSection = () => {
             forget to write a message about what
             your inquiry is about.
           </p>
-          <p>Thank you in advance.</p>
+          <p>Thank you in advance..</p>
         </div>
         <ContactForm
           title={"Get in touch with Mariia"}
