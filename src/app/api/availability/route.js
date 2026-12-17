@@ -13,7 +13,7 @@ export async function GET(req) {
   const date = searchParams.get("date"); // fx "2026-12-15"
   if (!date) {
     return NextResponse.json(
-      { error: "Mangler dato" },
+      { error: "Missing date" },
       { status: 400 },
     );
   }
@@ -78,12 +78,12 @@ export async function GET(req) {
     return NextResponse.json({ slots });
   } catch (err) {
     console.error(
-      "availability fejl:",
+      "availability error:",
       err.code,
       err.message,
     );
     return NextResponse.json(
-      { error: "Kunne ikke hente ledige tider" },
+      { error: "Could not get available times" },
       { status: 500 },
     );
   }

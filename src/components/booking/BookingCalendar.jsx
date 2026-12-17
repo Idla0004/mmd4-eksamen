@@ -142,7 +142,7 @@ export default function BookingCalendar() {
       }
 
       setMessage(
-        "Thank you! Your appointment have been booket. You will receive a confirmation",
+        "Thank you! Your appointment have been booked. You will receive a confirmation",
       );
       setFirstName("");
       setLastName("");

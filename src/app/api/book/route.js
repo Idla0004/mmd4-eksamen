@@ -13,7 +13,7 @@ export async function POST(req) {
     body = await req.json();
   } catch {
     return NextResponse.json(
-      { error: "Ugyldigt JSON" },
+      { error: "Invalid JSON" },
       { status: 400 },
     );
   }
@@ -56,7 +56,7 @@ export async function POST(req) {
     return NextResponse.json(
       {
         error:
-          "We are closed on Saturdays and Sundays",
+          "I am not open for readings on Saturdays and Sundays",
       },
       { status: 400 },
     );
@@ -93,7 +93,7 @@ export async function POST(req) {
     }
   } catch (err) {
     console.error(
-      "preflight fejl:",
+      "preflight error:",
       err.code,
       err.message,
     );
@@ -132,7 +132,7 @@ export async function POST(req) {
       );
     }
     console.error(
-      "book fejl:",
+      "booking error:",
       err.code,
       err.message,
     );
