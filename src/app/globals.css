@@ -1,6 +1,6 @@
 @import "tailwindcss";
 @import "./custom.css";
-@import "./kia.css";
+@import "./customextra.css";
 
 html {
   max-width: 2000px;
@@ -261,4 +261,9 @@ body {
   background: var(--dark-purple);
   color: var(--off-white);
   font-family: var(--font-sans);
+}
+
+/* INPUTS I FORMS */
+input {
+  outline: none;
 }

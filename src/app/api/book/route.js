@@ -4,7 +4,7 @@
 import { NextResponse } from "next/server";
 import { getCalendar } from "@/lib/calendar";
 
-const SLOT_MINUTES = 60;
+const SLOT_MINUTES = 45;
 const TIMEZONE = "Europe/Copenhagen";
 
 export async function POST(req) {

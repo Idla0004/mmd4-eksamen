@@ -14,7 +14,7 @@ export default function Loading() {
       <div className="loading-container">
         <h1>Summoning content...</h1>
         <Image
-          src="/assets/pentagramloading.gif"
+          src="/assets/loadingpentagram.gif"
           width={500}
           height={500}
           alt="gif of pentagram rotating"

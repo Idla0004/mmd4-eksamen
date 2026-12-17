@@ -10,11 +10,14 @@ export default function Burgermenu() {
   };
   return (
     <div className="burger-header">
-      <Link className="header-img" href={"/"}>
+      <Link
+        className="burger-header-img"
+        href={"/"}
+      >
         <Image
           src="/assets/logo.png"
-          width={80}
-          height={50}
+          width={191}
+          height={373}
           alt="logo"
         ></Image>
       </Link>
