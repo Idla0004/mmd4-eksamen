@@ -31,8 +31,8 @@ const Footer = () => {
             <Image
               className="footer-logo"
               src="/assets/logo.png"
-              width={120}
-              height={120}
+              width={191}
+              height={373}
               alt="image of the logo for Strange Creative Space Crafts"
             ></Image>
             <Link

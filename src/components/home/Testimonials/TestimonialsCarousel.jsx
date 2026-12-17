@@ -34,24 +34,26 @@ export default function TestimonialsCarousel({
           ))}
         </div>
       </div>
-      <button
-        className="embla-prev"
-        onClick={() => emblaApi?.scrollPrev()}
-      >
-        <MdArrowBackIosNew
-          size={25}
-          aria-label="scroll to previous testimonial"
-        />
-      </button>
-      <button
-        className="embla-next"
-        onClick={() => emblaApi?.scrollNext()}
-      >
-        <MdArrowForwardIos
-          size={25}
-          aria-label="scroll to next testimonial"
-        />
-      </button>
+      <div className="embla-btns">
+        <button
+          className="embla-prev"
+          onClick={() => emblaApi?.scrollPrev()}
+        >
+          <MdArrowBackIosNew
+            size={25}
+            aria-label="scroll to previous testimonial"
+          />
+        </button>
+        <button
+          className="embla-next"
+          onClick={() => emblaApi?.scrollNext()}
+        >
+          <MdArrowForwardIos
+            size={25}
+            aria-label="scroll to next testimonial"
+          />
+        </button>
+      </div>
     </div>
   );
 }

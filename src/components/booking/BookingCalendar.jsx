@@ -42,6 +42,8 @@ export default function BookingCalendar() {
   const [submitting, setSubmitting] =
     useState(false);
   const [message, setMessage] = useState("");
+  const [confirmation, setConfirmation] =
+    useState(null);
 
   useEffect(() => {
     if (!selectedDate) {
@@ -93,6 +95,7 @@ export default function BookingCalendar() {
   async function handleSubmit(event) {
     event.preventDefault();
     setMessage("");
+    setConfirmation(null);
 
     if (!selectedSlot) {
       setMessage("Pick an available time first.");
@@ -118,7 +121,6 @@ export default function BookingCalendar() {
       const data = await response.json();
 
       if (!response.ok) {
-        // Tiden kan være booket siden listen blev hentet. Hent den igen.
         if (
           response.status === 409 &&
           selectedDate
@@ -141,9 +143,26 @@ export default function BookingCalendar() {
         );
       }
 
-      setMessage(
-        "Thank you! Your appointment have been booked. You will receive a confirmation",
+      // Beregn sluttidspunkt (+60 min) og gem kvitteringsdata før felterne nulstilles
+      const startTime = formatTime(selectedSlot);
+      const endTime = formatTime(
+        new Date(
+          new Date(selectedSlot).getTime() +
+            45 * 60000,
+        ).toISOString(),
       );
+
+      setConfirmation({
+        name: `${firstName.trim()} ${lastName.trim()}`,
+        email: email.trim(),
+        date: format(
+          selectedDate,
+          "d. MMMM yyyy",
+          { locale: enGB },
+        ),
+        time: `${startTime} – ${endTime} (Copenhagen)`,
+      });
+
       setFirstName("");
       setLastName("");
       setEmail("");
@@ -167,7 +186,7 @@ export default function BookingCalendar() {
   return (
     <div className="booking">
       <div className="booking-intro">
-        <h2>Book an appointment</h2>
+        <h2>Book an online reading</h2>
         <p>
           Pick a date in the calendar to see
           available appointments.
@@ -183,6 +202,7 @@ export default function BookingCalendar() {
               setSelectedDate(date);
               setSelectedSlot("");
               setMessage("");
+              setConfirmation(null);
             }}
             disabled={[
               { before: startOfDay(new Date()) },
@@ -323,10 +343,41 @@ export default function BookingCalendar() {
           </form>
         )}
 
+        {confirmation && (
+          <div
+            className="booking-confirmation"
+            role="status"
+          >
+            <h3>Booking confirmed</h3>
+            <p>
+              Thank you! Your appointment has been
+              booked.
+            </p>
+            <ul className="booking-receipt">
+              <li>
+                <strong>Name: </strong>
+                {confirmation.name}
+              </li>
+              <li>
+                <strong>E-mail: </strong>
+                {confirmation.email}
+              </li>
+              <li>
+                <strong>Date: </strong>
+                {confirmation.date}
+              </li>
+              <li>
+                <strong>Time: </strong>
+                {confirmation.time}
+              </li>
+            </ul>
+          </div>
+        )}
+
         {message && (
           <p
             className="booking-message"
-            role="status"
+            role="alert"
           >
             {message}
           </p>

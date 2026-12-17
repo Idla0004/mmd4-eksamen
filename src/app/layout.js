@@ -15,12 +15,14 @@ const ManufacturingConsent =
     variable: "--font-serif",
     weight: "400",
     subsets: ["latin"],
+    preload: false,
   });
 
 const RobotoCondensed = Roboto_Condensed({
   variable: "--font-sans",
   weight: ["300", "400", "600", "700"],
   subsets: ["latin"],
+  preload: false,
 });
 
 export const metadata = {

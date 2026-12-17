@@ -29,6 +29,7 @@ const BioDialogBox = () => {
               alt={
                 "distorted red an blue portrait image of Mariia"
               }
+              className="bio-img"
             ></Image>
             <div className="bio-dialog-text-area">
               <h3 className="bio-dialog-headline">
@@ -317,8 +318,13 @@ const BioDialogBox = () => {
               </div>
               <p className="bio-dialog-end-text">
                 If you want to work with me feel
-                free to contact me:
-                lobstermoontarot@gmail.com
+                free to contact me:{" "}
+                <a
+                  className="bio-mail"
+                  href="mailto:lobstermoontarot@gmail.com"
+                >
+                  lobstermoontarot@gmail.com
+                </a>
               </p>
             </div>
           </div>
