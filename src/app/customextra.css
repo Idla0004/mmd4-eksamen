@@ -1098,10 +1098,10 @@ footer {
     margin: auto;
 
     .tarot-img-and-overlay {
-      max-height: 400px;
+      max-height: 390px;
 
       img {
-        max-height: 400px;
+        max-height: 370px;
         width: fit-content;
       }
     }
